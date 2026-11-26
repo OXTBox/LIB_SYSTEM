@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 25 November 2026, night (Opus): native Python output, steps 0-2 done (xtalk_py branch native-bench)
+- uDead in Python about 2x faster: bench 900 frames 40 s -> 20 s; real play path 11-13 -> 34-37 fps (hidden
+  window). Repeatable bench + referee (native = xTalk, byte for byte, pictures included); native handlers for the
+  engine and the testbench host, each tied to the xTalk it copies. Found: `set the randomSeed` did nothing
+  (ISSUES 0027, fixed). Not merged, not pushed; not yet on his screen. Results + grid questions:
+  xtalk_py/docs/HANDOFF_NATIVE.md "PROGRESS".
+
 ## Update 25 November 2026, after midnight (Opus): next = native Python output (his word)
 - He played uDead in Python with right-button look: "absolutely passable". Next: xtalk_py/docs/HANDOFF_NATIVE.md
   (bench, referee, native handlers, faster translator, export a game as Python, then his map grid). Both branches
