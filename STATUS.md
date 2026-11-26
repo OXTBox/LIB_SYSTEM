@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 25 November 2026, after midnight (Opus): next = native Python output (his word)
+- He played uDead in Python with right-button look: "absolutely passable". Next: xtalk_py/docs/HANDOFF_NATIVE.md
+  (bench, referee, native handlers, faster translator, export a game as Python, then his map grid). Waiting for his
+  word: merge xtalk_py phase3-play-fixes + LIB_GAMES udead-blood-limit.
+
 ## Update 25 November 2026, late night (Opus): fixes from his first play (xtalk_py branch phase3-play-fixes)
 - Close box ends at once (report first), Escape = free/take back the mouse and keys, uDead mouse look grabs,
   GameNotes (` key) works, 4 fps = blood splats x ~3x LiveCode's cost (not a leak). ISSUES 0026. Not merged; waits
