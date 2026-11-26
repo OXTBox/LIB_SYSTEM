@@ -9,8 +9,8 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 
 ## Update 25 November 2026, after midnight (Opus): next = native Python output (his word)
 - He played uDead in Python with right-button look: "absolutely passable". Next: xtalk_py/docs/HANDOFF_NATIVE.md
-  (bench, referee, native handlers, faster translator, export a game as Python, then his map grid). Waiting for his
-  word: merge xtalk_py phase3-play-fixes + LIB_GAMES udead-blood-limit.
+  (bench, referee, native handlers, faster translator, export a game as Python, then his map grid). Both branches
+  MERGED on his word (xtalk_py phase3-play-fixes, LIB_GAMES udead-blood-limit; not pushed); numpy approved + installed.
 
 ## Update 25 November 2026, late night (Opus): fixes from his first play (xtalk_py branch phase3-play-fixes)
 - Close box ends at once (report first), Escape = free/take back the mouse and keys, uDead mouse look grabs,
