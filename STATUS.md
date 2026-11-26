@@ -13,6 +13,11 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
   engine and the testbench host, each tied to the xTalk it copies. Found: `set the randomSeed` did nothing
   (ISSUES 0027, fixed). Not merged, not pushed; not yet on his screen. Results + grid questions:
   xtalk_py/docs/HANDOFF_NATIVE.md "PROGRESS".
+- Step 4 too (xtalk_py branch native-export): uDead exported as a Python program that runs on its own
+  (tools/export_py.py, checked by tools/export_check.py: plays exactly as in memory). His way in:
+  Desktop\Tests 25 Nov\"1 uDead as a Python program" (LIB_BAT/play_python_export.bat, LIB_BAT branch
+  native-export, left checked out). Step 3 (faster translator) next needs its own bench (Raycasting_101);
+  step 5 (his grid) waits for his answers.
 
 ## Update 25 November 2026, after midnight (Opus): next = native Python output (his word)
 - He played uDead in Python with right-button look: "absolutely passable". Next: xtalk_py/docs/HANDOFF_NATIVE.md
