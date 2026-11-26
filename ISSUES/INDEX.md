@@ -27,3 +27,4 @@
 | [0023](0023_xtalk_py_script_level_globals.md) | fixed (branch phase2-thorough) | xtalk_py: script-level `global` lines were ignored (900 survey errors) | 25 Nov 2026 |
 | [0024](0024_xtalk_py_raycasting_frozen.md) | fixed (branch fast-translate) | xtalk_py: Raycasting_101 answered one key, then froze (slow interpreter + the window starved by re-sent messages) | 25 Nov 2026 |
 | [0025](0025_xtalk_py_udead_hidden_rules.md) | fixed (branch phase3-xt3d) | xtalk_py: uDead via the xt3d host was black, then hung in hiding mode 1: array keys must ignore case, itemDel is per handler, delete item 1 of "3," is empty | 25 Nov 2026 |
+| [0026](0026_xtalk_py_play_window_first_play.md) | fixed (branch phase3-play-fixes), waits for his play | xtalk_py: first play in the Python window: slow close box, Escape lost, mouse look wrong, 4 fps (blood splats, not a leak) | 25 Nov 2026 |

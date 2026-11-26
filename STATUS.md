@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 25 November 2026, late night (Opus): fixes from his first play (xtalk_py branch phase3-play-fixes)
+- Close box ends at once (report first), Escape = free/take back the mouse and keys, uDead mouse look grabs,
+  GameNotes (` key) works, 4 fps = blood splats x ~3x LiveCode's cost (not a leak). ISSUES 0026. Not merged; waits
+  for his play: `~/projects/xtalk_py/tools/play_xt3d.sh`, then read run_files/play_xt3d.log.
+
 ## Update 25 November 2026, night (Opus): Pythonizing Phase 3, xt3d on Python raylib
 - xtalk_py Phase 3 MERGED + PUSHED to main 25 Nov night (2ce495d), on his word. He played uDead in a real window (tools/play_xt3d.sh): close box slow, Escape lost, mouse look wrong, slows to 4 fps; next = xtalk_py/docs/HANDOFF_PHASE3.md START HERE, then a human-clicks test with him. Owner's choice: run his testbench host script
   itself. Done: the 493 xt3d calls generated from the manifest + the 43 helpers (248/248 against the real
