@@ -38,6 +38,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_XTJSON` | LiveCode stacks <-> JSON (harvest, rebuild, batch app) |
 | `LIB_CITY` | a city as a height map (grey x multiplier, PGM + seed file) and the City Editor: a very large sparse block city from a bird's eye, fill-in and auto-fill to 20 fps (started 20 Nov; stage of the LIB_TRANSVERSAL bench) |
 | `LIB_BIT` / `LIB_MAP` / `LIB_TRACE` | 1-bit grids / levels from grids / bitmap to shapes |
+| `LIB_FACE` | faces: the library of every face we have (`INDEX.md`, `faces/`), the ways to make them (FaceKit maker, pareidolia: everything can be a face) and the looks to draw them in; flat faces are 0/1 grids (16 x 16 portraits, 48 x 26 close-ups) |
 | `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (local only: rights unsettled) |
 | `LIB_DATA` | the one Data folder every app loads and saves through (`Documents/Data`) |
 | `LIB_GAD` | Galactica (Ed Zavada) reference; GAD = Generic Any Data; our Genetic Anomaly Detector |
