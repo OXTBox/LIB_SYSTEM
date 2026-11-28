@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 28 November 2026, later (Opus): x1-16 batch 3, 106 raylib examples built
+- 31 more examples that load files (pictures, models with animations, sounds, text): bridge branch raylib-examples,
+  not pushed. All 106 pass the LiveCode 9.6.3 compile check; each ran hidden in the Python engine (now silent),
+  pictures looked at. Left in batch 3: core_input_gamepad (needs a real gamepad). ISSUES 0029 (sb/btn/fld as
+  variable names: LiveCode refuses, Python accepts), 0030 (checker). Still waits: his look in LiveCode.
+
 ## Update 28 November 2026 (Opus): x1-09 step 2 merged; x1-16 batch 2 built
 - x1-09 shaders step 2: glow/shadow arrays measured in LiveCode 9.6.3 (no snapshot, his OK to ping lcmcp);
   the Python runtime follows them; MERGED + pushed (xtalk_py main). Still open: what the numbers draw in pixels.
