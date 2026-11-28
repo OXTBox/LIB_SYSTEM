@@ -29,3 +29,4 @@
 | [0025](0025_xtalk_py_udead_hidden_rules.md) | fixed (branch phase3-xt3d) | xtalk_py: uDead via the xt3d host was black, then hung in hiding mode 1: array keys must ignore case, itemDel is per handler, delete item 1 of "3," is empty | 25 Nov 2026 |
 | [0026](0026_xtalk_py_play_window_first_play.md) | fixed, MERGED 25 Nov (his play passed) | xtalk_py: first play in the Python window: slow close box, Escape lost, mouse look wrong, 4 fps (blood splats, not a leak) | 25 Nov 2026 |
 | [0027](0027_xtalk_py_randomseed_ignored.md) | fixed (branch native-bench) | xtalk_py: `set the randomSeed` did nothing, so no two runs were alike (found by the bench) | 25 Nov 2026 |
+| [0028](0028_xtalk_py_list_click_no_selectionchanged.md) | open (worked around) | xtalk_py: a click on a list field line sends no selectionChanged (LiveCode does, unmeasured) | 28 Nov 2026 |
