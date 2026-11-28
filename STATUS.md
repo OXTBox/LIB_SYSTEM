@@ -10,9 +10,11 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 ## Update 28 November 2026 (Opus): x1-09 step 2 merged; x1-16 batch 2 built
 - x1-09 shaders step 2: glow/shadow arrays measured in LiveCode 9.6.3 (no snapshot, his OK to ping lcmcp);
   the Python runtime follows them; MERGED + pushed (xtalk_py main). Still open: what the numbers draw in pixels.
-- x1-16 raylib examples: 30 of 227 built (bridge branch raylib-examples, not pushed); all 30 also run hidden in
-  the Python engine (xtalk_py branch raylib-examples-py: tools/run_example_xt.py) with pictures checked. None yet
-  run in LiveCode's xt3d window (his step). Next: the Examples browser. Handoff: xtalk_py/docs/HANDOFF_2026-11-28.md.
+- x1-16 raylib examples: 46 of 227 built + the Examples browser (bridge branch raylib-examples, not pushed); all
+  also run hidden in the Python engine (xtalk_py branch raylib-examples-py: tools/run_example_xt.py, --play shows,
+  --browser opens the browser). None yet run in LiveCode's xt3d window, browser not yet opened in LiveCode (his
+  step). Runtime fix on the way: LiveCode's type defaults for harvests without any. ISSUES 0028 (list click).
+  Next: more batch 4. Handoff: xtalk_py/docs/HANDOFF_2026-11-28.md.
 
 ## Update 25 November 2026, night (Opus): native Python output, steps 0-2 done (xtalk_py branch native-bench)
 - uDead in Python about 2x faster: bench 900 frames 40 s -> 20 s; real play path 11-13 -> 34-37 fps (hidden
