@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 28 November 2026, afternoon (Opus): raylib-xtalk 0.1.0 release prepared
+- Owner: xt3d's public name is **raylib-xtalk** (name only; handlers stay xt3d_), GPL-3.0 stays, prepare a GitHub
+  release; he has seen almost all raylib examples running as expected. Bridge branch raylib-examples: release zip
+  (tools/make_release.py; copy on V:\Users\Public\Desktop), README front page, release text. Not published. Waits:
+  his 3-step install test on V: and his word for merge / push / repo rename / tag / publish. docs/RELEASE_PREP.md.
+
 ## Update 28 November 2026, later (Opus): x1-16 batch 3, 106 raylib examples built
 - 31 more examples that load files (pictures, models with animations, sounds, text): bridge branch raylib-examples,
   not pushed. All 106 pass the LiveCode 9.6.3 compile check; each ran hidden in the Python engine (now silent),
