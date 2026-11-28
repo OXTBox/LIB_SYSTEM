@@ -30,3 +30,5 @@
 | [0026](0026_xtalk_py_play_window_first_play.md) | fixed, MERGED 25 Nov (his play passed) | xtalk_py: first play in the Python window: slow close box, Escape lost, mouse look wrong, 4 fps (blood splats, not a leak) | 25 Nov 2026 |
 | [0027](0027_xtalk_py_randomseed_ignored.md) | fixed (branch native-bench) | xtalk_py: `set the randomSeed` did nothing, so no two runs were alike (found by the bench) | 25 Nov 2026 |
 | [0028](0028_xtalk_py_list_click_no_selectionchanged.md) | open (worked around) | xtalk_py: a click on a list field line sends no selectionChanged (LiveCode does, unmeasured) | 28 Nov 2026 |
+| [0029](0029_xtalk_py_object_abbrev_as_variable.md) | open | xtalk_py: `local sb` / `btn` / `fld` compile in Python, LiveCode refuses them (object words) | 28 Nov 2026 |
+| [0030](0030_examples_checker_zero_texture.md) | fixed (bridge branch raylib-examples) | check_examples_xt: texture stand-ins answered 0x0, a divide threw | 28 Nov 2026 |
