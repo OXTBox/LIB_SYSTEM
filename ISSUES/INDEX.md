@@ -32,3 +32,5 @@
 | [0028](0028_xtalk_py_list_click_no_selectionchanged.md) | open (worked around) | xtalk_py: a click on a list field line sends no selectionChanged (LiveCode does, unmeasured) | 28 Nov 2026 |
 | [0029](0029_xtalk_py_object_abbrev_as_variable.md) | open | xtalk_py: `local sb` / `btn` / `fld` compile in Python, LiveCode refuses them (object words) | 28 Nov 2026 |
 | [0030](0030_examples_checker_zero_texture.md) | fixed (bridge branch raylib-examples) | check_examples_xt: texture stand-ins answered 0x0, a divide threw | 28 Nov 2026 |
+| [0031](0031_xtalk_py_parser_lets_through.md) | open | xtalk_py: a parameter named `pI` (= pi) and a one-line if before `else if` run in Python, LiveCode refuses them | 28 Nov 2026 |
+| [0032](0032_xtalk_py_export_check_fails.md) | open | xtalk_py: tools/export_check.py says DIFFERENT, on main too | 28 Nov 2026 |
