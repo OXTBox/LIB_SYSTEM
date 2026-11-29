@@ -12,7 +12,11 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
   names as variables like LiveCode (pI, cr, left...; newline is NOT a LiveCode constant, fixed too; ISSUES 0031);
   export_check PASS again (stale exports + exports read the host script from the bridge; ISSUES 0032).
 - v1-01: LIB_VectorMap/PLAN.md (new repo, main): your note + stack read; 4 questions with my defaults.
-- Next: x1-16 batch 6 (the 13 raygui-only examples, with keys/mouse in place of raygui; no bridge change).
+- x1-16 batch 6 DONE: bridge branch `raylib-examples-6` (not merged): raygui's controls drawn in xTalk
+  (examples_xt/_parts/_gui.xtinc, raygui's look and mouse) + the 13 raygui-only examples: 132 of 227 built. All pass
+  the LiveCode 9.6.3 check; each ran hidden in the Python engine with clicks/drags, pictures looked at. Not yet run in
+  LiveCode's xt3d window (his step). What is left of the 227 needs new bridge calls (his OK + rebuild) or his hardware.
+- START next time: xtalk_py/docs/HANDOFF_2026-11-28_LATE.md.
 
 ## Update 28 November 2026, night (Opus): x1-09 glow pixels measured and matched
 - Graphic effects in the Python windows now drawn as LiveCode 9.6.3 draws them (measured with the xt3d bench, which
