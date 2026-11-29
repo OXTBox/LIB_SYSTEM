@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 28 November 2026, later (Opus): x1-19 reserved words done
+- xtalk_py branch `reserved-words` (on top of `const-names`, not merged; full gate passes): the LiveCode Dictionary
+  (api.sqlite, the owner's pointer) decoded + the engine token table from GitHub; 3719 words measured as variable names
+  at 17 places on 9.6.3 and OXT-Beyond; the parser now refuses exactly where 9.6.3 does (1269 at a declaration).
+  ISSUES 0029 fixed; new 0035 (19 constants to check). OXT-Beyond refuses 3 more words (Seth notes 8).
+
 ## Update 28 November 2026, late night (Opus): tube ranks 1-3 done
 - x1-17 + x1-18 on xtalk_py branch `const-names` (not merged; full test list passes): the parser refuses constant
   names as variables like LiveCode (pI, cr, left...; newline is NOT a LiveCode constant, fixed too; ISSUES 0031);

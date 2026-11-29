@@ -36,3 +36,4 @@
 | [0032](0032_xtalk_py_export_check_fails.md) | fixed (branch const-names) | xtalk_py: tools/export_check.py says DIFFERENT, on main too | 28 Nov 2026 |
 | [0033](0033_golden_slot1_no_start.md) | open | xtalk_py: tools/golden.py could not start LiveCode copy slot 1 (slot 0 fine) | 28 Nov 2026 |
 | [0034](0034_python_window_blendlevel_linesize0.md) | half fixed (xtalk_py branch effect-pixels) | xtalk_py: Python window ignored blendLevel and drew a border at lineSize 0 (graphics fixed; buttons, fields, groups, images open) | 28 Nov 2026 |
+| [0035](0035_xtalk_py_unknown_constants.md) | open | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
