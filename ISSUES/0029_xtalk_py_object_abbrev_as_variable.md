@@ -18,3 +18,7 @@ check catches what LiveCode would.
 
 **Log**
 - 28 Nov 2026: found building raylib examples batch 3 (Opus); fact in xtalk_py/docs/LIVECODE_FACTS.md.
+- 28 Nov 2026 night: same family, found in a raylib example (shapes_outlines_testbed): `local tO` is the word `to`;
+  LiveCode refuses it (219,204,4,tO), the Python parser accepts it and runs. Constants are refused since 28 Nov
+  (ISSUES 0031, xtalk_py branch const-names: REFUSED_NAMES); keywords (to, of, in, the...) and object words still
+  to measure and add there (Opus).
