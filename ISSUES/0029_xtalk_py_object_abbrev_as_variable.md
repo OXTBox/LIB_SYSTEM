@@ -1,6 +1,6 @@
 # 0029 xtalk_py: a variable named sb, btn or fld compiles in Python but not in LiveCode (28 Nov 2026)
 
-**Status:** open (not fixed; the raylib example that hit it was renamed)
+**Status:** fixed 28 Nov late (xtalk_py branch reserved-words, on top of const-names; waits for the owner's look)
 
 **What we saw:** `local sR, sG, sB` in a raylib example (textures_particles_blending) would not compile in LiveCode
 9.6.3 (error 219 then 172 at the token `sB`). The Python engine's parser accepts the same script.
@@ -22,3 +22,9 @@ check catches what LiveCode would.
   LiveCode refuses it (219,204,4,tO), the Python parser accepts it and runs. Constants are refused since 28 Nov
   (ISSUES 0031, xtalk_py branch const-names: REFUSED_NAMES); keywords (to, of, in, the...) and object words still
   to measure and add there (Opus).
+- 28 Nov 2026 late: x1-19 (owner pointed at the Dictionary's SQLite and the LiveCode GitHub docs). Decoded api.sqlite
+  (9.6.3 + OXT-Beyond), added the engine token table, measured 3719 words x 13 places on both engines: 1269 refused
+  as a declaration/parameter, 49 as a repeat variable, 466/469 as a put/arith target. The parser now loads the
+  generated table (xtalk/reserved_names.py) and refuses exactly where 9.6.3 does (test_measured sweeps the whole
+  table). Found on the way: `put 1 before of item 2 of L` compiles (stray `of` skipped; parser fixed), OXT-Beyond
+  refuses 3 words 9.6.3 takes (Seth notes 8), Spark's Bat Duel draft uses `sBs` (= sbs). Facts: LIVECODE_FACTS.md (Opus).
