@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 28 November 2026, late night (Opus): tube ranks 1-3 done
+- x1-17 + x1-18 on xtalk_py branch `const-names` (not merged; full test list passes): the parser refuses constant
+  names as variables like LiveCode (pI, cr, left...; newline is NOT a LiveCode constant, fixed too; ISSUES 0031);
+  export_check PASS again (stale exports + exports read the host script from the bridge; ISSUES 0032).
+- v1-01: LIB_VectorMap/PLAN.md (new repo, main): your note + stack read; 4 questions with my defaults.
+- Next: x1-16 batch 6 (the 13 raygui-only examples, with keys/mouse in place of raygui; no bridge change).
+
 ## Update 28 November 2026, night (Opus): x1-09 glow pixels measured and matched
 - Graphic effects in the Python windows now drawn as LiveCode 9.6.3 draws them (measured with the xt3d bench, which
   has a window: 29 cells, mean 0.13 of 255). He looked at NeonArcade ("Looks great!"):
