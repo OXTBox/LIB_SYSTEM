@@ -15,5 +15,13 @@ LiveCode draws no border at lineSize 0, and draws an object with its effects as 
 effects.py (the effect colours too; glow.fs knocks the glow / shadow out under the object). Checked against
 LiveCode's pictures (tests/test_effects.py, cells ds_ko0 / ds_ko1).
 
-**Open:** blendLevel on buttons, fields, scrollbars, groups and images (not drawn translucent yet). Matters for the
-old GUI keepsake that LIB_SCREENS (s1-01) builds from.
+**Measured:** lineSize 0 on a filled rectangle and a filled oval (no border in LiveCode). His 61 lineSize-0 graphics:
+52 filled ovals, 4 unfilled rectangles, 2 filled text, 2 filled + 1 unfilled polygons; the unfilled ones and polygons
+are not measured (the fix applies to every style).
+
+**Open:**
+- blendLevel on buttons, fields, scrollbars, groups and images (not drawn translucent yet). Matters for the old GUI
+  keepsake that LIB_SCREENS (s1-01) builds from.
+- A polygon with NO points (NeonArcade's "Click Here To Start": filled, label only) is drawn by the Python window
+  as a diagonal line across its rect when it has a border; LiveCode draws nothing there (to measure). With
+  lineSize 0 it no longer shows; that line, glowing, was the cyan smear across NeonArcade's top.
