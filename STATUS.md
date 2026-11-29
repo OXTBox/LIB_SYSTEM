@@ -9,8 +9,8 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 
 ## Update 28 November 2026, night (Opus): x1-09 glow pixels measured and matched
 - Graphic effects in the Python windows now drawn as LiveCode 9.6.3 draws them (measured with the xt3d bench, which
-  has a window: 29 cells, mean 0.13 of 255). xtalk_py + LIB_SHADERS branch effect-pixels (xtalk_py's sits on
-  raylib-examples-py): merge together, his look at NeonArcade first. ISSUES 0034. LIB_SFX raylibxtalk-id merged.
+  has a window: 29 cells, mean 0.13 of 255). He looked at NeonArcade ("Looks great!"):
+  xtalk_py + LIB_SHADERS effect-pixels MERGED to main (with raylib-examples-py), full test list passes; not pushed. ISSUES 0034. LIB_SFX raylibxtalk-id merged.
   Raylib BINDINGS.md PR raysan5/raylib#6456 open. START: xtalk_py/docs/HANDOFF_2026-11-28_NIGHT.md.
 
 ## Update 28 November 2026, evening (Opus): raylib-xtalk 0.1.0 PUBLISHED
