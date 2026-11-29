@@ -42,6 +42,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_FACE` | faces: the library of every face we have (`INDEX.md`, `faces/`), the ways to make them (FaceKit maker, pareidolia: everything can be a face) and the looks to draw them in; flat faces are 0/1 grids (16 x 16 portraits, 48 x 26 close-ups) |
 | `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (local only: rights unsettled) |
 | `LIB_DATA` | the one Data folder every app loads and saves through (`Documents/Data`) |
+| `LIB_CONFIG` | the user's settings kept between runs (`Documents/My Games/Vibecode3D/Config/<section>.txt`, key<tab>value): `Config.Get` / `Config.Set`; first user the Game Player's ... > Options (29 Nov) |
 | `LIB_GAD` | Galactica (Ed Zavada) reference; GAD = Generic Any Data; our Genetic Anomaly Detector |
 | `LIB_GENERICA` | a game's words as plain label files (Galactica's 533 labels; themes overlay a base): retheme by editing labels, not code |
 | `LIB_LISTS` | word lists for games (names, places, things), one list a file, `CATALOG.md` names them; AIs never read the list files. **Lists live here and are referenced, never copied** (the owner, 18 Nov: "the LIST might grow/change outside of the sub-projects that use them"): LIB_GENERICA and the games point at a list by its name |
