@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 29 November 2026 (Opus): step 1 merged + pushed, s1-01 pause screen built
+- On his word: xtalk_py const-names + reserved-words, bridge raylib-examples-6, LIB_PUBLIC screenshots-28nov MERGED + PUSHED
+  (Comfy Games picture cropped of its folder paths first).
+- s1-01 step 3: the pause screen (RESUME / EXIT over the dimmed game) on branches `pause-screen` in LIB_SCREENS and LIB_DEV,
+  waits for his look; t83 31/31 on both headless engines; t67/t68/t70/t71/t80 unchanged. LIB_SCREENS/PLAN.md "Progress".
+  Step 1 (fullScreen) needs a shown window: his OK first.
+
 ## Update 28 November 2026, later (Opus): x1-19 reserved words done
 - xtalk_py branch `reserved-words` (on top of `const-names`, not merged; full gate passes): the LiveCode Dictionary
   (api.sqlite, the owner's pointer) decoded + the engine token table from GitHub; 3719 words measured as variable names
