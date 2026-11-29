@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 28 November 2026, evening (Opus): raylib-xtalk 0.1.0 PUBLISHED
+- github.com/OXTBox/raylib-xtalk (renamed from xt3D_Raylib_Livecode_Bridge; default branch master), release v0.1.0
+  with the zip; extension id org.xtalk.raylibxtalk (he packaged it). Waits: LIB_SFX raylibxtalk-id and xtalk_py
+  raylib-examples-py branches (his look); BINDINGS.md / Discord listing (his word).
+
 ## Update 28 November 2026, afternoon (Opus): raylib-xtalk 0.1.0 release prepared
 - Owner: xt3d's public name is **raylib-xtalk** (name only; handlers stay xt3d_), GPL-3.0 stays, prepare a GitHub
   release; he has seen almost all raylib examples running as expected. Bridge branch raylib-examples: release zip
