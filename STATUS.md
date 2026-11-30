@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 29 November 2026, night (Opus): VectorMap public, game exes, handoff
+- START next session at LIB_DEV/PriorityTube/HANDOFF_2026-11-29_NIGHT.md.
+- PUSHED on his word: everything of 29 Nov; LIB_VectorMap now PUBLIC on OXTBox with its own post
+  (LIB_PUBLIC/posts/2026-11-29_vectormap.md); VectorMap.exe in LIB_VectorMap, CityEditor.exe in LIB_CITY (his rebuild).
+- LIB_DEV branch launcher-by-name pushed, NOT merged. Tube: t1-02 is now step 2 (Script_Launcher); VectorMap step 2 =
+  n-78f67f16 (all sessions as a game grid of passages, plan first), at the bottom of the Tube for now.
+
 ## Update 29 November 2026, evening (Opus): VectorMap step 1 built (tube v1-01 / n-6fb3a57f)
 - MERGED on his word (29 Nov, ~18:10): prefab-city (LIB_VectorMap, LIB_BAT, LIB_DEV) + tube-stamp (LIB_DEV). NOT pushed. He liked
   the city ("a fun way of perceiving the workflow"): it is for SEEING sessions (a game grid of passages), not ordering the Tube.
