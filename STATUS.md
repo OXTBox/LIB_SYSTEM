@@ -9,7 +9,7 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 
 ## Update 30 November 2026, midday (Opus): launcher fixed, Sonnet Arcade in LIB_GAMES
 - START next session at LIB_DEV/PriorityTube/HANDOFF_2026-11-30.md.
-- MERGED, not pushed: his Renameable_Game_Player_Launcher (reads its exe name, no baked path; t_launcher_name 10/10);
+- MERGED + PUSHED (his word): his Renameable_Game_Player_Launcher (reads its exe name, no baked path; t_launcher_name 10/10);
   Sonnet Arcade moved to LIB_GAMES (old folder = LIB_LLMOUT/OLD_Sonnet_keepsake). New bubble c1-01 (City Editor
   parameters) deep in the Tube; VectorMap step 2 waits (a neighbourhood per session first).
 
