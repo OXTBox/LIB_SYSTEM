@@ -8,6 +8,9 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
 ## Update 29 November 2026, evening (Opus): VectorMap step 1 built (tube v1-01 / n-6fb3a57f)
+- MERGED on his word (29 Nov, ~18:10): prefab-city (LIB_VectorMap, LIB_BAT, LIB_DEV) + tube-stamp (LIB_DEV). NOT pushed. He liked
+  the city ("a fun way of perceiving the workflow"): it is for SEEING sessions (a game grid of passages), not ordering the Tube.
+- Community post drafted: LIB_PUBLIC/posts/2026-11-29_since_the_last_post.md (branch post-29nov), waits for his read.
 - The 29 Nov session as a prefab neon city: LIB_VectorMap/tools/make_vectormap.py (table maps/2026-11-29.vmap, 21
   buildings + 2 next lots in 9 repos) and the card LIB_DEV/VectorMap (Vibecode3D, Lean outlines in the Project Map
   colours, click a building for its line). Branches `prefab-city` in LIB_VectorMap, LIB_DEV, LIB_BAT: wait for his
