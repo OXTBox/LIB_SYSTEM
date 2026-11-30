@@ -11,8 +11,11 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
 - The 29 Nov session as a prefab neon city: LIB_VectorMap/tools/make_vectormap.py (table maps/2026-11-29.vmap, 21
   buildings + 2 next lots in 9 repos) and the card LIB_DEV/VectorMap (Vibecode3D, Lean outlines in the Project Map
   colours, click a building for its line). Branches `prefab-city` in LIB_VectorMap, LIB_DEV, LIB_BAT: wait for his
-  look (LIB_BAT/play_vectormap.bat). Tests pass: table 6/6, card with stand-ins 9/9 and through the Game Player 9/9 on
+  look (LIB_BAT/play_vectormap.bat). Tests pass: table 6/6, card with stand-ins 9/9 and through the Game Player 8/8 on
   both headless engines, hidden Python engine 5/5 with pictures. Not measured: frame rate in a real window. ISSUES 0036.
+- Tube stamp (t1-01, his ask): every Tube write starts "# tube rev N | hash | when | who", shown under the tube;
+  LIB_DEV/PriorityTube/tools/tube_stamp.py reads it back. Branch `tube-stamp` in LIB_DEV (on top of prefab-city); the
+  stack PriorityTube.oxtstack holds the new script. t40 56/56 both engines. Next on the Tube: t1-02 Script_Launcher.
 
 ## Update 29 November 2026 (Opus): step 1 merged + pushed, s1-01 pause screen built
 - On his word: xtalk_py const-names + reserved-words, bridge raylib-examples-6, LIB_PUBLIC screenshots-28nov MERGED + PUSHED
