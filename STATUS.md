@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 29 November 2026, evening (Opus): VectorMap step 1 built (tube v1-01 / n-6fb3a57f)
+- The 29 Nov session as a prefab neon city: LIB_VectorMap/tools/make_vectormap.py (table maps/2026-11-29.vmap, 21
+  buildings + 2 next lots in 9 repos) and the card LIB_DEV/VectorMap (Vibecode3D, Lean outlines in the Project Map
+  colours, click a building for its line). Branches `prefab-city` in LIB_VectorMap, LIB_DEV, LIB_BAT: wait for his
+  look (LIB_BAT/play_vectormap.bat). Tests pass: table 6/6, card with stand-ins 9/9 and through the Game Player 9/9 on
+  both headless engines, hidden Python engine 5/5 with pictures. Not measured: frame rate in a real window. ISSUES 0036.
+
 ## Update 29 November 2026 (Opus): step 1 merged + pushed, s1-01 pause screen built
 - On his word: xtalk_py const-names + reserved-words, bridge raylib-examples-6, LIB_PUBLIC screenshots-28nov MERGED + PUSHED
   (Comfy Games picture cropped of its folder paths first).

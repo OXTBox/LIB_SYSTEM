@@ -37,3 +37,4 @@
 | [0033](0033_golden_slot1_no_start.md) | open | xtalk_py: tools/golden.py could not start LiveCode copy slot 1 (slot 0 fine) | 28 Nov 2026 |
 | [0034](0034_python_window_blendlevel_linesize0.md) | half fixed (xtalk_py branch effect-pixels) | xtalk_py: Python window ignored blendLevel and drew a border at lineSize 0 (graphics fixed; buttons, fields, groups, images open) | 28 Nov 2026 |
 | [0035](0035_xtalk_py_unknown_constants.md) | open | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
+| [0036](0036_xtpy_key_tap_shorter_than_game_step.md) | workaround | xtpy: a `key` tap (one 16 ms frame) can fall between two 33 ms game steps: games that poll the keysDown miss it | 29 Nov 2026 |
