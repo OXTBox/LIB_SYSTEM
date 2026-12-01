@@ -12,9 +12,9 @@ Where to start a session: the newest Update below (it says what comes next), the
   generated (framebuffers, depth textures, texture slots, uniforms, vertex arrays) + 10 helpers; 8 more examples
   (165 of 227 built, 175 doable, 52 missing). MSVC test build OK (614 exports). All 165 pass the LiveCode check and run
   hidden in Python with no script error; 9/9 xtalk_py tests; control runs prove the new calls.
-- Waits for him: build.bat, Extension Builder Test, the 8 in the Examples browser; delete C:\xt3d_r3test (test build).
-  Details + his steps: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top). NEXT START: his round-3
-  run, then merge on his word; round 4 (LoadFontEx codepoints) only after asking him.
+- DONE: he built and ran all 8 ("all tests work!"); MERGED + PUSHED 30 Nov late night (bridge master, xtalk_py main).
+  Ask him whether he deleted C:\xt3d_r3test (test build). Details: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md.
+  NEXT START: round 4 (LoadFontEx codepoints, 6 more examples), ask him first.
 
 ## Update 30 November 2026, night (Opus): x1-16 round 2 (rlgl immediate mode) built (his word: "go on round 2")
 - Branch `bridge-calls-2` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 25 rlgl calls generated
