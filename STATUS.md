@@ -12,9 +12,9 @@ Where to start a session: the newest Update below (it says what comes next), the
   xt3d_ShaderSetLocation, xt3d_FontInfo (C + generator + Python twin) and 14 more raylib examples (146 of 227 built,
   157 doable). MSVC test build in a temp folder OK (539 exports); his C:\xt3d untouched. Every example passes the
   LiveCode compile/bridge/stand-in check and the hidden Python run; pictures looked at.
-- WAITS FOR HIM: quit OXT-Beyond, build.bat, Extension Builder Test, run the 14 in the Examples browser (folder is on
-  the branch). Steps + what was not checked: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top).
-- NEXT START: that handoff. Round 2 (rlgl immediate mode) after his round-1 run.
+- DONE 30 Nov late: he built it, installed the .lcb in LiveCode and OXT-Beyond, tested all 14: MERGED + PUSHED (bridge
+  master, xtalk_py main). His ExamplesBrowser_Launcher.exe + changed launcher left uncommitted (rebuilt next round). Steps + what was not checked: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top).
+- NEXT START: that handoff. Round 2 (rlgl immediate mode): ask him first (a rebuild).
 
 ## Update 30 November 2026, afternoon (Opus): Script_Launcher done (t1-02)
 - MERGED + PUSHED (his word): LIB_DEV/livecode/Script_Launcher.livecode (+ launcher_script.livecodescript): copy it, rename the
