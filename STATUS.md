@@ -11,8 +11,8 @@ Where to start a session: the newest Update below (it says what comes next), the
 - Branch `bridge-calls-2` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 25 rlgl calls generated
   from rlgl.h (whitelist) + xt3d_rlMultMatrixf + xt3d_rlVertexList; 11 more raylib examples (157 of 227 built, 168
   doable). MSVC test build OK (566 exports). All 157 pass the LiveCode check and the hidden Python run; 9/9 xtalk_py tests.
-- WAITS FOR HIM: quit OXT-Beyond, build.bat, Extension Builder Test/Install, run the 11 (list + steps at the top of
-  xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md). NEXT: round 3 (rest of rlgl) after his run.
+- DONE: he built and tested all 11 ("everything is working flawlessly"); MERGED + PUSHED 30 Nov night (bridge master,
+  xtalk_py main). NEXT START: round 3 (rest of rlgl: framebuffers, depth textures, vertex buffers, compute), ask him first.
 
 ## Update 30 November 2026, evening (Opus): x1-16 round 1 of new bridge calls built (his word: "Go on round 1")
 - Branch `bridge-calls-1` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): xt3d_SetShaderValueV,
