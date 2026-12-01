@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 1 December 2026, evening (Opus): x1-16 round 7 (dropped files) built (his word: "Go on to round 7")
+- Branch `bridge-calls-7` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed; bridge folder left on it):
+  one helper `xt3d_LoadDroppedFiles()` (paths as lines, clears the drop) + Python twin + `run_example_xt.py --drop`.
+  2 new examples (core_drop_files, models_loading) + drops in text_font_filters, text_3d_drawing, models_skybox_rendering:
+  191 of 227 built, 202 doable, 25 missing. MSVC test build 637 exports; 5/5 LiveCode check; hidden Python runs with drops.
+- Waits for his rebuild + real drops onto the raylib window. Handoff: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (round 7 at the top).
+
 ## Update 30 November 2026, last (Opus): x1-16 round 5 (pixels in and out) built (his word: "go go go!")
 - Branch `bridge-calls-5` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): bytes cross as LiveCode
   Data (new 'D' type in gen_xt3d.py: MCDataGetBytePtr/Length in, MCDataCreateWithBytes out); 8 helpers + BytesLength;
