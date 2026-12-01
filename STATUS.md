@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 30 November 2026, last (Opus): x1-16 round 5 (pixels in and out) built (his word: "go go go!")
+- Branch `bridge-calls-5` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): bytes cross as LiveCode
+  Data (new 'D' type in gen_xt3d.py: MCDataGetBytePtr/Length in, MCDataCreateWithBytes out); 8 helpers + BytesLength;
+  8 more examples (183 of 227 built, 191 doable, 36 missing). Python engine: numToByte / byteToNum (agree with LiveCode).
+- Checked on Windows for the first time without him: MSVC test build in C:\xt3d\r5test (629 exports) AND the new .lcb
+  compiled with OXT-Beyond's lc-compile.exe and RUN with its lc-run.exe against that DLL (bytes round trip, every
+  texture helper read back from the GPU in a hidden window). 183/183 LiveCode check, 183/183 hidden Python, 10/10 test files.
+- NEXT: his four steps + the 8 in the Examples browser; then merge on his word. He may delete C:\xt3d\r5test.
+  Handoff: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (round 5 at the top).
+
 ## Update 30 November 2026, later still (Opus): x1-16 round 4 (fonts with chosen characters) built (his word: "go on round 4")
 - Branch `bridge-calls-4` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 6 helpers (LoadFontEx,
   LoadCodepoints, FontGlyph, FontGetTexture, LoadFontAtlas, rlTexturedVertexList); 10 more examples (175 of 227 built, 183 doable, 44 missing).
