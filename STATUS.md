@@ -4,7 +4,7 @@ Wednesday, November 18, 2026, midday. Rewritten by Claude (Opus 5.5) on the owne
 note ("Archive with date range in name, then update this document!"). Everything from 13 to 17 Nov
 is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_With_Claude/`.
 
-Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
+Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
 ## Update 30 November 2026, afternoon (Opus): Script_Launcher done (t1-02)
@@ -15,7 +15,7 @@ Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and
   No externals needed: xt3d loads at run time from C:\xt3d\extension (each example's xtExLoadXt3d). Next on the Tube: x1-16.
 
 ## Update 30 November 2026, midday (Opus): launcher fixed, Sonnet Arcade in LIB_GAMES
-- START next session at LIB_DEV/PriorityTube/HANDOFF_2026-11-30.md.
+- START next session at LIB_DEV/PriorityTube/Previous_Handoffs/HANDOFF_2026-11-30.md (now superseded by the afternoon entry above).
 - MERGED + PUSHED (his word): his Renameable_Game_Player_Launcher (reads its exe name, no baked path; t_launcher_name 10/10);
   Sonnet Arcade moved to LIB_GAMES (old folder = LIB_LLMOUT/OLD_Sonnet_keepsake). New bubble c1-01 (City Editor
   parameters) deep in the Tube; VectorMap step 2 waits (a neighbourhood per session first).

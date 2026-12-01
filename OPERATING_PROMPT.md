@@ -22,7 +22,7 @@ GENERATED script: change its sources, never it. Put this paragraph in every help
 
 ## 1. Start of every session (ten minutes, every time)
 
-1. Read `LIB_SYSTEM/LIB_ALPHA.md` (the rules), `STATUS.md` (today), and `LIB_DEV/PriorityTube/NEXT.md`.
+1. Read `LIB_SYSTEM/LIB_ALPHA.md` (the rules), `STATUS.md` (today), (its newest Update is the start point), and the top of `LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`. Old handoffs: `LIB_DEV/PriorityTube/Previous_Handoffs/`.
 2. Read the owner's words since last time, in this order:
    - `python3 -I LIB_DEV/tools/for_review.py feedback`: review states and feedback, Project Map notes,
      board comments (the last line of an id wins; act on `open` ones), and his priority order;
