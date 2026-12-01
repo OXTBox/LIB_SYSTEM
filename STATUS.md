@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the Priority Tube (`LIB_DEV/PriorityTube/NEXT.md`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 30 November 2026, afternoon (Opus): Script_Launcher done (t1-02)
+- MERGED + PUSHED (his word): LIB_DEV/livecode/Script_Launcher.livecode (+ launcher_script.livecodescript): copy it, rename the
+  copy after a stack beside it (Name.exe / Name_Launcher.livecode -> Name.livecodescript, else .oxtstack, else .livecode;
+  same folder only; $1 = name or path). As an exe its script goes in front and quits at the last window. He built it and
+  tested Hello.exe (LIB_DEV/tests/script_launcher_try): opened, quit on close. t_script_launcher 21/21 both engines.
+  No externals needed: xt3d loads at run time from C:\xt3d\extension (each example's xtExLoadXt3d). Next on the Tube: x1-16.
+
 ## Update 30 November 2026, midday (Opus): launcher fixed, Sonnet Arcade in LIB_GAMES
 - START next session at LIB_DEV/PriorityTube/HANDOFF_2026-11-30.md.
 - MERGED + PUSHED (his word): his Renameable_Game_Player_Launcher (reads its exe name, no baked path; t_launcher_name 10/10);
