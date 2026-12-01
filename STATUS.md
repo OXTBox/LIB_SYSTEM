@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 30 November 2026, night (Opus): x1-16 round 2 (rlgl immediate mode) built (his word: "go on round 2")
+- Branch `bridge-calls-2` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 25 rlgl calls generated
+  from rlgl.h (whitelist) + xt3d_rlMultMatrixf + xt3d_rlVertexList; 11 more raylib examples (157 of 227 built, 168
+  doable). MSVC test build OK (566 exports). All 157 pass the LiveCode check and the hidden Python run; 9/9 xtalk_py tests.
+- WAITS FOR HIM: quit OXT-Beyond, build.bat, Extension Builder Test/Install, run the 11 (list + steps at the top of
+  xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md). NEXT: round 3 (rest of rlgl) after his run.
+
 ## Update 30 November 2026, evening (Opus): x1-16 round 1 of new bridge calls built (his word: "Go on round 1")
 - Branch `bridge-calls-1` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): xt3d_SetShaderValueV,
   xt3d_ShaderSetLocation, xt3d_FontInfo (C + generator + Python twin) and 14 more raylib examples (146 of 227 built,
