@@ -40,3 +40,4 @@
 | [0036](0036_xtpy_key_tap_shorter_than_game_step.md) | workaround | xtpy: a `key` tap (one 16 ms frame) can fall between two 33 ms game steps: games that poll the keysDown miss it | 29 Nov 2026 |
 | [0037](0037_xtalk_py_script_local_declared_below.md) | open (examples fixed) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
 | [0038](0038_getfontdefault_new_handle_each_call.md) | open | xt3d_GetFontDefault() makes a new handle every call (two examples call it each frame) | 30 Nov 2026 |
+| [0039](0039_xtalk_py_numtobyte_missing.md) | fixed (xtalk_py branch bridge-calls-5) | xtalk_py: numToByte / byteToNum were missing (round 5 builds pixels as bytes) | 30 Nov 2026 |
