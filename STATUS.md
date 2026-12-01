@@ -11,9 +11,9 @@ Where to start a session: the newest Update below (it says what comes next), the
 - Branch `bridge-calls-4` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 6 helpers (LoadFontEx,
   LoadCodepoints, FontGlyph, FontGetTexture, LoadFontAtlas, rlTexturedVertexList); 10 more examples (175 of 227 built, 183 doable, 44 missing).
   MSVC test build OK (620 exports). 175/175 run hidden in Python; 9/9 xtalk_py tests.
-- Waits for him: build.bat, Extension Builder Test, the 10 in the Examples browser. Details + his steps:
-  xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top). NEXT START: his round-4 run, merge on his word;
-  round 5 (image pixels) only after asking him.
+- DONE: he built and ran all 10 ("everything works"); text_3d_drawing mouse always free (his edit); MERGED + PUSHED
+  30 Nov late night. NEXT START: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md, round 5 (image pixels
+  in and out: LoadImageColors, UpdateTexture...), ask him first.
 
 ## Update 30 November 2026, late night (Opus): x1-16 round 3 (rest of rlgl) built (his word: "Go: build round 3")
 - Branch `bridge-calls-3` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 38 more rl calls
