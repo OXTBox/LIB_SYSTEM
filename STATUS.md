@@ -7,6 +7,15 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 30 November 2026, late night (Opus): x1-16 round 3 (rest of rlgl) built (his word: "Go: build round 3")
+- Branch `bridge-calls-3` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 38 more rl calls
+  generated (framebuffers, depth textures, texture slots, uniforms, vertex arrays) + 10 helpers; 8 more examples
+  (165 of 227 built, 175 doable, 52 missing). MSVC test build OK (614 exports). All 165 pass the LiveCode check and run
+  hidden in Python with no script error; 9/9 xtalk_py tests; control runs prove the new calls.
+- Waits for him: build.bat, Extension Builder Test, the 8 in the Examples browser; delete C:\xt3d_r3test (test build).
+  Details + his steps: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top). NEXT START: his round-3
+  run, then merge on his word; round 4 (LoadFontEx codepoints) only after asking him.
+
 ## Update 30 November 2026, night (Opus): x1-16 round 2 (rlgl immediate mode) built (his word: "go on round 2")
 - Branch `bridge-calls-2` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 25 rlgl calls generated
   from rlgl.h (whitelist) + xt3d_rlMultMatrixf + xt3d_rlVertexList; 11 more raylib examples (157 of 227 built, 168
