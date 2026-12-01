@@ -13,6 +13,8 @@ Where to start a session: the newest Update below (it says what comes next), the
   same folder only; $1 = name or path). As an exe its script goes in front and quits at the last window. He built it and
   tested Hello.exe (LIB_DEV/tests/script_launcher_try): opened, quit on close. t_script_launcher 21/21 both engines.
   No externals needed: xt3d loads at run time from C:\xt3d\extension (each example's xtExLoadXt3d). Next on the Tube: x1-16.
+- NEXT START: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (x1-16: 132 of 227 built; round 1 of new
+  bridge calls waits for his OK, then his rebuild; 11 hardware/screen rows to do with him).
 
 ## Update 30 November 2026, midday (Opus): launcher fixed, Sonnet Arcade in LIB_GAMES
 - START next session at LIB_DEV/PriorityTube/Previous_Handoffs/HANDOFF_2026-11-30.md (now superseded by the afternoon entry above).
