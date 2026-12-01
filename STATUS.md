@@ -14,8 +14,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 - Checked on Windows for the first time without him: MSVC test build in C:\xt3d\r5test (629 exports) AND the new .lcb
   compiled with OXT-Beyond's lc-compile.exe and RUN with its lc-run.exe against that DLL (bytes round trip, every
   texture helper read back from the GPU in a hidden window). 183/183 LiveCode check, 183/183 hidden Python, 10/10 test files.
-- MERGED + PUSHED 30 Nov night on his word (before his own run of the 8: his four steps + the 8 in the Examples browser
-  are still to do; report anything odd). He may delete C:\xt3d\r5test. Post: LIB_PUBLIC/posts/2026-11-30_raylib_examples_day.md.
+- MERGED + PUSHED 30 Nov night on his word. DONE: he installed round 5 and tested the examples (30 Nov night). He may delete C:\xt3d\r5test. Post: LIB_PUBLIC/posts/2026-11-30_raylib_examples_day.md.
   Handoff: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (round 5 at the top).
 
 ## Update 30 November 2026, later still (Opus): x1-16 round 4 (fonts with chosen characters) built (his word: "go on round 4")
