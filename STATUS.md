@@ -8,9 +8,9 @@ Where to start a session: the newest Update below (it says what comes next), the
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
 ## Update 30 November 2026, later still (Opus): x1-16 round 4 (fonts with chosen characters) built (his word: "go on round 4")
-- Branch `bridge-calls-4` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 5 helpers (LoadFontEx,
-  LoadCodepoints, FontGlyph, FontGetTexture, LoadFontAtlas); 10 more examples (175 of 227 built, 183 doable, 44 missing).
-  MSVC test build OK (619 exports). 175/175 run hidden in Python; 9/9 xtalk_py tests.
+- Branch `bridge-calls-4` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): 6 helpers (LoadFontEx,
+  LoadCodepoints, FontGlyph, FontGetTexture, LoadFontAtlas, rlTexturedVertexList); 10 more examples (175 of 227 built, 183 doable, 44 missing).
+  MSVC test build OK (620 exports). 175/175 run hidden in Python; 9/9 xtalk_py tests.
 - Waits for him: build.bat, Extension Builder Test, the 10 in the Examples browser. Details + his steps:
   xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (top). NEXT START: his round-4 run, merge on his word;
   round 5 (image pixels) only after asking him.
