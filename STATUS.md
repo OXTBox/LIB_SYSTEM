@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026, later (Opus): x1-16 round 12 BUILT, waits for his rebuild
+- His word: "go, build round 12". Branch `bridge-calls-12` in xt3D_Raylib_Livecode_Bridge AND xtalk_py (not merged,
+  not pushed): 12 new calls (raylib log lines for the script, GIF recording with msf_gif, VR stereo configs, stencil
+  shape clipping), 697 exports in the MSVC test build, every call run through lc-run; 4 examples = 224 of 227.
+- His steps: top of the bridge's `docs/HANDOFF_X1-16_BRIDGE_CALLS.md` (Round 12 section).
+
 ## Update 2 December 2026 (Opus): x1-16 the 11 hardware examples built, no rebuild (his word: "go all out and do all eleven without a rebuild of the extension")
 - Rounds 8-11 since the update below: all merged + pushed (see the bridge's `docs/HANDOFF_X1-16_BRIDGE_CALLS.md`).
 - Branch `hardware-examples` in xt3D_Raylib_Livecode_Bridge: 11 new examples, no bridge file changed: 220 of 227
