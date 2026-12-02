@@ -12,7 +12,7 @@ Where to start a session: the newest Update below (it says what comes next), the
   one helper `xt3d_LoadDroppedFiles()` (paths as lines, clears the drop) + Python twin + `run_example_xt.py --drop`.
   2 new examples (core_drop_files, models_loading) + drops in text_font_filters, text_3d_drawing, models_skybox_rendering:
   191 of 227 built, 202 doable, 25 missing. MSVC test build 637 exports; 5/5 LiveCode check; hidden Python runs with drops.
-- Waits for his rebuild + real drops onto the raylib window. Handoff: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (round 7 at the top).
+- DONE: he tested it ("everything looks great"); MERGED + PUSHED 1 Dec. Handoff: xt3D_Raylib_Livecode_Bridge/docs/HANDOFF_X1-16_BRIDGE_CALLS.md (round 7 at the top).
 
 ## Update 30 November 2026, last (Opus): x1-16 round 5 (pixels in and out) built (his word: "go go go!")
 - Branch `bridge-calls-5` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed): bytes cross as LiveCode
