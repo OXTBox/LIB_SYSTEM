@@ -44,3 +44,4 @@
 | [0040](0040_xtalk_py_char_range_builds_every_span.md) | fixed (xtalk_py branch bridge-calls-11) | xtalk_py: `char a to b` of an 8 MB text built a list of every character (spectrum example hung) | 2 Dec 2026 |
 | [0041](0041_waittime_never_returns_without_window.md) | open | raylib's WaitTime never returns with no window open (lc-run test; a script would freeze LiveCode too) | 2 Dec 2026 |
 | [0042](0042_textured_curve_divide_by_zero_once.md) | open | textures_textured_curve: divide by zero seen once in a hidden --all run (zero-length segment) | 2 Dec 2026 |
+| [0043](0043_raylib_minimized_waits_in_enddrawing.md) | worked around | a minimized raylib window waits inside EndDrawing (would hold LiveCode); also: Windows raylib counts no touch points | 2 Dec 2026 |
