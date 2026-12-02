@@ -41,3 +41,6 @@
 | [0037](0037_xtalk_py_script_local_declared_below.md) | open (examples fixed) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
 | [0038](0038_getfontdefault_new_handle_each_call.md) | open | xt3d_GetFontDefault() makes a new handle every call (two examples call it each frame) | 30 Nov 2026 |
 | [0039](0039_xtalk_py_numtobyte_missing.md) | fixed (xtalk_py branch bridge-calls-5) | xtalk_py: numToByte / byteToNum were missing (round 5 builds pixels as bytes) | 30 Nov 2026 |
+| [0040](0040_xtalk_py_char_range_builds_every_span.md) | fixed (xtalk_py branch bridge-calls-11) | xtalk_py: `char a to b` of an 8 MB text built a list of every character (spectrum example hung) | 2 Dec 2026 |
+| [0041](0041_waittime_never_returns_without_window.md) | open | raylib's WaitTime never returns with no window open (lc-run test; a script would freeze LiveCode too) | 2 Dec 2026 |
+| [0042](0042_textured_curve_divide_by_zero_once.md) | open | textures_textured_curve: divide by zero seen once in a hidden --all run (zero-length segment) | 2 Dec 2026 |
