@@ -9,9 +9,11 @@ Where to start a session: the newest Update below (it says what comes next), the
 
 ## Update 2 December 2026 (Opus): x1-16 the 11 hardware examples built, no rebuild (his word: "go all out and do all eleven without a rebuild of the extension")
 - Rounds 8-11 since the update below: all merged + pushed (see the bridge's `docs/HANDOFF_X1-16_BRIDGE_CALLS.md`).
-- Branch `hardware-examples` in xt3D_Raylib_Livecode_Bridge (not merged, not pushed; the folder is left on it): 11 new
-  examples, no bridge file changed: 220 of 227 built = every example the bridge can do. Waits for his try with his
-  gamepad, monitors, display scaling, keyboard and clipboard (steps at the top of the handoff).
+- Branch `hardware-examples` in xt3D_Raylib_Livecode_Bridge: 11 new examples, no bridge file changed: 220 of 227
+  built = every example the bridge can do. He tried them on Windows ("everything i could test worked"); with his
+  Examples browser fix (stack always shows) and launcher, MERGED into master + PUSHED 2 Dec. Post:
+  LIB_PUBLIC/posts/2026-12-02_raylib_examples_hardware.md. New tube bubble x1-20 TOP TO BOTTOM TOTAL PYTHON REVIEW
+  (the examples' Python side runs hidden with no errors but is untested by play).
 - Found: ISSUES 0043 (a minimized raylib window waits inside EndDrawing; Windows raylib counts no touches) and 0044 (a
   handler above a `local` line does not share it: the examples' own xtExFrame; generator fixed, core_delta_time
   regenerated).
