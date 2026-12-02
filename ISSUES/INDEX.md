@@ -45,3 +45,4 @@
 | [0041](0041_waittime_never_returns_without_window.md) | open | raylib's WaitTime never returns with no window open (lc-run test; a script would freeze LiveCode too) | 2 Dec 2026 |
 | [0042](0042_textured_curve_divide_by_zero_once.md) | open | textures_textured_curve: divide by zero seen once in a hidden --all run (zero-length segment) | 2 Dec 2026 |
 | [0043](0043_raylib_minimized_waits_in_enddrawing.md) | worked around | a minimized raylib window waits inside EndDrawing (would hold LiveCode); also: Windows raylib counts no touch points | 2 Dec 2026 |
+| [0044](0044_script_local_not_shared_above_its_line.md) | fixed (bridge branch hardware-examples) | a handler above a `local` line does not share it: own xtExFrame in raylib examples (core_delta_time lost its frame rate); xtalk_py shares it either way | 2 Dec 2026 |

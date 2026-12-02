@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026 (Opus): x1-16 the 11 hardware examples built, no rebuild (his word: "go all out and do all eleven without a rebuild of the extension")
+- Rounds 8-11 since the update below: all merged + pushed (see the bridge's `docs/HANDOFF_X1-16_BRIDGE_CALLS.md`).
+- Branch `hardware-examples` in xt3D_Raylib_Livecode_Bridge (not merged, not pushed; the folder is left on it): 11 new
+  examples, no bridge file changed: 220 of 227 built = every example the bridge can do. Waits for his try with his
+  gamepad, monitors, display scaling, keyboard and clipboard (steps at the top of the handoff).
+- Found: ISSUES 0043 (a minimized raylib window waits inside EndDrawing; Windows raylib counts no touches) and 0044 (a
+  handler above a `local` line does not share it: the examples' own xtExFrame; generator fixed, core_delta_time
+  regenerated).
+- Next: his try, then merge on his word, push only when he says push. Then the 7 that need new calls, or v0.2.0.
+
 ## Update 1 December 2026, evening (Opus): x1-16 round 7 (dropped files) built (his word: "Go on to round 7")
 - Branch `bridge-calls-7` in xt3D_Raylib_Livecode_Bridge and xtalk_py (not merged, not pushed; bridge folder left on it):
   one helper `xt3d_LoadDroppedFiles()` (paths as lines, clears the drop) + Python twin + `run_example_xt.py --drop`.
