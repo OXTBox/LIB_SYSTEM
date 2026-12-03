@@ -7,6 +7,17 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026, late (Opus): x1-16 round 13 BUILT: the last three examples, 227 of 227; waits for his build.bat (718 exports) + look
+- His word: "last 3 raylib examples go!". Branch `bridge-calls-13` in xt3D_Raylib_Livecode_Bridge AND xtalk_py (not
+  merged, not pushed): 21 calls (compute shaders + shader storage buffers made in the bridge on the driver's GL
+  functions, since raylib 6.2 is a 3.3 build; plain glEnable/glDisable/glDrawArrays; GLVersion; 6 generated rl
+  calls); others/raylib_opengl_interop, shaders/shaders_rlgl_compute, others/rlgl_standalone.
+- Checked: MSVC test build 718 exports, no warnings; lc-run of every call (ran on the laptop's Intel UHD: compute
+  works there through its extensions); check_examples_xt 227/227; all xtalk_py tests pass. Not checked: his
+  rebuild, LiveCode's own window, compute under LiveCode on his NVIDIA.
+- His steps: top of the bridge's `docs/HANDOFF_X1-16_BRIDGE_CALLS.md` (Round 13 section). Then golden lines, merge
+  and push on his word. Next in the tube: x1-20 TOP TO BOTTOM TOTAL PYTHON REVIEW.
+
 ## Update 2 December 2026, evening (Opus): x1-16 round 12 DONE: he tested all four ("all tested perfectly"), MERGED + PUSHED (bridge master, xtalk_py main), post in LIB_PUBLIC; 224 of 227
 - His word: "go, build round 12". Branch `bridge-calls-12` in xt3D_Raylib_Livecode_Bridge AND xtalk_py (not merged,
   not pushed): 12 new calls (raylib log lines for the script, GIF recording with msf_gif, VR stereo configs, stencil
