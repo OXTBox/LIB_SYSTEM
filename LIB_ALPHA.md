@@ -43,6 +43,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (local only: rights unsettled) |
 | `LIB_DATA` | the one Data folder every app loads and saves through (`Documents/Data`) |
 | `LIB_CONFIG` | the user's settings kept between runs (`Documents/My Games/Vibecode3D/Config/<section>.txt`, key<tab>value): `Config.Get` / `Config.Set`; first user the Game Player's ... > Options (29 Nov) |
+| `LIB_GIF` | GIFs: every way we read, show and save them (`ABOUT.md`), and the GIF Log maker (`python/gif_log.py` + `settings/`): games and raylib examples recorded hidden as GIFs, same pictures every run, logs in `GIF_LOGS/` (never in git) |
 | `LIB_GAD` | Galactica (Ed Zavada) reference; GAD = Generic Any Data; our Genetic Anomaly Detector |
 | `LIB_GENERICA` | a game's words as plain label files (Galactica's 533 labels; themes overlay a base): retheme by editing labels, not code |
 | `LIB_LISTS` | word lists for games (names, places, things), one list a file, `CATALOG.md` names them; AIs never read the list files. **Lists live here and are referenced, never copied** (the owner, 18 Nov: "the LIST might grow/change outside of the sub-projects that use them"): LIB_GENERICA and the games point at a list by its name |

@@ -13,14 +13,15 @@ Where to start a session: the newest Update below (it says what comes next), the
   ABOUT.md (every way we read, show, save GIFs in XT / xRay / Python, with gaps), `python/gif_log.py` = the GIF
   Log maker (gif_gallery.py moved in): settings files (`settings/giant_gallery.txt`, `check_small.txt`), output
   `LIB_GIF/GIF_LOGS/GIF_LOG_<MM_DD_YYYY>-NNNN` (git-ignored), carries on an unfinished log with the same settings.
-  Same GIFs every run: seeds fixed, an example's FPS counter shows 60 (game time); `tests/same_twice.sh` = 5 of 5
-  byte-identical. Runner `LIB_BAT/gif_log.bat check_small` (LIB_BAT branch `lib-gif`). xtalk_py branch `lib-gif`
-  removes tools/gif_gallery.py (grab hook stays). Check logs 0001-0003 in GIF_LOGS are mine (5-item checks).
-- Found: the Python window shows only the first frame of an animated GIF in a stack image (frameCount etc. do
-  nothing): for x1-20.
+  Same GIFs every run: seeds fixed, an example's FPS counter shows 60 (game time); `tests/same_twice.sh` (see below)
+  Runner `LIB_BAT/gif_log.bat check_small` (LIB_BAT branch `lib-gif`). xtalk_py branch `lib-gif`
+  removes tools/gif_gallery.py (grab hook stays). Settings key `output` names the logs: GIF_LOG for galleries, GIF_CHECK for the
+  7-item check (5 examples, 2 of them random, + 2 games): 7 of 7 byte-identical twice; seed 2 changes the two
+  random ones. Failed items are tried again by the next run; `gif_log.bat` run from Windows (cmd.exe): works.
+- Found (ISSUES 0045, for x1-20): the Python window shows only the first frame of an animated GIF in a stack image
+  (read in the code, not run); hidden runs draw the real FPS while GetFPS says 60.
 - His try: `LIB_BAT\gif_log.bat check_small`, then read LIB_GIF/ABOUT.md. Merge on his word. Next: f1-02 (ask
-  first: where the Giant Gallery goes; it would sit best as LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001, before
-  the check logs, renumbered), then f1-03 Sequence Launcher.
+  first: where the Giant Gallery goes; it would sit best as LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001, local only), then f1-03 Sequence Launcher.
 
 ## Update 2 December 2026, night (Opus): x1-21 Giant GIF Gallery RECORDED: all 227 examples + 67 games, waits for his look
 - His word: "Gif Gallery Go!". Branch `gif-gallery` in xtalk_py (not merged, not pushed): `tools/gif_gallery.py`
