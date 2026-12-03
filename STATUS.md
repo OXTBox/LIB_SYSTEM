@@ -20,6 +20,8 @@ Where to start a session: the newest Update below (it says what comes next), the
   random ones. Failed items are tried again by the next run; `gif_log.bat` run from Windows (cmd.exe): works.
 - Found (ISSUES 0045, for x1-20): the Python window shows only the first frame of an animated GIF in a stack image
   (read in the code, not run); hidden runs draw the real FPS while GetFPS says 60.
+- His word later: the gallery stays local (f1-02 done; LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001 = his own run of
+  the new tool, 294/294); online only by his hand-picks. Plan: LIB_GIF/PLAN_VISUAL_HISTORY.md (f1-04, f1-08..f1-11).
 - His try: `LIB_BAT\gif_log.bat check_small`, then read LIB_GIF/ABOUT.md. Merge on his word. Next: f1-02 (ask
   first: where the Giant Gallery goes; it would sit best as LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001, local only), then f1-03 Sequence Launcher.
 
