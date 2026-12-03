@@ -48,3 +48,6 @@
 | [0044](0044_script_local_not_shared_above_its_line.md) | fixed (bridge branch hardware-examples) | a handler above a `local` line does not share it: own xtExFrame in raylib examples (core_delta_time lost its frame rate); xtalk_py shares it either way | 2 Dec 2026 |
 | [0045](0045_python_window_gif_first_frame_and_drawfps.md) | open | Python window shows only frame 1 of an animated GIF (frameCount etc. do nothing); hidden runs DrawFPS the real speed while GetFPS says 60 | 2 Dec 2026 |
 | [0046](0046_python_slow_redraw_project_map.md) | open | Project Map draws at ~160 ms a frame in the Python engine (342 controls; hidden recording) | 3 Dec 2026 |
+| [0047](0047_hidden_window_resize_draws_nothing.md) | worked around (LIB_GIF) | a hidden Python window that changes size draws nothing afterwards (Face Studio, energy editor black) | 3 Dec 2026 |
+| [0048](0048_emitters_opencard_before_stage_group.md) | open | energy editor: openCard looks for group "Stage" before it is made (Python engine) | 3 Dec 2026 |
+| [0049](0049_field_chunk_imagesource_not_drawn.md) | open (half done) | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
