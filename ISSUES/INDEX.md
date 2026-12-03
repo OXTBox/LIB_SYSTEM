@@ -51,3 +51,4 @@
 | [0047](0047_hidden_window_resize_draws_nothing.md) | worked around (LIB_GIF) | a hidden Python window that changes size draws nothing afterwards (Face Studio, energy editor black) | 3 Dec 2026 |
 | [0048](0048_emitters_opencard_before_stage_group.md) | open | energy editor: openCard looks for group "Stage" before it is made (Python engine) | 3 Dec 2026 |
 | [0049](0049_field_chunk_imagesource_not_drawn.md) | open (half done) | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
+| [0050](0050_sound_editor_needs_lib_sfx_in_python.md) | open | the sound editor needs LIB_SFX (Windows only): not in the Python engine, not recorded (the AUDIO shell is) | 3 Dec 2026 |
