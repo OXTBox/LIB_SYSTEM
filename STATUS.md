@@ -7,7 +7,7 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 3 December 2026 (Opus): f1-08 DONE: all 16 tools recorded as GIFs; on branches, waits for his look
+## Update 3 December 2026 (Opus): f1-08 DONE: all 16 tools recorded as GIFs; MERGED + PUSHED (his word); f1-11 shrink built (gif_log.py shrink: 423 -> 73 MB)
 - LIB_GIF `stack-recorder`: gif_log.py records ordinary stacks (`stack:` recipes, a fresh lcmcp harvest a run;
   reads real, writes sandboxed and listed); drags, wheel, right clicks, Shift, clicks by control name, popup
   menus, wait loops, engine:/args:. 16 recipes, TOOLS.txt all done. Log GIF_TOOLS_12_03_2026-0002 (local).
