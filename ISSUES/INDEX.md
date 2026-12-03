@@ -47,3 +47,4 @@
 | [0043](0043_raylib_minimized_waits_in_enddrawing.md) | worked around | a minimized raylib window waits inside EndDrawing (would hold LiveCode); also: Windows raylib counts no touch points | 2 Dec 2026 |
 | [0044](0044_script_local_not_shared_above_its_line.md) | fixed (bridge branch hardware-examples) | a handler above a `local` line does not share it: own xtExFrame in raylib examples (core_delta_time lost its frame rate); xtalk_py shares it either way | 2 Dec 2026 |
 | [0045](0045_python_window_gif_first_frame_and_drawfps.md) | open | Python window shows only frame 1 of an animated GIF (frameCount etc. do nothing); hidden runs DrawFPS the real speed while GetFPS says 60 | 2 Dec 2026 |
+| [0046](0046_python_slow_redraw_project_map.md) | open | Project Map draws at ~160 ms a frame in the Python engine (342 controls; hidden recording) | 3 Dec 2026 |
