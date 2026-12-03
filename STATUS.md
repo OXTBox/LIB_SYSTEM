@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026 (Opus): f1-08 DONE: all 16 tools recorded as GIFs; on branches, waits for his look
+- LIB_GIF `stack-recorder`: gif_log.py records ordinary stacks (`stack:` recipes, a fresh lcmcp harvest a run;
+  reads real, writes sandboxed and listed); drags, wheel, right clicks, Shift, clicks by control name, popup
+  menus, wait loops, engine:/args:. 16 recipes, TOOLS.txt all done. Log GIF_TOOLS_12_03_2026-0002 (local).
+- xtalk_py `binary-digest` (NEEDED by the LIB_GIF branch): sha1Digest, md5Digest, binaryDecode h/H, urlEncode,
+  urlDecode, the (detailed) files/folders, codepoint chunks (all measured in LiveCode, golden cases), the
+  mouseStack, the screenMouseLoc, the screenRects, a field chunk's imageSource (kept, not drawn).
+- ISSUES 0046-0049 (this branch). Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-03_GIF.md (branch stack-recorder).
+- Next (handoff order): f1-11 huge GIFs (biggest list, shrink, hand recordings), then the genre-word list (his OK).
+
 ## Update 2 December 2026, past midnight (Opus): his corrections in, all merged + pushed
 - Tags corrected by him (RTS for uDead; one genre word gone from his games, see the handoff); pages remade.
 - f1-09 APPROVED: OPERATING_PROMPT.md section 4 now asks for a fresh GIF when a tool UI, game or example changes.
