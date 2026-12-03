@@ -7,6 +7,20 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026, night (Opus): x1-21 Giant GIF Gallery RECORDED: all 227 examples + 67 games, waits for his look
+- His word: "Gif Gallery Go!". Branch `gif-gallery` in xtalk_py (not merged, not pushed): `tools/gif_gallery.py`
+  (examples / games / all / page; one process an item; frames piped to his Windows ffmpeg.exe; resumes where it
+  stopped) + a grab hook in `tools/run_example_xt.py` (default unchanged; test_xtpy 25/25).
+- Result: 294 GIFs, none failed, 422 MB, 15 s each, 15 frames a second, 480 wide, GPU (d3d12). In
+  `xtalk_py/run_files/gif_gallery/` (git-ignored: raylib pictures are CC-BY-NC): index.html (open it:
+  \\wsl$\Ubuntu\home\igame3d\projects\xtalk_py\run_files\gif_gallery\index.html), TIMINGS.md (load times; by hand
+  all 294 would take about 2.2 hours), timings.jsonl. Log: ~/projects/logs/gif_gallery_2026-12-02.log.
+- Games wait until really playing (loading screen gone, picture lit and moving), then Return + Space, then the
+  games survey's play. Thrmnlra's two questions are answered before recording (TITLE_TYPE).
+- Found for x1-20: SonnetGlaze calls `ceil` (7 errors); Simple_Test2 and demo look for btn "Next Preset" (16 errors,
+  the test host has no such button). 5 examples and 22 games ran slower than 16.7 ms a frame here (3 at once).
+- Next: his look at the gallery; merge on his word. Then x1-20 TOP TO BOTTOM TOTAL PYTHON REVIEW.
+
 ## Update 2 December 2026, late (Opus): x1-16 round 13 BUILT: the last three examples, 227 of 227; waits for his build.bat (718 exports) + look
 - His word: "last 3 raylib examples go!". Branch `bridge-calls-13` in xt3D_Raylib_Livecode_Bridge AND xtalk_py (not
   merged, not pushed): 21 calls (compute shaders + shader storage buffers made in the bridge on the driver's GL
