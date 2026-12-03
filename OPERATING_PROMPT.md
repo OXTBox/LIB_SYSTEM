@@ -80,6 +80,7 @@ A job is done when all of these are true, and not before:
 |---|---|
 | Tested, with the test kept and the count stated ("t49: 54 pass, both engines") | the LIB's `tests/` or `OXT-BEYOND/tests/` |
 | Committed on its branch, message ending with the session's co-author line | the repo |
+| A changed tool UI, game or example recorded again as a GIF (owner, 2 Dec 2026: f1-09), the GIF on the review list; tools from their recipe (`LIB_GIF/recipes/`), games and raylib examples by name in a settings file. GIFs stay out of git | `LIB_BAT/gif_log.bat <settings>` (LIB_GIF) |
 | Every file he should look at on the review list | `python3 -I LIB_DEV/tools/for_review.py add PATH "work" "warnings" "caveats"` |
 | The bubble marked done (its comment line again with `done`, or a `done:` line in `board.txt`) | `BOARD_COMMENTS.txt`, `ProjectMap/board.txt` |
 | His feedback logged as handled | `LIB_LLMOUT/LIB_DEV/FEEDBACK_HANDLED.txt` |

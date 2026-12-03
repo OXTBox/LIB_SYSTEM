@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026, past midnight (Opus): his corrections in, all merged + pushed
+- Tags corrected by him (RTS for uDead; one genre word gone from his games, see the handoff); pages remade.
+- f1-09 APPROVED: OPERATING_PROMPT.md section 4 now asks for a fresh GIF when a tool UI, game or example changes.
+- f1-10 history page SKIPPED (his word). f1-11 = huge GIFs (26 over 5 MB = 231 of 423 MB) re-recorded by him by
+  hand and minimized; then hand-picks.
+- START: LIB_DEV/PriorityTube/HANDOFF_2026-12-03_GIF.md.
+
 ## Update 2 December 2026, late night (Opus): gif-gallery MERGED; f1-01 LIB_GIF built, waits for his look
 - His word "merge": xtalk_py `gif-gallery` merged into main (not pushed).
 - f1-01 built: new local repo `LIB_GIF` (main = README + licences; branch `lib-gif` = the work; not on GitHub):
