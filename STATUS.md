@@ -22,6 +22,10 @@ Where to start a session: the newest Update below (it says what comes next), the
   (read in the code, not run); hidden runs draw the real FPS while GetFPS says 60.
 - His word later: the gallery stays local (f1-02 done; LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001 = his own run of
   the new tool, 294/294); online only by his hand-picks. Plan: LIB_GIF/PLAN_VISUAL_HISTORY.md (f1-04, f1-08..f1-11).
+- His answers: old x1-21 gallery DELETED; style list OK; VectorMap first. Built: f1-04 DONE (32 small pages for
+  GIF_LOG_12_02_2026-0001: raylib categories, styles from tags/game_styles.txt DRAFT with ? guesses, A-Z;
+  categories:/styles: settings); f1-08 started: tool recipes (recipes/*.txt), VectorMap recorded
+  (GIF_TOOLS_12_02_2026-0001, its check proves the keys). Left in f1-08: plain stacks (Project Map, Tube...).
 - His try: `LIB_BAT\gif_log.bat check_small`, then read LIB_GIF/ABOUT.md. Merge on his word. Next: f1-02 (ask
   first: where the Giant Gallery goes; it would sit best as LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001, local only), then f1-03 Sequence Launcher.
 
