@@ -7,6 +7,21 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 2 December 2026, late night (Opus): gif-gallery MERGED; f1-01 LIB_GIF built, waits for his look
+- His word "merge": xtalk_py `gif-gallery` merged into main (not pushed).
+- f1-01 built: new local repo `LIB_GIF` (main = README + licences; branch `lib-gif` = the work; not on GitHub):
+  ABOUT.md (every way we read, show, save GIFs in XT / xRay / Python, with gaps), `python/gif_log.py` = the GIF
+  Log maker (gif_gallery.py moved in): settings files (`settings/giant_gallery.txt`, `check_small.txt`), output
+  `LIB_GIF/GIF_LOGS/GIF_LOG_<MM_DD_YYYY>-NNNN` (git-ignored), carries on an unfinished log with the same settings.
+  Same GIFs every run: seeds fixed, an example's FPS counter shows 60 (game time); `tests/same_twice.sh` = 5 of 5
+  byte-identical. Runner `LIB_BAT/gif_log.bat check_small` (LIB_BAT branch `lib-gif`). xtalk_py branch `lib-gif`
+  removes tools/gif_gallery.py (grab hook stays). Check logs 0001-0003 in GIF_LOGS are mine (5-item checks).
+- Found: the Python window shows only the first frame of an animated GIF in a stack image (frameCount etc. do
+  nothing): for x1-20.
+- His try: `LIB_BAT\gif_log.bat check_small`, then read LIB_GIF/ABOUT.md. Merge on his word. Next: f1-02 (ask
+  first: where the Giant Gallery goes; it would sit best as LIB_GIF/GIF_LOGS/GIF_LOG_12_02_2026-0001, before
+  the check logs, renumbered), then f1-03 Sequence Launcher.
+
 ## Update 2 December 2026, night (Opus): x1-21 Giant GIF Gallery RECORDED: all 227 examples + 67 games, waits for his look
 - His word: "Gif Gallery Go!". Branch `gif-gallery` in xtalk_py (not merged, not pushed): `tools/gif_gallery.py`
   (examples / games / all / page; one process an item; frames piped to his Windows ffmpeg.exe; resumes where it
