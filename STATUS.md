@@ -20,6 +20,11 @@ Where to start a session: the newest Update below (it says what comes next), the
 - Found for x1-20: SonnetGlaze calls `ceil` (7 errors); Simple_Test2 and demo look for btn "Next Preset" (16 errors,
   the test host has no such button). 5 examples and 22 games ran slower than 16.7 ms a frame here (3 at once).
 - Next: his look at the gallery; merge on his word. Then x1-20 TOP TO BOTTOM TOTAL PYTHON REVIEW.
+- Later the same night, his word "Priority #1: Create LIB_GIF": tube rev 19 = f1-01 LIB_GIF (+ ABOUT of every GIF
+  method, gallery tool moved in, repeatable), f1-02 rename/rehome to LIB_PUBLIC/GIFs/GIF_LOG_12_02_2026-0001 (ask
+  first: public repo, CC-BY-NC, 422 MB), f1-03 Sequence Launcher (Escape = next item), f1-04 galleries by kind,
+  f1-05 ComfyGames gallery, f1-06 plan glow reveal by gradient wipes (xt3d), f1-07 neon pass + remake GIFs; then
+  x1-20. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-02_GIF.md.
 
 ## Update 2 December 2026, late (Opus): x1-16 round 13 BUILT: the last three examples, 227 of 227; waits for his build.bat (718 exports) + look
 - His word: "last 3 raylib examples go!". Branch `bridge-calls-13` in xt3D_Raylib_Livecode_Bridge AND xtalk_py (not
