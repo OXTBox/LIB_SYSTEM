@@ -14,7 +14,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 - k1-01: new local repo `LIB_KEYBINDS` (main = README/licence/CLAUDE.md; branch `lib-keybinds` = the work): PLAN.md
   (LIB_INPUT = held controls, LIB_KEYBINDS = command keys; one .txt format; Escape fixed; 4 questions, defaults
   taken), keys.txt (86 names, rawKey + raylib numbers), lib_keybinds.livecodescript (Keys.*), CATALOGUE.md (31 files
-  with keys in their code), t_keybinds 49/49 both engines. Not on GitHub (asks first).
+  with keys in their code), t_keybinds 54/54 both engines. Not on GitHub (asks first).
 - Next: k1-02 (F11 / F12 in the launcher through LIB_KEYBINDS), then m1-01.
 
 ## Update 3 December 2026, evening (Opus): his first Sequence Launcher try = TEST RUN; four new tasks top the tube
