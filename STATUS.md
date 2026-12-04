@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026, night (Opus): his answers in: keybinds into LIB_INPUT (pushed as a branch), Sequential Runner
+- His answers: user keybinds = the person's own override of our defaults from the Data folder, so it lives in
+  LIB_INPUT (branch `user-keybinds`, PUSHED to OXTBox on his word "can go to github as example"; main untouched).
+  The LIB_KEYBINDS repo is gone (never on GitHub). .txt yes; Escape fixed in the runner.
+- Sequence Launcher renamed **Sequential Runner** ("Sequencer" is kept for a bigger feature): LIB_GIF + LIB_DEV
+  branches now `sequential-runner`; files SequentialRunner.*, runner_keys, RUNNER_LOGS (his test run moved with it).
+  t_sequential_runner 45/45, t_user_keybinds 54/54, both engines.
+- Found: t48_lib_input has 2 old failures on main too (profile order; Hunter walk on beyond): not touched.
+- Next: k1-02 (F11 / F12 in the Sequential Runner through user keybinds), then m1-01.
+
 ## Update 3 December 2026, late evening (Opus): f1-17 fixed; k1-01 LIB_KEYBINDS built (plan + reader), both wait for his look
 - f1-17: a game or tool window closed during a run (Quit in the ... menu, or its close box) now ENDS the run; only
   Escape = next; Start goes on from the line after. LIB_GIF `sequence-launcher` 85a8d91, t_sequence_launcher 45/45

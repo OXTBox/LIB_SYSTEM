@@ -43,7 +43,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (local only: rights unsettled) |
 | `LIB_DATA` | the one Data folder every app loads and saves through (`Documents/Data`) |
 | `LIB_CONFIG` | the user's settings kept between runs (`Documents/My Games/Vibecode3D/Config/<section>.txt`, key<tab>value): `Config.Get` / `Config.Set`; first user the Game Player's ... > Options (29 Nov) |
-| `LIB_KEYBINDS` | command keys a person can change while a game or app runs (one press = one named action; `Keys.Load` / `Keys.Action(rawKey)`), files `Documents/Data/Keybinds/<App>_keybinds.txt`, key names `keys.txt` (rawKey + raylib numbers); held controls stay LIB_INPUT's (3 Dec) |
+| `LIB_INPUT` | the controls we build into our apps as named actions (`Input.Down("jump")`, presets, profiles, the Controls window); **user keybinds** (3 Dec): the person's own key overrides in `Documents/Data/Keybinds/<App>_keybinds.txt` (`lib_user_keybinds`, `Keys.Action(rawKey)`) |
 | `LIB_GIF` | GIFs: every way we read, show and save them (`ABOUT.md`), and the GIF Log maker (`python/gif_log.py` + `settings/`): games and raylib examples recorded hidden as GIFs, same pictures every run, logs in `GIF_LOGS/` (never in git) |
 | `LIB_GAD` | Galactica (Ed Zavada) reference; GAD = Generic Any Data; our Genetic Anomaly Detector |
 | `LIB_GENERICA` | a game's words as plain label files (Galactica's 533 labels; themes overlay a base): retheme by editing labels, not code |
