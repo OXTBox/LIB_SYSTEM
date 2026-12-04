@@ -7,6 +7,47 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026, late night (Opus): LIB_INPUT test faults fixed; k1-02 F11 / F12 recording built
+- His word: "clean up your LIB_INPUT error finds, then onto the F-keys".
+- LIB_INPUT `input-test-fixes`: Input.Profiles sorted (Default first); t48 steady (fixed seed, 40 ms a step:
+  the engine steps by time passed). 114/114 both engines x3 ON THAT BRANCH. ISSUES 0052. The LIB_INPUT folder is
+  checked out on `user-keybinds` (the runner needs it), which lacks the Profiles fix: t48 there = 113/114 until
+  both branches are merged.
+- k1-02 (LIB_GIF `sequential-runner` 211e601): F11 record / pause / on, F12 ends (game goes on), _01 _02 ...;
+  keys + clicks logged only while on; card pictures 10 a second -> ffmpeg GIF in the background. Keys through
+  LIB_INPUT user keybinds (LIB_INPUT folder now on branch `user-keybinds`). 67/67 both engines. Not tried by hand.
+- k1-02 after the advisor's look: Shift (run) held no longer blocks F11/F12; F11 refused in a raylib example item;
+  GIF speed = pictures really taken. 71/71. GIF command proven on Windows ffmpeg on the \\wsl$ path. Real Hunter
+  picture 5-7.5 ms headless. NOT run in real OXT-Beyond (no open process, no real F-key yet); no GIF of the runner
+  itself (no recipe). New bubble k1-03: F11/F12 inside raylib example windows (bridge side).
+- Next: m1-01 (LIB_MENU environment + contrasting popup buttons).
+
+## Update 3 December 2026, night (Opus): his answers in: keybinds into LIB_INPUT (pushed as a branch), Sequential Runner
+- His answers: user keybinds = the person's own override of our defaults from the Data folder, so it lives in
+  LIB_INPUT (branch `user-keybinds`, PUSHED to OXTBox on his word "can go to github as example"; main untouched).
+  The LIB_KEYBINDS repo is gone (never on GitHub). .txt yes; Escape fixed in the runner.
+- Sequence Launcher renamed **Sequential Runner** ("Sequencer" is kept for a bigger feature): LIB_GIF + LIB_DEV
+  branches now `sequential-runner`; files SequentialRunner.*, runner_keys, RUNNER_LOGS (his test run moved with it).
+  t_sequential_runner 45/45, t_user_keybinds 54/54, both engines.
+- Found: t48_lib_input has 2 old failures on main too (profile order; Hunter walk on beyond): not touched.
+- Next: k1-02 (F11 / F12 in the Sequential Runner through user keybinds), then m1-01.
+
+## Update 3 December 2026, late evening (Opus): f1-17 fixed; k1-01 LIB_KEYBINDS built (plan + reader), both wait for his look
+- f1-17: a game or tool window closed during a run (Quit in the ... menu, or its close box) now ENDS the run; only
+  Escape = next; Start goes on from the line after. LIB_GIF `sequence-launcher` 85a8d91, t_sequence_launcher 45/45
+  both engines. Not tried by hand yet. raylib examples still go on when their window shuts (Escape there is raylib's).
+- k1-01: new local repo `LIB_KEYBINDS` (main = README/licence/CLAUDE.md; branch `lib-keybinds` = the work): PLAN.md
+  (LIB_INPUT = held controls, LIB_KEYBINDS = command keys; one .txt format; Escape fixed; 4 questions, defaults
+  taken), keys.txt (86 names, rawKey + raylib numbers), lib_keybinds.livecodescript (Keys.*), CATALOGUE.md (31 files
+  with keys in their code), t_keybinds 54/54 both engines. Not on GitHub (asks first).
+- Next: k1-02 (F11 / F12 in the launcher through LIB_KEYBINDS), then m1-01.
+
+## Update 3 December 2026, evening (Opus): his first Sequence Launcher try = TEST RUN; four new tasks top the tube
+- Quit in the Game Player's ... menu did not leave the run (the launcher took the closed window as 'ended' = next).
+- Tube rev 46 top: f1-17 Quit ends the run; k1-01 new LIB_KEYBINDS; k1-02 launcher F11 = toggle recording, F12 = end;
+  m1-01 LIB_MENU: OXT-Beyond / LiveCode detection + contrasting popup button colours.
+- START: LIB_DEV/PriorityTube/HANDOFF_2026-12-03_KEYBINDS.md. Nothing built yet.
+
 ## Update 3 December 2026 (Opus): f1-08 DONE: all 16 tools recorded as GIFs; MERGED + PUSHED (his word); f1-11 shrink built (gif_log.py shrink: 423 -> 73 MB)
 - LIB_GIF `stack-recorder`: gif_log.py records ordinary stacks (`stack:` recipes, a fresh lcmcp harvest a run;
   reads real, writes sandboxed and listed); drags, wheel, right clicks, Shift, clicks by control name, popup
