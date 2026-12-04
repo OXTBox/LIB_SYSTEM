@@ -7,6 +7,15 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026, late night (Opus): LIB_INPUT test faults fixed; k1-02 F11 / F12 recording built
+- His word: "clean up your LIB_INPUT error finds, then onto the F-keys".
+- LIB_INPUT `input-test-fixes`: Input.Profiles sorted (Default first); t48 steady (fixed seed, 40 ms a step:
+  the engine steps by time passed). 114/114 both engines x3. ISSUES 0052.
+- k1-02 (LIB_GIF `sequential-runner` 211e601): F11 record / pause / on, F12 ends (game goes on), _01 _02 ...;
+  keys + clicks logged only while on; card pictures 10 a second -> ffmpeg GIF in the background. Keys through
+  LIB_INPUT user keybinds (LIB_INPUT folder now on branch `user-keybinds`). 67/67 both engines. Not tried by hand.
+- Next: m1-01 (LIB_MENU environment + contrasting popup buttons).
+
 ## Update 3 December 2026, night (Opus): his answers in: keybinds into LIB_INPUT (pushed as a branch), Sequential Runner
 - His answers: user keybinds = the person's own override of our defaults from the Data folder, so it lives in
   LIB_INPUT (branch `user-keybinds`, PUSHED to OXTBox on his word "can go to github as example"; main untouched).
