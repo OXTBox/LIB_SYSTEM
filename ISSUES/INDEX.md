@@ -53,3 +53,4 @@
 | [0049](0049_field_chunk_imagesource_not_drawn.md) | open (half done) | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
 | [0050](0050_sound_editor_needs_lib_sfx_in_python.md) | open | the sound editor needs LIB_SFX (Windows only): not in the Python engine, not recorded (the AUDIO shell is) | 3 Dec 2026 |
 | [0051](0051_oxt_beyond_default_colours_in_python.md) | open | Library, Comfy Games, BitEditor: OXT-Beyond default text colours without its dark mode in the Python window | 3 Dec 2026 |
+| [0052](0052_t48_profiles_order_and_hunter_timing.md) | fixed | t48 LIB_INPUT: profiles in disk order (library), Hunter walk by luck (test stepped faster than time) | 3 Dec 2026 |
