@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026, late evening (Opus): f1-17 fixed; k1-01 LIB_KEYBINDS built (plan + reader), both wait for his look
+- f1-17: a game or tool window closed during a run (Quit in the ... menu, or its close box) now ENDS the run; only
+  Escape = next; Start goes on from the line after. LIB_GIF `sequence-launcher` 85a8d91, t_sequence_launcher 45/45
+  both engines. Not tried by hand yet. raylib examples still go on when their window shuts (Escape there is raylib's).
+- k1-01: new local repo `LIB_KEYBINDS` (main = README/licence/CLAUDE.md; branch `lib-keybinds` = the work): PLAN.md
+  (LIB_INPUT = held controls, LIB_KEYBINDS = command keys; one .txt format; Escape fixed; 4 questions, defaults
+  taken), keys.txt (86 names, rawKey + raylib numbers), lib_keybinds.livecodescript (Keys.*), CATALOGUE.md (31 files
+  with keys in their code), t_keybinds 49/49 both engines. Not on GitHub (asks first).
+- Next: k1-02 (F11 / F12 in the launcher through LIB_KEYBINDS), then m1-01.
+
 ## Update 3 December 2026, evening (Opus): his first Sequence Launcher try = TEST RUN; four new tasks top the tube
 - Quit in the Game Player's ... menu did not leave the run (the launcher took the closed window as 'ended' = next).
 - Tube rev 46 top: f1-17 Quit ends the run; k1-01 new LIB_KEYBINDS; k1-02 launcher F11 = toggle recording, F12 = end;
