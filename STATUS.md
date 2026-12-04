@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 3 December 2026, evening (Opus): his first Sequence Launcher try = TEST RUN; four new tasks top the tube
+- Quit in the Game Player's ... menu did not leave the run (the launcher took the closed window as 'ended' = next).
+- Tube rev 46 top: f1-17 Quit ends the run; k1-01 new LIB_KEYBINDS; k1-02 launcher F11 = toggle recording, F12 = end;
+  m1-01 LIB_MENU: OXT-Beyond / LiveCode detection + contrasting popup button colours.
+- START: LIB_DEV/PriorityTube/HANDOFF_2026-12-03_KEYBINDS.md. Nothing built yet.
+
 ## Update 3 December 2026 (Opus): f1-08 DONE: all 16 tools recorded as GIFs; MERGED + PUSHED (his word); f1-11 shrink built (gif_log.py shrink: 423 -> 73 MB)
 - LIB_GIF `stack-recorder`: gif_log.py records ordinary stacks (`stack:` recipes, a fresh lcmcp harvest a run;
   reads real, writes sandboxed and listed); drags, wheel, right clicks, Shift, clicks by control name, popup
