@@ -12,7 +12,7 @@
 **Fix**: the runner shows a tool that opened hidden (`SQ.ShowItem`), as its own launcher already did for the runner.
 No tool file changed: AUDIO has to stay hidden when a game opens it. A tool that was open but hidden before the run is
 hidden again after its turn. Also: AUDIO's close box only hides it, so the runner would have waited on a window
-nobody sees; hidden now counts as closed and ends the run.
+nobody sees; a tool the runner had to show counts as closed when it hides again, and the run ends.
 
 **Checks**: t_sequential_runner 80/80 on both engines (the new ones failed before the fix); all 13 real tools show.
 
