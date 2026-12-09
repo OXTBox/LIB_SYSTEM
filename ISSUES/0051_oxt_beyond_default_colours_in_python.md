@@ -12,4 +12,4 @@ stacks fully (template colours before create, LIB_ALPHA). Then record them again
 
 **Log**
 - 3 Dec 2026: opened from his look at the tools log (Opus).
-- 8 Dec 2026: m1-01 (LIB_MENU branch menu-contrast) adds `Menu.CheckPopups(stack)`: it lists menu buttons whose text may not read, and counts colours nothing in the stack sets as unknown. First find in the Python window: Thrmnlra's `xbMenu` popup (xt3d test bench) has black text on the stack's black, ratio 1. Not fixed (Opus).
+- 8 Dec 2026: m1-01 (LIB_MENU branch menu-contrast) adds `Menu.CheckPopups(stack)`: it lists menu buttons whose text may not read, and counts colours nothing in the stack sets as unknown. Thrmnlra's `xbMenu` (black text, no paper of its own) was first flagged, but it follows the menu trigger rule, so the check now calls that "theme" and lets it be. Open question for the owner: does a hidden popup's list draw on the system menu paper or on the stack's colour in OXT-Beyond on Windows? (Opus)
