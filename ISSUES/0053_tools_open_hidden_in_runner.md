@@ -1,6 +1,6 @@
 # 0053: Sequential Runner: BitEditor and the AUDIO window open but never show
 
-**Status**: fixed (LIB_GIF branch `tools-show`, waits for his look and merge); not yet seen in a real window
+**Status**: fixed (LIB_GIF branch `tools-show`, waits for the merge); BitEditor seen in a real run 7 Dec, AUDIO still to be confirmed by the owner
 
 **What was seen** (owner, 3 Dec 2026, tube k1-04): the runner opened both tools, no window came up, 0 recordings.
 
@@ -21,3 +21,4 @@ nobody sees; a tool that is hidden now counts as closed and ends the run.
 
 **Log**
 - 7 Dec 2026: cause measured and fixed (Opus).
+- 7 Dec 2026, 21:45: owner's run: BitEditor recorded 3 times, GIFs made by the runner; AudioWindow opened, not recorded.
