@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 9 December 2026 (Opus): f1-06 neon glow reveal BUILT (his 4 answers in), branches `neon-reveal`, not merged
+- His answers: wipes as suggested (radial default, clock, diamonds, noise, + bars), glow stays on, XT simple stand-in,
+  soft like Vectrex. Plan + "What was built": LIB_SHADERS/NEON_REVEAL_PLAN.md.
+- Branches `neon-reveal` in LIB_SHADERS, xt3D_Raylib_Livecode_Bridge (off master), LIB_LOADING_SCREEN, xtalk_py,
+  Vibecode3D, LIB_GIF. Test OXT-BEYOND/tests/t84_neon_reveal.txt 17x2 PASS; t68+t69 114/114; xtalk_py test_native
+  6003/6003, test_xt3d 383/383. Logs GIF_LOGS/NEON_TRY_ON / _OFF_12_09_2026-0001 (3 games each, side by side).
+- Waits for his look (OXT-Beyond with xt3d: the example LIB_SHADERS/examples/neon_reveal_example.livecodescript, and
+  any game in the bench). XT: the stand-in turns outerGlow on in every game after a reveal (costs speed there).
+- Next: f1-07 (per-game neon setting + galleries again with `neon: on`) after his word.
+
 ## Update 3 December 2026, late night (Opus): LIB_INPUT test faults fixed; k1-02 F11 / F12 recording built
 - His word: "clean up your LIB_INPUT error finds, then onto the F-keys".
 - LIB_INPUT `input-test-fixes`: Input.Profiles sorted (Default first); t48 steady (fixed seed, 40 ms a step:
