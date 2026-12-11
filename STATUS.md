@@ -15,7 +15,11 @@ Where to start a session: the newest Update below (it says what comes next), the
 - From reading the code, not measured: the recorder waits out the loading screen, so the OPENING wipe is likely missing
   from most GIFs; a level change inside the 15 s can still show one (gLoadingBusy stays true
   until the wipe ends). Not changed: the owner's choice.
-- Next: his look (picks = f1-16), then m1-01.
+- His look, 11 Dec: today's xRay GIFs good, clear lines, but short of gameplay; the shrunk ones "look awful" (recipe F is
+  out); no opening wipes wanted, cut the warm-up. His own recordings (RUNNER_LOGS/2026-12-10_193353) are the gallery:
+  LIB_GIF branch `hand-gallery`, python/hand_gallery.py: GIF_HAND_12_11_2026-0001 (71 of games, 21.7 MB; SonnetRain
+  missing) and -0002_TRIMMED (warm-up cut without recompressing, 21.0 MB).
+- Next: his look, then m1-01.
 
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
 - Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
