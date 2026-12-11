@@ -10,4 +10,4 @@ goes: a real file of that name stays where it is and that run no longer sees it.
 **Also found**: hidden runs READ the person's real saved settings (Documents/My Games/Vibecode3D/Config). gif_log.py
 now pins the standard ones, so a personal glow never gets into a gallery.
 
-**Checks**: tests/test_stack.py 208/208.
+**Checks**: tests/test_stack.py 209/209 (a real app window too).
