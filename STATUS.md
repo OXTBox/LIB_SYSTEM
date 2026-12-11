@@ -12,7 +12,8 @@ Where to start a session: the newest Update below (it says what comes next), the
   Settings: LIB_GIF branch `neon-gallery`, settings/neon_gallery.txt (not merged). Trial = 10 Dec byte for byte.
 - 66 changed against the 2 Dec gallery. CorridorLab is identical: it draws its own polygons over the picture, no glow.
 - Same script errors as on 2 Dec: Simple_Test2 and demo 16 (btn "Next Preset" missing), SonnetGlaze 7 (no `ceil`).
-- Found: the recorder starts after the loading screen, so the OPENING wipe is not in any GIF (gLoadingBusy stays true
+- From reading the code, not measured: the recorder waits out the loading screen, so the OPENING wipe is likely missing
+  from most GIFs; a level change inside the 15 s can still show one (gLoadingBusy stays true
   until the wipe ends). Not changed: the owner's choice.
 - Next: his look (picks = f1-16), then m1-01.
 
