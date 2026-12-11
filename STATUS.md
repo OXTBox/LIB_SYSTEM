@@ -7,6 +7,15 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 11 December 2026 (Opus): f1-18 Neon Gallery RECORDED, waits for the owner's look
+- 67 of 67 games: LIB_GIF/GIF_LOGS/GIF_NEON_12_11_2026-0001 (90 MB), smaller copy ..._SHRUNK (18 MB). Local only.
+  Settings: LIB_GIF branch `neon-gallery`, settings/neon_gallery.txt (not merged). Trial = 10 Dec byte for byte.
+- 66 changed against the 2 Dec gallery. CorridorLab is identical: it draws its own polygons over the picture, no glow.
+- Same script errors as on 2 Dec: Simple_Test2 and demo 16 (btn "Next Preset" missing), SonnetGlaze 7 (no `ceil`).
+- Found: the recorder starts after the loading screen, so the OPENING wipe is not in any GIF (gLoadingBusy stays true
+  until the wipe ends). Not changed: the owner's choice.
+- Next: his look (picks = f1-16), then m1-01.
+
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
 - Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
   game's own (LIB_CONFIG section `neon_<game>`); OFF or DEFAULTS in it: the game follows every game's again.
