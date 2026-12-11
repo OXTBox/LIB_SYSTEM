@@ -17,7 +17,7 @@ Where to start a session: the newest Update below (it says what comes next), the
   until the wipe ends). Not changed: the owner's choice.
 - His look, 11 Dec: today's xRay GIFs good, clear lines, but short of gameplay; the shrunk ones "look awful" (recipe F is
   out); no opening wipes wanted, cut the warm-up. His own recordings (RUNNER_LOGS/2026-12-10_193353) are the gallery:
-  LIB_GIF branch `hand-gallery`, python/hand_gallery.py: GIF_HAND_12_11_2026-0001 (71 of games, 21.7 MB; SonnetRain
+  LIB_GIF branch `hand-gallery`, python/hand_gallery.py: GIF_HAND_12_11_2026-0001 (71 of games, 21.7 MB; SonnetArcade
   missing) and -0002_TRIMMED (warm-up cut without recompressing, 21.0 MB).
 - Next: his look, then m1-01.
 
