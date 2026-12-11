@@ -56,3 +56,5 @@
 | [0052](0052_t48_profiles_order_and_hunter_timing.md) | fixed | t48 LIB_INPUT: profiles in disk order (library), Hunter walk by luck (test stepped faster than time) | 3 Dec 2026 |
 | [0053](0053_tools_open_hidden_in_runner.md) | closed 8 Dec (merged) | Sequential Runner: BitEditor and AUDIO open but never show: saved hidden, `open stack` does not show them | 7 Dec 2026 |
 | [0054](0054_neon_traps_empty_is_zero_and_wsl_shader_path.md) | fixed | neon glow: `empty = 0` in the XT stand-in; shader files on \\wsl$ not read by the raylib DLL | 9 Dec 2026 |
+| [0055](0055_xt_glow_off_stayed_for_next_game.md) | fixed (branch glow-per-game) | XT engine: one game's glow Off stayed Off in the next game of the session | 10 Dec 2026 |
+| [0056](0056_python_delete_file_missing.md) | fixed (branch glow-per-game) | Python runtime: `delete file` was an error; hidden recordings read the person's own settings | 10 Dec 2026 |

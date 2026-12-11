@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel BUILT, branches `glow-per-game`, not merged
+- Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
+  game's own (LIB_CONFIG section `neon_<game>`); OFF or DEFAULTS in it: the game follows every game's again.
+- Branches: LIB_CONFIG (Config.Clear), LIB_SCREENS (t89 + t89 xRay), LIB_DEV, xt3D_Raylib_Livecode_Bridge, Vibecode3D
+  (ISSUES 0055), xtalk_py (ISSUES 0056), LIB_GIF (recordings pinned to the standard settings), LIB_SYSTEM.
+- Waits for his look. Next: the galleries again with the glow on (gallery look: his answer), then m1-01.
+
 ## Update 9 December 2026 (Opus): f1-06 neon glow reveal BUILT (his 4 answers in), branches `neon-reveal`, not merged
 - His answers: wipes as suggested (radial default, clock, diamonds, noise, + bars), glow stays on, XT simple stand-in,
   soft like Vectrex. Plan + "What was built": LIB_SHADERS/NEON_REVEAL_PLAN.md.
