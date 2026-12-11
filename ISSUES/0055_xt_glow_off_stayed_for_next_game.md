@@ -1,6 +1,6 @@
 # 0055: XT engine: one game's glow Off stayed Off in the next game
 
-**Status**: fixed on branch `glow-per-game` (Vibecode3D, and the generated xRay engine), not merged
+**Status**: fixed, merged 10 Dec 2026 (Vibecode3D, and the generated xRay engine)
 
 **What was seen** (10 Dec 2026, found by LIB_SCREENS t89 while building f1-07): game A's glow Off, then game B in
 the same session: B's glow stayed off, though nothing was saved for B.

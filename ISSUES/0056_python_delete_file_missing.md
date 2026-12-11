@@ -1,6 +1,6 @@
 # 0056: Python runtime: `delete file` was an error
 
-**Status**: fixed on branch `glow-per-game` (xtalk_py), not merged
+**Status**: fixed, merged 10 Dec 2026 (xtalk_py)
 
 **What was seen** (10 Dec 2026): `delete file tFile` stopped with "delete: can't delete that" (`Config.Clear` uses it).
 
