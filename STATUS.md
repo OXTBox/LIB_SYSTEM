@@ -22,6 +22,8 @@ Where to start a session: the newest Update below (it says what comes next), the
 - Key replay tried on his word (LIB_GIF branch `key-replay`, settings/neon_replay.txt): gif_log `game_play: replay` +
   `runs:` plays a Sequential Runner log's keys. Dot Maze Lean 54 dots (survey play: 0), Trench Run score 500 (100),
   Big Ball of Vectors 0 of 5 caught both ways (random agents). Log NEON_REPLAY_12_11_2026-0001; two runs identical.
+- All games, his word: GIF_REPLAY_12_11_2026-0001 (50 MB) + control GIF_SURVEY_CHECK_12_11_2026-0001; COMPARE.md in
+  the replay log: his keys better in 16 games, the usual play better in ~12 (mostly racers), 7 had no keys.
 - Next: his look, then m1-01.
 
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
