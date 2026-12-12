@@ -12,8 +12,8 @@ Where to start a session: the newest Update below (it says what comes next), the
   preOpenStack changes cards. Measured in 9.6.3, fixed (xtalk_py `lock-messages`); the editor script is unchanged. ISSUES 0048.
 - f1-13 BitEditor glyph pictures: drawn now; a script's textHeight counts too (xtalk_py `glyph-pictures`, which
   contains `lock-messages`). ISSUES 0049.
-- Checked: full test list; 67 games before and after `lock-messages` (no new errors); 16 tools recorded before and after
-  both: only Emitters (0 errors, was 4) and BitEditor changed. The games were not run again after `glyph-pictures`.
+- Checked: full test list; 67 games before and on both branches (no new errors); 16 tools recorded before and after
+  both: only Emitters (0 errors, was 4) and BitEditor changed.
 - Session 2026-12-11_2009 frozen (LIB_VectorMap `session-maps-12dec`); the three `grid-plan` branches deleted.
 - Nothing merged, nothing pushed. Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-13.md.
 
