@@ -24,7 +24,9 @@ Where to start a session: the newest Update below (it says what comes next), the
   Big Ball of Vectors 0 of 5 caught both ways (random agents). Log NEON_REPLAY_12_11_2026-0001; two runs identical.
 - All games, his word: GIF_REPLAY_12_11_2026-0001 (50 MB) + control GIF_SURVEY_CHECK_12_11_2026-0001; COMPARE.md in
   the replay log: his keys better in 16 games, the usual play better in ~12 (mostly racers), 7 had no keys.
-- Next: his look, then m1-01.
+- HIS PICK, 11 Dec: "the best results" = GIF_HAND_12_11_2026-0002_TRIMMED (his own recordings, warm-up cut). It is the
+  gallery; the xRay logs (GIF_NEON, GIF_REPLAY, GIF_SURVEY_CHECK) are trials. Branches neon-gallery, hand-gallery,
+  key-replay (LIB_GIF) + neon-gallery (LIB_SYSTEM) wait for his merge word. Next: f1-16 picks online from it, or m1-01.
 
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
 - Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
