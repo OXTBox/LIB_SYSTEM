@@ -7,6 +7,18 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 11 December 2026, late night (Opus): n-78f67f16 VectorMap step 2 PLANNED + BUILT, waits for the owner's look
+- Plan (LIB_VectorMap/PLAN.md "Step 2 plan"), his answers: working session, all maps now, calendar, roads first.
+- A working session = commits with no 3-hour quiet spell: 53 sessions 11 Nov - 11 Dec (52 frozen as
+  LIB_VectorMap/maps/sessions/*.vmap). Branch names of deleted branches come back from merge commits. Habit: run
+  `tools/make_vectormap.py --all-sessions` at each session start.
+- Calendar grid with roads: tools/make_grid.py -> maps/grid.vgrid (52 sessions, 654 buildings, 385 roads); card
+  LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript, LIB_VectorMap/VectorGrid.exe. Tests all pass (both engines).
+- Speed headless: 46-55 ms a frame (day card 8). Not measured in a real window.
+- Branch `grid-plan` in LIB_VectorMap, LIB_DEV, LIB_SYSTEM. Not merged, not pushed. Before a push: some frozen maps
+  quote commit subjects with words the public rules keep out (the old engine's version, "shooters").
+- Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-12_LATE.md.
+
 ## Update 11 December 2026 (Opus): f1-18 Neon Gallery RECORDED, waits for the owner's look
 - 67 of 67 games: LIB_GIF/GIF_LOGS/GIF_NEON_12_11_2026-0001 (90 MB), smaller copy ..._SHRUNK (18 MB). Local only.
   Settings: LIB_GIF branch `neon-gallery`, settings/neon_gallery.txt (not merged). Trial = 10 Dec byte for byte.
