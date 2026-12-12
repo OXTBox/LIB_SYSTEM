@@ -58,3 +58,4 @@
 | [0054](0054_neon_traps_empty_is_zero_and_wsl_shader_path.md) | fixed | neon glow: `empty = 0` in the XT stand-in; shader files on \\wsl$ not read by the raylib DLL | 9 Dec 2026 |
 | [0055](0055_xt_glow_off_stayed_for_next_game.md) | fixed (merged 10 Dec) | XT engine: one game's glow Off stayed Off in the next game of the session | 10 Dec 2026 |
 | [0056](0056_python_delete_file_missing.md) | fixed (merged 10 Dec) | Python runtime: `delete file` was an error; hidden recordings read the person's own settings | 10 Dec 2026 |
+| [0057](0057_games_survey_darker_for_a_while.md) | open | a games survey drew 16 games darker for a few minutes (xtalk_py; not a code change) | 12 Dec 2026 |
