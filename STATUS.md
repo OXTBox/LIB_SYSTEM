@@ -7,6 +7,29 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 11 December 2026 (Opus): f1-18 Neon Gallery RECORDED, waits for the owner's look
+- 67 of 67 games: LIB_GIF/GIF_LOGS/GIF_NEON_12_11_2026-0001 (90 MB), smaller copy ..._SHRUNK (18 MB). Local only.
+  Settings: LIB_GIF branch `neon-gallery`, settings/neon_gallery.txt (not merged). Trial = 10 Dec byte for byte.
+- 66 changed against the 2 Dec gallery. CorridorLab is identical: it draws its own polygons over the picture, no glow.
+- Same script errors as on 2 Dec: Simple_Test2 and demo 16 (btn "Next Preset" missing), SonnetGlaze 7 (no `ceil`).
+- From reading the code, not measured: the recorder waits out the loading screen, so the OPENING wipe is likely missing
+  from most GIFs; a level change inside the 15 s can still show one (gLoadingBusy stays true
+  until the wipe ends). Not changed: the owner's choice.
+- His look, 11 Dec: today's xRay GIFs good, clear lines, but short of gameplay; the shrunk ones "look awful" (recipe F is
+  out); no opening wipes wanted, cut the warm-up. His own recordings (RUNNER_LOGS/2026-12-10_193353) are the gallery:
+  LIB_GIF branch `hand-gallery`, python/hand_gallery.py: GIF_HAND_12_11_2026-0001 (71 of games, 21.7 MB; SonnetArcade
+  missing) and -0002_TRIMMED (warm-up cut without recompressing, 21.0 MB).
+- Key replay tried on his word (LIB_GIF branch `key-replay`, settings/neon_replay.txt): gif_log `game_play: replay` +
+  `runs:` plays a Sequential Runner log's keys. Dot Maze Lean 54 dots (survey play: 0), Trench Run score 500 (100),
+  Big Ball of Vectors 0 of 5 caught both ways (random agents). Log NEON_REPLAY_12_11_2026-0001; two runs identical.
+- All games, his word: GIF_REPLAY_12_11_2026-0001 (50 MB) + control GIF_SURVEY_CHECK_12_11_2026-0001; COMPARE.md in
+  the replay log: his keys better in 16 games, the usual play better in ~12 (mostly racers), 7 had no keys.
+- HIS PICK, 11 Dec: "the best results" = GIF_HAND_12_11_2026-0002_TRIMMED (his own recordings, warm-up cut). It is the
+  gallery; the xRay logs (GIF_NEON, GIF_REPLAY, GIF_SURVEY_CHECK) are trials. Branches neon-gallery, hand-gallery,
+  key-replay (LIB_GIF) + neon-gallery (LIB_SYSTEM) wait for his merge word.
+- Night: on his word the gallery went ONLINE (LIB_GIF main, pushed; GIF_TOOLS_12_03 log removed); post = discussion 10.
+  He removed every other log. Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-12.md (tube top n-78f67f16, plan).
+
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
 - Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
   game's own (LIB_CONFIG section `neon_<game>`); OFF or DEFAULTS in it: the game follows every game's again.
