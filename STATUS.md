@@ -14,7 +14,7 @@ Where to start a session: the newest Update below (it says what comes next), the
   `tools/make_vectormap.py --all-sessions` at each session start.
 - Calendar grid with roads: tools/make_grid.py -> maps/grid.vgrid (52 sessions, 654 buildings, 385 roads); card
   LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript, LIB_VectorMap/VectorGrid.exe. Tests all pass (both engines).
-- Speed headless: 46-55 ms a frame (day card 8). Not measured in a real window.
+- 12 Dec, his look: roads dropped, plots closer, buildings spaced by their repo label; headless 26-37 ms a frame (day card 8). Not measured in a real window.
 - Branch `grid-plan` in LIB_VectorMap, LIB_DEV, LIB_SYSTEM. Not merged, not pushed. Before a push: some frozen maps
   quote commit subjects with words the public rules keep out (the old engine's version, "shooters").
 - Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-12_LATE.md.
