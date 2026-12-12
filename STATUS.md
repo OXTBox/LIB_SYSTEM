@@ -26,7 +26,9 @@ Where to start a session: the newest Update below (it says what comes next), the
   the replay log: his keys better in 16 games, the usual play better in ~12 (mostly racers), 7 had no keys.
 - HIS PICK, 11 Dec: "the best results" = GIF_HAND_12_11_2026-0002_TRIMMED (his own recordings, warm-up cut). It is the
   gallery; the xRay logs (GIF_NEON, GIF_REPLAY, GIF_SURVEY_CHECK) are trials. Branches neon-gallery, hand-gallery,
-  key-replay (LIB_GIF) + neon-gallery (LIB_SYSTEM) wait for his merge word. Next: f1-16 picks online from it, or m1-01.
+  key-replay (LIB_GIF) + neon-gallery (LIB_SYSTEM) wait for his merge word.
+- Night: on his word the gallery went ONLINE (LIB_GIF main, pushed; GIF_TOOLS_12_03 log removed); post = discussion 10.
+  He removed every other log. Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-12.md (tube top n-78f67f16, plan).
 
 ## Update 10 December 2026 (Opus): f1-07 THIS GAME ONLY in the Glow panel: tried by the owner, MERGED + PUSHED
 - Glow panel: new first row THIS GAME ONLY (xRay and the Game Player). ON copies the settings for every game into that
