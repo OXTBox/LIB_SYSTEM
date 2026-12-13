@@ -1,6 +1,6 @@
 # 0058: the Python window lets a see-through graphic take the click; the real engines don't
 
-**Status**: open in xtalk_py (for x1-20); the Energy Editor itself is fixed on LIB_EMITTERS `popup-ink`
+**Status**: open in xtalk_py (for x1-20); the Energy Editor itself is fixed and merged 12 Dec (LIB_EMITTERS)
 
 **What the owner saw** (12 Dec 2026): Power, Element, Form, View, Help at the top of the Energy Editor open no menus.
 

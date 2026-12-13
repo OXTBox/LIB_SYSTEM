@@ -49,8 +49,8 @@
 | [0045](0045_python_window_gif_first_frame_and_drawfps.md) | open | Python window shows only frame 1 of an animated GIF (frameCount etc. do nothing); hidden runs DrawFPS the real speed while GetFPS says 60 | 2 Dec 2026 |
 | [0046](0046_python_slow_redraw_project_map.md) | open | Project Map draws at ~160 ms a frame in the Python engine (342 controls; hidden recording) | 3 Dec 2026 |
 | [0047](0047_hidden_window_resize_draws_nothing.md) | worked around (LIB_GIF) | a hidden Python window that changes size draws nothing afterwards (Face Studio, energy editor black) | 3 Dec 2026 |
-| [0048](0048_emitters_opencard_before_stage_group.md) | fixed (branch lock-messages) | energy editor: openCard looks for group "Stage" before it is made (Python engine) | 3 Dec 2026 |
-| [0049](0049_field_chunk_imagesource_not_drawn.md) | fixed (branch glyph-pictures) | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
+| [0048](0048_emitters_opencard_before_stage_group.md) | fixed | energy editor: openCard looks for group "Stage" before it is made (Python engine) | 3 Dec 2026 |
+| [0049](0049_field_chunk_imagesource_not_drawn.md) | fixed | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
 | [0050](0050_sound_editor_needs_lib_sfx_in_python.md) | open | the sound editor needs LIB_SFX (Windows only): not in the Python engine, not recorded (the AUDIO shell is) | 3 Dec 2026 |
 | [0051](0051_oxt_beyond_default_colours_in_python.md) | open | Library, Comfy Games, BitEditor: OXT-Beyond default text colours without its dark mode in the Python window | 3 Dec 2026 |
 | [0052](0052_t48_profiles_order_and_hunter_timing.md) | fixed | t48 LIB_INPUT: profiles in disk order (library), Hunter walk by luck (test stepped faster than time) | 3 Dec 2026 |

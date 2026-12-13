@@ -1,6 +1,6 @@
 # 0049: the imageSource of a char in a field is kept but not drawn (Python engine)
 
-**Status**: fixed for fields with a fixed line height, 12 Dec 2026, xtalk_py branch `glyph-pictures` (not merged yet)
+**Status**: fixed for fields with a fixed line height, merged 12 Dec 2026 (xtalk_py)
 
 **What we saw** (3 Dec 2026, LIB_GIF f1-08): BitEditor's glyph list sets `the imageSource of char 9 of line N of
 field "Glyphs"` (each glyph's picture in its line). xtalk_py did not know the property on a chunk: "no such

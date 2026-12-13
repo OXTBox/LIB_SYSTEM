@@ -1,6 +1,6 @@
 # 0048: energy editor: openCard looks for group "Stage" before it is made (Python engine)
 
-**Status**: fixed 12 Dec 2026 on xtalk_py branch `lock-messages` (not merged yet)
+**Status**: fixed and merged 12 Dec 2026 (xtalk_py)
 
 **What we saw** (3 Dec 2026, LIB_GIF f1-08, energy_editor.livecodescript opened hidden from a fresh harvest)
 - 4 script errors: `openCard card "Editor" of stack "energy_editor": no such object: group "Stage"`. The stage is
