@@ -60,3 +60,4 @@
 | [0056](0056_python_delete_file_missing.md) | fixed (merged 10 Dec) | Python runtime: `delete file` was an error; hidden recordings read the person's own settings | 10 Dec 2026 |
 | [0057](0057_games_survey_darker_for_a_while.md) | open | a games survey drew 16 games darker for a few minutes (xtalk_py; not a code change) | 12 Dec 2026 |
 | [0058](0058_python_see_through_graphic_takes_clicks.md) | open | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
+| [0059](0059_unlock_messages_undoes_callers_lock.md) | fixed (LIB_SCREENS menu-maker-1) | `unlock messages` in a helper undoes the caller's lock: 70 times slower in the IDE | 13 Dec 2026 |
