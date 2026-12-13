@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 12 December 2026 (Opus): f1-12 and f1-13 BUILT, wait for the owner's look
+- f1-12 energy editor errors: the Python engine ignored `lock messages` and sent openCard to the wrong card when
+  preOpenStack changes cards. Measured in 9.6.3, fixed (xtalk_py `lock-messages`); the editor script is unchanged. ISSUES 0048.
+- f1-13 BitEditor glyph pictures: drawn now; a script's textHeight counts too (xtalk_py `glyph-pictures`, which
+  contains `lock-messages`). ISSUES 0049.
+- Checked: full test list; 67 games before and on both branches (no new errors); 16 tools recorded before and after
+  both: only Emitters (0 errors, was 4) and BitEditor changed.
+- Session 2026-12-11_2009 frozen (LIB_VectorMap `session-maps-12dec`); the three `grid-plan` branches deleted.
+- Nothing merged, nothing pushed. Next: LIB_DEV/PriorityTube/HANDOFF_2026-12-13.md.
+
 ## Update 11 December 2026, late night (Opus): n-78f67f16 VectorMap step 2 PLANNED + BUILT, waits for the owner's look
 - Plan (LIB_VectorMap/PLAN.md "Step 2 plan"), his answers: working session, all maps now, calendar, roads first.
 - A working session = commits with no 3-hour quiet spell: 53 sessions 11 Nov - 11 Dec (52 frozen as
