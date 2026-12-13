@@ -7,6 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 13 December 2026, later (Opus): s1-05 built, waits for the owner's look; then s1-06
+- LIB_SCREENS `menu-maker-2`: colours, shadow, glow, the lit item (arrows, Enter, mouse). Not merged, not pushed.
+
 ## Update 13 December 2026 (Opus): the Menu Screen Maker is built; next = s1-05
 - Start: `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_MENU_SCREENS.md`. Plan: `LIB_SCREENS/MENU_SCREENS_BIG_PLAN.md` (s1-04 to s1-19, the owner's word).
 - Done: s1-03 step 1 (the owner: "looking good") and s1-04 (the tool keeps the owner's layout). ISSUES 0059 fixed.
