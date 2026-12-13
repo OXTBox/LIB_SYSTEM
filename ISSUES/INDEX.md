@@ -59,3 +59,4 @@
 | [0055](0055_xt_glow_off_stayed_for_next_game.md) | fixed (merged 10 Dec) | XT engine: one game's glow Off stayed Off in the next game of the session | 10 Dec 2026 |
 | [0056](0056_python_delete_file_missing.md) | fixed (merged 10 Dec) | Python runtime: `delete file` was an error; hidden recordings read the person's own settings | 10 Dec 2026 |
 | [0057](0057_games_survey_darker_for_a_while.md) | open | a games survey drew 16 games darker for a few minutes (xtalk_py; not a code change) | 12 Dec 2026 |
+| [0058](0058_python_see_through_graphic_takes_clicks.md) | open | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
