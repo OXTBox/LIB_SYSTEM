@@ -10,7 +10,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 ## Update 14 December 2026 (Opus): s1-24, the Fade slider, is built; waits for the owner's look
 - LIB_SCREENS `menu-maker-fade` (not merged, not pushed): slider on the Game tab, `fade` in the menu file, tests/t95_fade.txt.
 - LIB_VectorMap `session-maps-14dec` (not merged): the evening of 13 Dec frozen. The old branches named in the 13 Dec handoff are deleted (all were in main).
-- Next: s1-06, ready-made actions and grey items, on `menu-maker-3`; start from `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_END.md`.
+- Next: s1-06, ready-made actions and grey items, on `menu-maker-3`; start from `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
 
 ## Update 13 December 2026, end of the day (Opus): the owner's tabs and vector letters in the Menu Screen Maker, MERGED + PUSHED; next = s1-24, the Fade slider
 - Start: `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_END.md`. The owner: "Super great, everything appears to work great".
