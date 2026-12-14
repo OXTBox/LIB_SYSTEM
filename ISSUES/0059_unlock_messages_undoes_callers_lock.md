@@ -1,6 +1,6 @@
 # 0059: "unlock messages" in a helper undoes the caller's lock: 70 times slower in the IDE
 
-**Status**: fixed in LIB_SCREENS `menu-maker-1` (13 Dec 2026, not merged); the same pattern stands elsewhere, harmless so far
+**Status**: fixed in LIB_SCREENS (13 Dec 2026, merged); the same pattern stands elsewhere, harmless so far
 
 **What was seen**: every change in the Menu Screen Maker took 215 ms in OXT-Beyond's IDE; with no window nothing showed.
 
