@@ -7,6 +7,15 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 13 December 2026, later night (Opus): the Menu Screen Maker with colours and the lit item, MERGED + PUSHED; next = s1-06
+- Start: `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_NIGHT.md`. The owner on s1-05: "looking great". Everything of 13 Dec is on main.
+- Post: LIB_PUBLIC/posts/2026-12-13_menu_screen_maker.md.
+
+## Update 13 December 2026 (Opus): the Menu Screen Maker is built; next = s1-05
+- Plan: `LIB_SCREENS/MENU_SCREENS_BIG_PLAN.md` (s1-04 to s1-19, the owner's word).
+- Done: s1-03 step 1 (the owner: "looking good") and s1-04 (the tool keeps the owner's layout). ISSUES 0059 fixed.
+- NOT merged, NOT pushed: LIB_SCREENS `menu-maker-1`, LIB_DEV `menu-maker-plan`, LIB_SYSTEM `issue-0059-message-lock`, LIB_VectorMap `session-maps-13dec`.
+
 ## Update 12 December 2026, late night (Opus): everything below MERGED + PUSHED; next = s1-03, menu screens
 - Also in: popup text black in LiveCode, white in OXT-Beyond, set just before `popup` (LIB_MENU and nine other projects),
   and the Energy Editor's menu titles and way back from About (owner: the button is there and works).
