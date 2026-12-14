@@ -7,7 +7,7 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 13 December 2026, late (Opus): games play under the menu in the Menu Screen Maker, MERGED + PUSHED; next = s1-06
+## Update 13 December 2026, late (Opus): games play under the menu in the Menu Screen Maker, MERGED + PUSHED; next = s1-22, vector letters (LIB_SCREENS/VECTOR_TEXT_PLAN.md)
 - Start: `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_LATE.md`. The owner: "everything is looking excellent".
 - Post: LIB_PUBLIC/posts/2026-12-13_games_under_the_menu.md.
 
