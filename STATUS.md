@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 14 December 2026 (Opus): s1-24, the Fade slider, MERGED (not pushed); next = s1-06
+- The owner: "looks excellent". LIB_SCREENS: slider on the Game tab, `fade` in the menu file, tests/t95_fade.txt.
+- LIB_VectorMap: the evening of 13 Dec frozen. The old branches named in the 13 Dec handoff are deleted (all were in main).
+- Next: s1-06, ready-made actions and grey items, on `menu-maker-3`; start from `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
+
 ## Update 13 December 2026, end of the day (Opus): the owner's tabs and vector letters in the Menu Screen Maker, MERGED + PUSHED; next = s1-24, the Fade slider
 - Start: `LIB_DEV/PriorityTube/HANDOFF_2026-12-13_END.md`. The owner: "Super great, everything appears to work great".
 - Post: LIB_PUBLIC/posts/2026-12-13_vector_letters.md.
