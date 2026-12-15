@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 14 December 2026, late evening (Opus): s1-08 lists that fill themselves BUILT on `menu-maker-5` (LIB_SCREENS, LIB_DEV); waits for the owner's look
+- The owner on s1-07: "the lists are working very well"; his scroll bar toggle built (menu-maker-4); tube: s1-07 done.
+- s1-08: `each: level` in an item's line; the Maker's "and is a line for each"; Game Player's Player.MenuList. tests/t99. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
+
 ## Update 14 December 2026, evening (Opus): s1-07 long lists scroll BUILT on `menu-maker-4` (LIB_SCREENS, LIB_DEV), waits for the owner's look
 - s1-06 was merged + pushed earlier today (post: discussion 18). The tube put s1-07 first, so the Screen / Sound / Controls pages wait for s1-17.
 - A menu longer than its place scrolls (keys, wheel, thin bar); `lines` in the menu file; Maker row "Lines shown". tests/t98. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
