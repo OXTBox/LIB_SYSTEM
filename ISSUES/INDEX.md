@@ -62,3 +62,4 @@
 | [0058](0058_python_see_through_graphic_takes_clicks.md) | open | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
 | [0059](0059_unlock_messages_undoes_callers_lock.md) | fixed (merged 13 Dec) | `unlock messages` in a helper undoes the caller's lock: 70 times slower in the IDE | 13 Dec 2026 |
 | [0060](0060_gif_filename_from_wsl_slow.md) | worked round (menu-maker-6) | `set the filename` of a GIF from \\wsl$ takes 1.7 to 14 s in OXT-Beyond on Windows; read the bytes instead | 14 Dec 2026 |
+| [0061](0061_raylib_gif_reader_crashes_on_optimized_gifs.md) | worked round (game-list-xray) | `xt3d_LoadImageAnim` closes the program on some optimized GIFs (Antack frames 1-10); xRay plays only whole-picture copies (small_gifs.py --xray) | 15 Dec 2026 |
