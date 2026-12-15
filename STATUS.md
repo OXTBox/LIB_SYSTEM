@@ -7,6 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 14 December 2026, night (Opus): s1-07 + scroll bar switch + s1-08 hand-tested by the owner, MERGED + PUSHED, post 2026-12-14_lists.md
+- LIB_SCREENS, LIB_DEV, LIB_SYSTEM on main. Next: s1-09 small GIFs; new s1-25 uDead real game test (above s1-23). Handoff: `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`, last section.
+
 ## Update 14 December 2026, late evening (Opus): s1-08 lists that fill themselves BUILT on `menu-maker-5` (LIB_SCREENS, LIB_DEV); waits for the owner's look
 - The owner on s1-07: "the lists are working very well"; his scroll bar toggle built (menu-maker-4); tube: s1-07 done.
 - s1-08: `each: level` in an item's line; the Maker's "and is a line for each"; Game Player's Player.MenuList. tests/t99. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
