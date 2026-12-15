@@ -7,6 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 14 December 2026, night (Opus): s1-11 the GAMES list BUILT on `menu-maker-7` (LIB_SCREENS, LIB_DEV); waits for the owner's look
+- LIB_SCREENS/games (GameList card script, GAMES_menu.txt, GameList.exe); tried live in OXT-Beyond with two games. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
+
 ## Update 14 December 2026, late night (Opus): s1-09 done (the owner picked "thin"), s1-10 pictures beside items BUILT on `menu-maker-6`; next s1-11 GAMES list
 - LIB_GIF small_gifs.py (copies + stills), LIB_SCREENS picture setting + Maker "Pictures", ISSUES 0060 (GIF by filename from \\wsl$: seconds). Handoff: `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`, last section.
 
