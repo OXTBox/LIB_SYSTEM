@@ -61,3 +61,4 @@
 | [0057](0057_games_survey_darker_for_a_while.md) | open | a games survey drew 16 games darker for a few minutes (xtalk_py; not a code change) | 12 Dec 2026 |
 | [0058](0058_python_see_through_graphic_takes_clicks.md) | open | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
 | [0059](0059_unlock_messages_undoes_callers_lock.md) | fixed (merged 13 Dec) | `unlock messages` in a helper undoes the caller's lock: 70 times slower in the IDE | 13 Dec 2026 |
+| [0060](0060_gif_filename_from_wsl_slow.md) | worked round (menu-maker-6) | `set the filename` of a GIF from \\wsl$ takes 1.7 to 14 s in OXT-Beyond on Windows; read the bytes instead | 14 Dec 2026 |
