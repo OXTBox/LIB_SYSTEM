@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 14 December 2026, evening (Opus): s1-07 long lists scroll BUILT on `menu-maker-4` (LIB_SCREENS, LIB_DEV), waits for the owner's look
+- s1-06 was merged + pushed earlier today (post: discussion 18). The tube put s1-07 first, so the Screen / Sound / Controls pages wait for s1-17.
+- A menu longer than its place scrolls (keys, wheel, thin bar); `lines` in the menu file; Maker row "Lines shown". tests/t98. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
+
 ## Update 14 December 2026 (Opus): s1-24, the Fade slider, MERGED + PUSHED; next = s1-06
 - The owner: "looks excellent". LIB_SCREENS: slider on the Game tab, `fade` in the menu file, tests/t95_fade.txt.
 - LIB_VectorMap: the evening of 13 Dec frozen. The old branches named in the 13 Dec handoff are deleted (all were in main).
