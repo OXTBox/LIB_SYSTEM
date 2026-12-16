@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 15 December 2026, evening (Opus): s1-12 and s1-13 MERGED + PUSHED; s1-14 My script BUILT on `menu-script`, waits for the owner's look
+- s1-14: Does > My script runs the item's own handler (Item.<id>) from a script beside the menu file; the Maker's Script tab writes
+  it, checked as typed. LIB_SCREENS + LIB_DEV + LIB_SYSTEM (ISSUES 0062) on `menu-script`, not merged, not pushed. Handoff: last
+  section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-15.md`. Next after his look: s1-15 (a name to type).
+
 ## Update 14 December 2026, night (Opus): s1-11 the GAMES list BUILT on `menu-maker-7` (LIB_SCREENS, LIB_DEV); waits for the owner's look
 - LIB_SCREENS/games (GameList card script, GAMES_menu.txt, GameList.exe); tried live in OXT-Beyond with two games. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-14.md`.
 
