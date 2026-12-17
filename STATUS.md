@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 16 December 2026 (Opus): s1-17 Screen and Sound pages BUILT on `option-pages`, waits for the owner's look
+- s1-13 .. s1-16 are merged and pushed (15 Dec). s1-17: 2 of its 3 pages: SCREEN and SOUND are text page files (his choice) over the
+  menu, settings stepped with Left / Right and kept; the Game Player answers Hiding (engine cull default). CONTROLS keeps LIB_INPUT's
+  window: its page is tube s1-26. Branches `option-pages` in LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM (this note); not merged,
+  not pushed. Handoff: last section of `LIB_DEV/PriorityTube/HANDOFF_2026-12-15.md`. Tests t110, t111; every LIB_SCREENS test passes.
+- New inbox of 16 Dec (LIB_STYK, LIB_TRACE, LIB_FONT) put on the tube as st-01, tr-01, fo-01; nothing built.
+
 ## Update 15 December 2026, evening (Opus): s1-12 and s1-13 MERGED + PUSHED; s1-14 My script BUILT on `menu-script`, waits for the owner's look
 - s1-14: Does > My script runs the item's own handler (Item.<id>) from a script beside the menu file; the Maker's Script tab writes
   it, checked as typed. LIB_SCREENS + LIB_DEV + LIB_SYSTEM (ISSUES 0062) on `menu-script`, not merged, not pushed. Handoff: last
