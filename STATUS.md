@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 16 December 2026, night (Opus): option-pages MERGED; s1-26 Controls page BUILT on `controls-page`, waits for his look
+- s1-17 (Screen and Sound pages) merged on his word in LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM; not pushed.
+- s1-26: CONTROLS on the pause screen opens a page with a line for each key of the game (LIB_INPUT); Return then a key binds it.
+  Branches `controls-page` in LIB_SCREENS, LIB_DEV, LIB_INPUT, LIB_PUBLIC, LIB_SYSTEM. Handoff: last section of
+  `LIB_DEV/PriorityTube/HANDOFF_2026-12-15.md`. Test t112; every LIB_SCREENS test passes.
+
 ## Update 16 December 2026 (Opus): s1-17 Screen and Sound pages BUILT on `option-pages`, waits for the owner's look
 - s1-13 .. s1-16 are merged and pushed (15 Dec). s1-17: 2 of its 3 pages: SCREEN and SOUND are text page files (his choice) over the
   menu, settings stepped with Left / Right and kept; the Game Player answers Hiding (engine cull default). CONTROLS keeps LIB_INPUT's
