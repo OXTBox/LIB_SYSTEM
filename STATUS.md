@@ -7,12 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 17 December 2026 (Opus): xr-01 = Hiding in xRay; the Screen page's Hiding line is live there now (branch `xray-hiding-menu`)
+## Update 17 December 2026 (Opus): xr-01 = Hiding in xRay, MERGED + PUSHED; next hl-01 Hiding review (tube rank 7)
 - The owner on xr-01 ("near object / face removal"): he means the Hiding methods, "so that a house looks like a house and not a
   transparent box". xRay had them (closed solids filled in the background colour, gCullMode 1-3) but its bench answered every
   "needs:" with false, so the Screen page's Hiding line was always grey there. Now live, kept (LIB_CONFIG screens/hiding), applied
-  before each game. Bridge branch `xray-hiding-menu` (c74fc45), not merged; test tests/hiding_menu_bench_headless.txt 24/24 both
-  engines. Waits for his look in the bench (Escape > SCREEN > Hiding). Open: xRay only fills CLOSED parts; an open house shell stays see-through.
+  before each game. Bridge master (merged 17 Dec on his word, with LIB_DEV bench-reopen: the Game Browser reopens a closed bench window); test tests/hiding_menu_bench_headless.txt 24/24 both
+  engines. His look: a difference only in SimpleTest1 -> tube hl-01 (every game with buildings, both engines). Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-17.md.
 
 ## Update 16 December 2026, night (Opus): option-pages MERGED; s1-26 Controls page BUILT on `controls-page`, waits for his look
 - s1-17 (Screen and Sound pages) merged on his word in LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM; not pushed.
