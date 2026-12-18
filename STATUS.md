@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 18 December 2026 (Opus): ef-01 the Effects page BUILT on `effects-page`, waits for the owner's look
+- EFFECTS on the pause screen (his choice: a page in the menus): glow, shadow, color overlay, see-through for all objects, a kind or
+  one object, kept per game. The Glow setting now reaches the drawn lines (ISSUES 0063). LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM;
+  not merged, not pushed. Test t113. Not seen in a real window yet. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-18.md.
+
 ## Update 17 December 2026 (Opus): xr-01 = Hiding in xRay, MERGED + PUSHED; next hl-01 Hiding review (tube rank 7)
 - The owner on xr-01 ("near object / face removal"): he means the Hiding methods, "so that a house looks like a house and not a
   transparent box". xRay had them (closed solids filled in the background colour, gCullMode 1-3) but its bench answered every
