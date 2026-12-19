@@ -7,11 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 19 December 2026, third (Opus): drawing scripts apart from the game, Bat Duel first, on `drawing-scripts`
+## Update 19 December 2026, third (Opus): drawing scripts apart from the game, Bat Duel and Rock Field
 - `shape-tab` MERGED in its six repos on the owner's word, not pushed.
 - Bat Duel's shapes are small scripts in its Data/Scripts/Wireframe/<Kind_Name>/ (the owner's path), asked for with `Mesh.Drawn`. The Game
-  Player looks for the user's own over any game's; `... > Save game` and `Save game as...`. Waits for the owner's look.
-  Eight repos on `drawing-scripts`. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_DRAWING.md.
+  Player looks for the user's own over any game's; `... > Save game` and `Save game as...`. The owner used it (BatDuelPrism).
+  MERGED in eight repos on their word, not pushed; Rock Field on `rock-field-drawing`, waits for their look. What can go to another computer is in
+  Documents/Vibecode3D/Data/Games (their rule). Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_DRAWING.md.
 
 ## Update 19 December 2026, second (Opus): the Shape tab on `shape-tab`, the owner has looked
 - The Entity Editor draws a whole kind with a made model, a simple shape or the user's own script (`Entity.SetShape`). Models and simple shapes are kept per game; kinds a game swaps itself are locked. No model files.
