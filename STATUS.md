@@ -8,20 +8,20 @@ Where to start a session: the newest Update below (it says what comes next), the
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
 ## Update 19 December 2026, third (Opus): drawing scripts apart from the game, Bat Duel and Rock Field
-- `shape-tab` MERGED in its six repos on the owner's word, not pushed.
 - Bat Duel's shapes are small scripts in its Data/Scripts/Wireframe/<Kind_Name>/ (the owner's path), asked for with `Mesh.Drawn`. The Game
   Player looks for the user's own over any game's; `... > Save game` and `Save game as...`. The owner used it (BatDuelPrism).
-  MERGED in eight repos on their word, not pushed; Rock Field on `rock-field-drawing`, waits for their look. What can go to another computer is in
+  ALL of 19 Dec MERGED + PUSHED on their word.
+  NEXT: ds-01, nine more small games. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_END.md. What can go to another computer is in
   Documents/Vibecode3D/Data/Games (their rule). Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_DRAWING.md.
 
 ## Update 19 December 2026, second (Opus): the Shape tab on `shape-tab`, the owner has looked
 - The Entity Editor draws a whole kind with a made model, a simple shape or the user's own script (`Entity.SetShape`). Models and simple shapes are kept per game; kinds a game swaps itself are locked. No model files.
   NEXT DIRECTION, his: games with their drawing in scripts apart from the logic, "look for overrides", "save game (as)"; own scripts are kept then.
-  Six repos on `shape-tab`, merged later that day, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_SHAPE.md.
+  Six repos on `shape-tab`, merged and pushed later that day. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_SHAPE.md.
 
-## Update 19 December 2026 (Opus): click an object in the game to pick it, works for the owner, MERGED, not pushed
+## Update 19 December 2026 (Opus): click an object in the game to pick it, works for the owner, MERGED + PUSHED
 - With the Entity Editor open and the game standing still, a click on an object picks it; the same place again: the next one there.
-  New contract call `Scene.ObjectsAt(x, y)`. Six repos, `pick-object` merged into main on the owner's word, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19.md.
+  New contract call `Scene.ObjectsAt(x, y)`. Six repos, `pick-object` merged into main on the owner's word, pushed later that day. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19.md.
 - NEXT, the owner's word: the Shape tab (made models, files and the user's own drawing script to attach, the same library as iGame3D XT).
   His direction: a script for everything; push xTalk and 9.6.3 to their limits before external frameworks or Python. Action stays as it is (an idea: a visual action list).
 
