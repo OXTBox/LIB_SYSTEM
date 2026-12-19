@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 19 December 2026, second (Opus): the Shape tab on `shape-tab`, the owner has looked
+- The Entity Editor draws a whole kind with a made model, a simple shape or the user's own script (`Entity.SetShape`). Models and simple shapes are kept per game; kinds a game swaps itself are locked. No model files.
+  NEXT DIRECTION, his: games with their drawing in scripts apart from the logic, "look for overrides", "save game (as)"; own scripts are kept then.
+  Six repos on `shape-tab`, not merged, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_SHAPE.md.
+
 ## Update 19 December 2026 (Opus): click an object in the game to pick it, works for the owner, MERGED, not pushed
 - With the Entity Editor open and the game standing still, a click on an object picks it; the same place again: the next one there.
   New contract call `Scene.ObjectsAt(x, y)`. Six repos, `pick-object` merged into main on the owner's word, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19.md.
