@@ -7,10 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 19 December 2026 (Opus): click an object in the game to pick it, BUILT on `pick-object`, waits for the owner's look
+## Update 19 December 2026 (Opus): click an object in the game to pick it, BUILT on `pick-object`, works for the owner, not merged
 - With the Entity Editor open and the game standing still, a click on an object picks it; the same place again: the next one there.
   New contract call `Scene.ObjectsAt(x, y)`. Six repos on `pick-object`, not merged, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19.md.
-- NEXT, the owner's word: the Shape tab (made models and files to attach, the same library as iGame3D XT). Action stays as it is (an idea: a visual action list).
+- NEXT, the owner's word: the Shape tab (made models, files and the user's own drawing script to attach, the same library as iGame3D XT).
+  His direction: a script for everything; push xTalk and 9.6.3 to their limits before external frameworks or Python. Action stays as it is (an idea: a visual action list).
 
 ## Update 18 December 2026, night (Opus): the Entity Editor's Object tab MERGED + PUSHED on the owner's word
 - `Entity.SetGraphic` (LIB_ig3d contract) and a tab for it: label, opaque, visible, line size, dashes, arrows, markers ... Six repos on
