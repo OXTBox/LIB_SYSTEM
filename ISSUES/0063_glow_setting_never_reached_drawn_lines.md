@@ -1,6 +1,6 @@
 # 0063: the Glow setting did nothing in the Game Player
 
-**Status**: fixed on branch effects-page (18 Dec 2026, LIB_DEV, tube ef-01), waits for the owner's look
+**Status**: fixed, merged 18 Dec; was branch effects-page (18 Dec 2026, LIB_DEV, tube ef-01)
 
 **What was seen**: the owner, 16 Dec: no "effects" show in Vibecode3D windows. Glow ON at 200% changed nothing.
 
