@@ -66,4 +66,4 @@
 | [0062](0062_oxt_beyond_no_script_parsing_errors.md) | worked round (menu-script) | OXT-Beyond's `the scriptParsingErrors` is empty (LiveCode 9.6.3 has 584 lines): words from LIB_SCREENS/default/script_errors.txt | 15 Dec 2026 |
 | [0063](0063_glow_setting_never_reached_drawn_lines.md) | fixed (effects-page, waits for his look) | The Glow setting never reached the lines the Game Player draws | 18 Dec 2026 |
 | [0064](0064_python_window_effects_stray_lines_and_no_pause_menu.md) | open | Game Player in the Python window: stray lines with effects; no pause menu (`the fontNames`) | 18 Dec 2026 |
-| [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t34, t36 stop at a missing Camera.Reset, on main too | 18 Dec 2026 |
+| [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |

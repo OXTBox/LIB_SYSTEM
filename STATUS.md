@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 18 December 2026, evening (Opus): the Entity Editor BUILT on `entity-editor`, waits for the owner's look
+- His word on the Effects page: bulky; a real editor stack, entity oriented from scripts. Now `Entity.SetEffect` (LIB_ig3d contract) and a window
+  beside the game, LIB_EDITOR/entity_editor (EFFECTS on the pause screen, ... > Entities...). The Effects page is gone. Eight repos on
+  `entity-editor`, on top of `effects-page`; merge together; not merged, not pushed. Not seen in a real window yet.
+  Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-18_EVENING.md.
+
 ## Update 18 December 2026 (Opus): ef-01 the Effects page BUILT on `effects-page`, waits for the owner's look
 - EFFECTS on the pause screen (his choice: a page in the menus): glow, shadow, color overlay, see-through for all objects, a kind or
   one object, kept per game. The Glow setting now reaches the drawn lines (ISSUES 0063). LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM;
