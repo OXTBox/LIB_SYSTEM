@@ -10,6 +10,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 ## Update 19 December 2026 (Opus): click an object in the game to pick it, BUILT on `pick-object`, waits for the owner's look
 - With the Entity Editor open and the game standing still, a click on an object picks it; the same place again: the next one there.
   New contract call `Scene.ObjectsAt(x, y)`. Six repos on `pick-object`, not merged, not pushed. Handoff: LIB_DEV/PriorityTube/HANDOFF_2026-12-19.md.
+- NEXT, the owner's word: the Shape tab (made models and files to attach, the same library as iGame3D XT). Action stays as it is (an idea: a visual action list).
 
 ## Update 18 December 2026, night (Opus): the Entity Editor's Object tab MERGED + PUSHED on the owner's word
 - `Entity.SetGraphic` (LIB_ig3d contract) and a tab for it: label, opaque, visible, line size, dashes, arrows, markers ... Six repos on
