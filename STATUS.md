@@ -7,9 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 20 December 2026 (Opus): fo-02 + fo-03 MERGED after the owner's look, NOT pushed
+## Update 20 December 2026 (Opus): fo-02 + fo-03 MERGED + PUSHED; LIB_FONT public
 - BitEditor: File > Export Font As JSON (LIB_BIT). One letter table and styles in LIB_FONT/Data/Scripts/GUI/Text, read by the engine,
   the menus and the Sequencer (seven repos). Game text gains signs such as ( ) that were blank.
+  The two BitFontMaker2 Python scripts moved to LIB_FONT/bitfontmaker2 on the owner's word, their mirrored letters mended.
   NEXT: s1-18 (ready-made screens), the top of the Priority Tube.
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-20_LETTERS.md.
 
