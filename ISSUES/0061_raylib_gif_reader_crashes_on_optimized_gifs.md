@@ -27,3 +27,6 @@ rebuild (build.bat): not done.
 
 **Log**
 - 15 Dec 2026: opened, narrowed, worked round (Opus).
+
+**20 Dec (tube s1-19):** the Python window has a GIF reader of its own (xtalk_py/xtalk/stack/pictures.py) and never calls that one. 4,553 frames of 71 of
+our small GIFs were read; compared with their whole-picture copies, 25 or so frames of each, no colour is off by more than 4.

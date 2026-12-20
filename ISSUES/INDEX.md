@@ -35,7 +35,7 @@
 | [0031](0031_xtalk_py_parser_lets_through.md) | fixed (branch const-names) | xtalk_py: a parameter named `pI` runs in Python (silently = pi), LiveCode refuses it | 28 Nov 2026 |
 | [0032](0032_xtalk_py_export_check_fails.md) | fixed (branch const-names) | xtalk_py: tools/export_check.py says DIFFERENT, on main too | 28 Nov 2026 |
 | [0033](0033_golden_slot1_no_start.md) | open | xtalk_py: tools/golden.py could not start LiveCode copy slot 1 (slot 0 fine) | 28 Nov 2026 |
-| [0034](0034_python_window_blendlevel_linesize0.md) | half fixed (xtalk_py branch effect-pixels) | xtalk_py: Python window ignored blendLevel and drew a border at lineSize 0 (graphics fixed; buttons, fields, groups, images open) | 28 Nov 2026 |
+| [0034](0034_python_window_blendlevel_linesize0.md) | half fixed (xtalk_py branch effect-pixels) | xtalk_py: Python window ignored blendLevel and drew a border at lineSize 0 (graphics, images fixed; buttons, fields, groups open) | 28 Nov 2026 |
 | [0035](0035_xtalk_py_unknown_constants.md) | open | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
 | [0036](0036_xtpy_key_tap_shorter_than_game_step.md) | workaround | xtpy: a `key` tap (one 16 ms frame) can fall between two 33 ms game steps: games that poll the keysDown miss it | 29 Nov 2026 |
 | [0037](0037_xtalk_py_script_local_declared_below.md) | open (examples fixed) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
@@ -65,7 +65,7 @@
 | [0061](0061_raylib_gif_reader_crashes_on_optimized_gifs.md) | worked round (game-list-xray) | `xt3d_LoadImageAnim` closes the program on some optimized GIFs (Antack frames 1-10); xRay plays only whole-picture copies (small_gifs.py --xray) | 15 Dec 2026 |
 | [0062](0062_oxt_beyond_no_script_parsing_errors.md) | worked round (menu-script) | OXT-Beyond's `the scriptParsingErrors` is empty (LiveCode 9.6.3 has 584 lines): words from LIB_SCREENS/default/script_errors.txt | 15 Dec 2026 |
 | [0063](0063_glow_setting_never_reached_drawn_lines.md) | fixed, merged 18 Dec | The Glow setting never reached the lines the Game Player draws | 18 Dec 2026 |
-| [0064](0064_python_window_effects_stray_lines_and_no_pause_menu.md) | open | Game Player in the Python window: stray lines with effects; no pause menu (`the fontNames`) | 18 Dec 2026 |
+| [0064](0064_python_window_effects_stray_lines_and_no_pause_menu.md) | fixed (xtalk_py branch python-menus) | Game Player in the Python window: stray lines with effects; no pause menu (`the fontNames`) | 18 Dec 2026 |
 | [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |
-| [0066](0066_python_window_created_stack_not_deleted.md) | open | Python window: a stack made by a script cannot be deleted; each drawing script leaves one behind | 19 Dec 2026 |
+| [0066](0066_python_window_created_stack_not_deleted.md) | fixed (xtalk_py branch python-menus) | Python window: a stack made by a script cannot be deleted; each drawing script leaves one behind | 19 Dec 2026 |
 | [0067](0067_page_file_line_height_and_txt_refused.md) | fixed (merged 20 Dec) | A page file's own line height was lost; the Maker refused menu files (.txt) as pages | 20 Dec 2026 |
