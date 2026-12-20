@@ -69,3 +69,4 @@
 | [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |
 | [0066](0066_python_window_created_stack_not_deleted.md) | fixed (xtalk_py) | Python window: a stack made by a script cannot be deleted; each drawing script leaves one behind | 19 Dec 2026 |
 | [0067](0067_page_file_line_height_and_txt_refused.md) | fixed (merged 20 Dec) | A page file's own line height was lost; the Maker refused menu files (.txt) as pages | 20 Dec 2026 |
+| [0068](0068_python_no_windowboundingrect.md) | fixed (xtalk_py window-bounding-rect, not merged) | the Python window does not know `the windowBoundingRect` (Canyon, Entity Editor) | 20 Dec 2026 |
