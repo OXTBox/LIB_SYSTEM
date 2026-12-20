@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 19 December 2026, fifth (Opus): fo-01, LIB_FONT and its catalogue, for the owner to read
+- New LIB, local only (main, not pushed, not on GitHub): `LIB_FONT/CATALOG.md`, every way we have to make letters and fonts, with what was
+  tested and what was only read. Nothing moved, nothing built. Found: nothing of ours writes a .ttf; the 2025 Python scripts mirror letters.
+  NEXT: s1-18 (ready-made screens), the top of the Priority Tube.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_FONTS.md.
+
 ## Update 19 December 2026, fourth (Opus): ds-01, nine more games with drawing scripts, MERGED + PUSHED
 - Wall Breaker, Long Worm, Sky Raiders, Vine Run, Cross Traffic, Stack Down, Soft Landing, City Shield, Deep Dive: 34 small scripts, the games
   as they were. Numbered kinds (Vine.Pit1, Land.Rock1 ...) share one script. The owner tried a few. Seven repos.
