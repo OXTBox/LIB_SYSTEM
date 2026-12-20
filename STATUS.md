@@ -7,7 +7,7 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 20 December 2026, second (Opus): s1-18, ready-made screens, MERGED (not pushed)
+## Update 20 December 2026, second (Opus): s1-18, ready-made screens, MERGED + PUSHED
 - Nine menu screens to start from in the Menu Screen Maker (File > Start from) or to open from a menu: game over, levels, characters, difficulty,
   load, save, high scores, how to play, credits. LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM. NEXT: s1-19 (menu screens in the Python window).
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-20_SCREENS.md.
