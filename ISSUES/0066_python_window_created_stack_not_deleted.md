@@ -1,6 +1,6 @@
 # 0066: the Python window cannot delete a stack that a script created
 
-**Status**: fixed 20 Dec 2026 (xtalk_py branch `python-menus`, tube s1-19)
+**Status**: fixed 20 Dec 2026 (xtalk_py, tube s1-19)
 
 `delete stack "X"` after `create invisible stack "X"` throws "can't delete a stack here" (xtalk_py/xtalk/stack/host.py, delete_obj: only a
 stack loaded from a file may go). Shape.FromScript makes one such stack for each drawing script and catches the error, so every drawn kind

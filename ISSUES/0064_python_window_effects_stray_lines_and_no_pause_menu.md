@@ -1,6 +1,6 @@
 # 0064: the Game Player in the Python window: stray lines with effects, no pause menu
 
-**Status**: pause menu fixed; stray lines no longer seen, cause not known, 20 Dec 2026 (xtalk_py branch `python-menus`, tube s1-19)
+**Status**: pause menu fixed; stray lines no longer seen, cause not known, 20 Dec 2026 (xtalk_py, tube s1-19)
 
 1. With outerGlow on the Game Player's line graphics (many strokes in one graphic) a straight line crosses the card for each glowing
    graphic. LiveCode 9.6.3 and OXT-Beyond draw the same game right (pictures: LIB_LLMOUT/ef-01_pictures). Cause not looked for; start at
