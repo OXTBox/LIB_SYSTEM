@@ -7,9 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 19 December 2026, fourth (Opus): ds-01, nine more games with drawing scripts, on `nine-games-drawing`, waits for the owner's look
+## Update 19 December 2026, fourth (Opus): ds-01, nine more games with drawing scripts, MERGED + PUSHED
 - Wall Breaker, Long Worm, Sky Raiders, Vine Run, Cross Traffic, Stack Down, Soft Landing, City Shield, Deep Dive: 34 small scripts, the games
-  as they were. Numbered kinds (Vine.Pit1, Land.Rock1 ...) share one script. Seven repos on the branch; not merged, not pushed.
+  as they were. Numbered kinds (Vine.Pit1, Land.Rock1 ...) share one script. The owner tried a few. Seven repos.
+  NEXT: the top of the Priority Tube (fo-01, fonts).
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-19_NINE.md.
 
 ## Update 19 December 2026, third (Opus): drawing scripts apart from the game, Bat Duel and Rock Field
