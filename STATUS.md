@@ -9,7 +9,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 
 ## Update 20 December 2026, third (Opus): s1-19, menu screens in the Python window, waits for the owner's look
 - The pause menu, its pages, the GAMES list (with moving pictures) and the ready-made screens work in the Python window: `xtalk_py/tools/play_xt.sh GameList`.
-  Branch `python-menus` (xtalk_py, LIB_SYSTEM, LIB_DEV), not merged, not pushed. ISSUES 0064, 0066 fixed.
+  Branch `python-menus` (xtalk_py, LIB_SYSTEM, LIB_DEV), not merged, not pushed. ISSUES 0066 fixed, 0064 all but the cause of its stray lines.
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-20_PYTHON_MENUS.md.
 
 ## Update 20 December 2026, second (Opus): s1-18, ready-made screens, MERGED + PUSHED
