@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 20 December 2026, third (Opus): s1-19, menu screens in the Python window, MERGED + PUSHED
+- The pause menu, its pages, the GAMES list (with moving pictures) and the ready-made screens work in the Python window: `xtalk_py/tools/play_xt.sh GameList`.
+  xtalk_py, LIB_SYSTEM, LIB_DEV, LIB_PUBLIC. NEXT: s1-21 (overlays in the Menu Screen Maker). ISSUES 0066 fixed, 0064 all but the cause of its stray lines.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-20_PYTHON_MENUS.md.
+
 ## Update 20 December 2026, second (Opus): s1-18, ready-made screens, MERGED + PUSHED
 - Nine menu screens to start from in the Menu Screen Maker (File > Start from) or to open from a menu: game over, levels, characters, difficulty,
   load, save, high scores, how to play, credits. LIB_SCREENS, LIB_DEV, LIB_PUBLIC, LIB_SYSTEM. NEXT: s1-19 (menu screens in the Python window).

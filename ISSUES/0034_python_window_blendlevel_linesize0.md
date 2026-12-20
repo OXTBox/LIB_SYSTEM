@@ -25,3 +25,5 @@ are not measured (the fix applies to every style).
 - A polygon with NO points (NeonArcade's "Click Here To Start": filled, label only) is drawn by the Python window
   as a diagonal line across its rect when it has a border; LiveCode draws nothing there (to measure). With
   lineSize 0 it no longer shows; that line, glowing, was the cyan smear across NeonArcade's top.
+
+**20 Dec (tube s1-19):** images follow blendLevel; a polygon with no points draws nothing. Still open: buttons, fields, scrollbars, groups.
