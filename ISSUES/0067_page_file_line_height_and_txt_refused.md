@@ -1,6 +1,6 @@
 # 0067: a page file's own line height was lost; the Maker refused menu files as pages
 
-**Status**: fixed on branch ready-screens (20 Dec 2026, LIB_SCREENS, tube s1-18)
+**Status**: fixed, merged 20 Dec (was branch ready-screens, 20 Dec 2026, LIB_SCREENS, tube s1-18)
 
 **What was seen**: found while building the ready-made screens, not reported by anyone.
 
