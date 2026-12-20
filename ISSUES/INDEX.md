@@ -67,3 +67,4 @@
 | [0063](0063_glow_setting_never_reached_drawn_lines.md) | fixed, merged 18 Dec | The Glow setting never reached the lines the Game Player draws | 18 Dec 2026 |
 | [0064](0064_python_window_effects_stray_lines_and_no_pause_menu.md) | open | Game Player in the Python window: stray lines with effects; no pause menu (`the fontNames`) | 18 Dec 2026 |
 | [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |
+| [0066](0066_python_window_created_stack_not_deleted.md) | open | Python window: a stack made by a script cannot be deleted; each drawing script leaves one behind | 19 Dec 2026 |
