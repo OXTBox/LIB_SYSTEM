@@ -72,3 +72,4 @@
 | [0068](0068_python_no_windowboundingrect.md) | fixed (xtalk_py window-bounding-rect, not merged) | the Python window does not know `the windowBoundingRect` (Canyon, Entity Editor) | 20 Dec 2026 |
 | [0069](0069_graphic_too_many_points.md) | fixed (merged 21 Dec) | a game stops when one colour has more than 65535 points (DotMaze, a detailed shape on every dot) | 21 Dec 2026 |
 | [0070](0070_new_window_ends_game_under_menu.md) | workaround | A window made while a game plays under the Menu Screen Maker ends that game (seen in a test) | 21 Dec 2026 |
+| [0071](0071_overlay_click_also_fires_polled_mouse.md) | open | A click on an overlay line in the Game Player also fires in a game that reads the mouse button itself (Squad Buggy) | 21 Dec 2026 |
