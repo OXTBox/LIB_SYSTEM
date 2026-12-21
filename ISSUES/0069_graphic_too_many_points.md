@@ -6,7 +6,7 @@ LIB_LLMIN/LIB_DEV/GAME_PLAYER_ERRORS.txt, 21 Dec 3:47:01 and 3:47:04: DotMaze, "
 Player.FxDraw. The owner was trying shapes on the Entity Editor's Shape tab.
 
 **Cause:** the Game Player draws everything of one colour as one line graphic, and the engine (LiveCode and OXT-Beyond) refuses
-more than 65535 points in one: 65535 is accepted, 65536 is error 896. Dot Maze had 120 dots of one colour; a detailed model on
+more than 65535 points in one (the empty line between two strokes counts too, so 21845 separate lines): 65535 is accepted, 65536 is error 896. Dot Maze had 120 dots of one colour; a detailed model on
 each is more than that. Which model it was is not in the log (the shape kept in the end was a cube).
 
 **Fixed:** Player.SplitBatch cuts a batch over 65000 lines, at an empty line only, into batches of its own. Any game, any colour.
