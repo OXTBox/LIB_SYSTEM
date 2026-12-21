@@ -71,3 +71,4 @@
 | [0067](0067_page_file_line_height_and_txt_refused.md) | fixed (merged 20 Dec) | A page file's own line height was lost; the Maker refused menu files (.txt) as pages | 20 Dec 2026 |
 | [0068](0068_python_no_windowboundingrect.md) | fixed (xtalk_py window-bounding-rect, not merged) | the Python window does not know `the windowBoundingRect` (Canyon, Entity Editor) | 20 Dec 2026 |
 | [0069](0069_graphic_too_many_points.md) | fixed (merged 21 Dec) | a game stops when one colour has more than 65535 points (DotMaze, a detailed shape on every dot) | 21 Dec 2026 |
+| [0070](0070_new_window_ends_game_under_menu.md) | workaround | A window made while a game plays under the Menu Screen Maker ends that game (seen in a test) | 21 Dec 2026 |
