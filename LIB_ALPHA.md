@@ -104,6 +104,11 @@ Details and routing rules: `OPERATING_PROMPT.md`.
    commits"): each piece of work on a branch named after it; the owner reviews and merges.
    Never push; never merge to main yourself. If the owner has another branch checked out,
    commit with a temporary index (no checkout).
+7b. **Before every push, clean the Priority Tube** (the owner, 2026-12-21: "I think I'm often falling behind in deleting bubbles when
+   you are done with them"): every bubble whose work is in the push, or was looked at and answered, is set `done` in
+   `LIB_DEV/PriorityTube/extra_items.txt` (a `next:` line leaves `ProjectMap/board.txt`), then `tools/tube_items.py`, then quote the
+   stamp of `tools/tube_stamp.py`. Never edit PRIORITY_ORDER.txt or TUBE_REMOVED.txt by hand: the Tube app writes them. A bubble the
+   owner took off is not done because of that: leave it.
 8. Commit messages end with the co-author line the session gives.
 
 ### LiveCode work
