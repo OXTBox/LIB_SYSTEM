@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 21 December 2026 (Opus): who gets the mouse (s1-27, s1-29, s1-32), Dot Maze's dots as markers, uDead's robot run (s1-25), MERGED + PUSHED
+- Menu Screen Maker: a click goes to the menu item under the mouse, else the overlay's, else the game; the game under the menu reads the live mouse;
+  an open console or comment field keeps it. Dot Maze: one graphic for all dots; ISSUES 0069 (too many points) fixed. NEXT: s1-28. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-21.md.
+
 ## Update 20 December 2026, fourth (Opus): s1-21 step 1, overlays in the Menu Screen Maker, MERGED + PUSHED
 - An overlay is a menu file over the game, under the menu; its items can run console lines in the game (Does > Console line); F4 = the
   console; a click on the picture goes to the game first. LIB_SCREENS, LIB_DEV, LIB_SYSTEM, xtalk_py (windowBoundingRect, ISSUES 0068),
