@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 20 December 2026, fourth (Opus): s1-21 step 1, overlays in the Menu Screen Maker, MERGED + PUSHED
+- An overlay is a menu file over the game, under the menu; its items can run console lines in the game (Does > Console line); F4 = the
+  console; a click on the picture goes to the game first. LIB_SCREENS, LIB_DEV, LIB_SYSTEM, xtalk_py (windowBoundingRect, ISSUES 0068),
+  LIB_PUBLIC. NEXT: s1-25 (uDead plays itself through). START: LIB_DEV/PriorityTube/HANDOFF_2026-12-20_OVERLAYS.md.
+
 ## Update 20 December 2026, third (Opus): s1-19, menu screens in the Python window, MERGED + PUSHED
 - The pause menu, its pages, the GAMES list (with moving pictures) and the ready-made screens work in the Python window: `xtalk_py/tools/play_xt.sh GameList`.
   xtalk_py, LIB_SYSTEM, LIB_DEV, LIB_PUBLIC. NEXT: s1-21 (overlays in the Menu Screen Maker). ISSUES 0066 fixed, 0064 all but the cause of its stray lines.
