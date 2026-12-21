@@ -7,9 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 21 December 2026, third (Opus): s1-30, the ship shoots the clicked words, on branches `ship-shoots`, the owner likes it
-- Menu Screen Maker, Effects > The ship shoots the words, over Rock Field. LIB_SCREENS, LIB_GAMES, LIB_ig3d, LIB_DEV, LIB_SYSTEM. Not merged, not
-  pushed. NEXT: ask to merge, then s1-31, s1-34 (three more games). START: LIB_DEV/PriorityTube/HANDOFF_2026-12-21_SHIP.md.
+## Update 21 December 2026, fourth (Opus): s1-34 three more games shoot the words, s1-31 overlays in the Game Player, both BUILT
+- Wait for the owner's look: branches `ship-shoots-2` and, on top of it, `player-overlays`. Not merged, not pushed. NEXT: ask, then hl-01.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-21_OVERLAY_PLAYER.md.
+
+## Update 21 December 2026, third (Opus): s1-30, the ship shoots the clicked words, MERGED, not pushed, the owner likes it
+- Menu Screen Maker, Effects > The ship shoots the words, over Rock Field. LIB_SCREENS, LIB_GAMES, LIB_ig3d, LIB_DEV, LIB_SYSTEM. Merged on
+  the owner's word, not pushed. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-21_SHIP.md.
 
 ## Update 21 December 2026, second (Opus): s1-28, snow and sparkles, MERGED + PUSHED
 - Two lines of a menu file, the Maker's Effects button, a console line (Screens.Effect "snow"). LIB_SCREENS, LIB_DEV,
