@@ -6,13 +6,13 @@
 | [0002](0002_vmmem_holds_4GB_idle.md) | open | vmmem keeps ~4 GB of RAM with nothing running | 18 Nov 2026 |
 | [0003](0003_two_benches_on_port_8770.md) | fixed | Game Browser froze: two xt3d benches on port 8770 + shell() freezes | 18 Nov 2026 |
 | [0004](0004_gad_base_follows_squad.md) | fixed | GAD battles: your Base followed the squad instead of its point (click hit your unit, not the place) | 18 Nov 2026 |
-| [0005](0005_t39_two_on_git_or_not_checks_fail.md) | open | t39: On Git or Not "grey chip" and "ignored popup groups" checks fail (87/89), already on main | 18 Nov 2026 |
-| [0006](0006_stale_test_counts_after_merge.md) | open | after the merge: t46, t27, t17, t48 expect old counts (t22/t28 fixed: alias file) | 18 Nov 2026 |
+| [0005](0005_t39_two_on_git_or_not_checks_fail.md) | closed 22 Dec (stale test) | t39: On Git or Not "grey chip" and "ignored popup groups" checks fail (87/89), already on main | 18 Nov 2026 |
+| [0006](0006_stale_test_counts_after_merge.md) | closed 22 Dec (stale tests) | after the merge: t46, t27, t17, t48 expect old counts (t22/t28 fixed: alias file) | 18 Nov 2026 |
 | [0007](0007_lc_editor_test_rebuilds_real_biteditor.md) | open | lc_editor_test.txt rebuilds the real BitEditor.livecode in place (and throws at line 89); lc_feedback_1115 throws at Bit.Blank | 18 Nov 2026 |
 | [0008](0008_biteditor_erases_glyphs.md) | bugged | BitEditor erases the glyphs completely (after the heights work); parked: procedural levels first | 18 Nov 2026 |
 | [0009](0009_harvest_blocks_index_dropped_rows.md) | fixed | harvest_blocks rewrote the Data/Example index with only the last harvest (61 rows dropped) | 18 Nov 2026 |
 | [0010](0010_shut_door_walkable_on_heights_branch.md) | fixed | a shut door (E07: ceiling at the floor) can be walked through with LIB_BIT on heights-floor-ceiling: green's meaning changed; doors now From Ceiling (LIB_EDITOR cards-heights) | 18 Nov 2026 |
-| [0011](0011_nine_tests_stop_at_camera_reset.md) | open | nine headless tests (t21, t23-t26, t33-t36) stop at Camera.Reset: their stand-in engine lacks the Rename Day names (as t22/t28 did) | 18 Nov 2026 |
+| [0011](0011_nine_tests_stop_at_camera_reset.md) | fixed (22 Dec) | nine headless tests (t21, t23-t26, t33-t36) stop at Camera.Reset: their stand-in engine lacks the Rename Day names (as t22/t28 did) | 18 Nov 2026 |
 | [0012](0012_settings_menu_in_play_hunter.md) | parked | Settings menu does not show during play in Hunter; after Settings, Escape = pointer tool + Developer card (Canyon fine) | 19 Nov 2026 |
 | [0013](0013_game_player_has_no_sound.md) | fixed (branch sound-kit) | the Game Player plays no sound: Audio.Init makes players only in a "Viewport" group (found by LIB_HOWTO topic 16) | 19 Nov 2026 |
 | [0014](0014_xtalk_names_pi_shadow.md) | fixed | a parameter named pI does not compile (it is the constant pi); a library that fails to compile only shows "can't find handler" | 19 Nov 2026 |
@@ -22,7 +22,7 @@
 | [0018](0018_amazing_couple_missing_library_installed.md) | open | Amazing Couple shows a missing Lib warning on the installed copy (tester's PC) | 22 Nov 2026 |
 | [0019](0019_tabletop_racers_crash_new_level.md) | closed | Tabletop Racers: a crash seen at a new level (not confirmed) | 22 Nov 2026 |
 | [0020](0020_bat_duel_quits_on_arrow_keys.md) | closed 23 Nov (merged) | Bat Duel quits on the arrow keys: Left arrow went to card navigation (no arrowKey handler) | 22 Nov 2026 |
-| [0021](0021_e13_teleporter_cloud_height.md) | open | E13 test: the teleporter lands at y 265, the test wants 231 (on main before lean-water-off) | 23 Nov 2026 |
+| [0021](0021_e13_teleporter_cloud_height.md) | closed 22 Dec (stale test: 265 is right) | E13 test: the teleporter lands at y 265, the test wants 231 (on main before lean-water-off) | 23 Nov 2026 |
 | [0022](0022_switch_fact_was_wrong.md) | closed 25 Nov | xtalk_py: "switch is case-sensitive" in LIVECODE_FACTS was wrong (never measured); broke LightCycles3 in the Python runtime | 25 Nov 2026 |
 | [0023](0023_xtalk_py_script_level_globals.md) | fixed (branch phase2-thorough) | xtalk_py: script-level `global` lines were ignored (900 survey errors) | 25 Nov 2026 |
 | [0024](0024_xtalk_py_raycasting_frozen.md) | fixed (branch fast-translate) | xtalk_py: Raycasting_101 answered one key, then froze (slow interpreter + the window starved by re-sent messages) | 25 Nov 2026 |
@@ -66,7 +66,7 @@
 | [0062](0062_oxt_beyond_no_script_parsing_errors.md) | worked round (menu-script) | OXT-Beyond's `the scriptParsingErrors` is empty (LiveCode 9.6.3 has 584 lines): words from LIB_SCREENS/default/script_errors.txt | 15 Dec 2026 |
 | [0063](0063_glow_setting_never_reached_drawn_lines.md) | fixed, merged 18 Dec | The Glow setting never reached the lines the Game Player draws | 18 Dec 2026 |
 | [0064](0064_python_window_effects_stray_lines_and_no_pause_menu.md) | pause menu fixed, stray lines no longer seen (xtalk_py) | Game Player in the Python window: stray lines with effects; no pause menu (`the fontNames`) | 18 Dec 2026 |
-| [0065](0065_t34_t36_camera_reset.md) | open | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |
+| [0065](0065_t34_t36_camera_reset.md) | fixed (22 Dec) | OXT-BEYOND t33 to t36 stop at a missing Camera.Reset: cause found (the tests lack the new names), one-line fix in the ticket | 18 Dec 2026 |
 | [0066](0066_python_window_created_stack_not_deleted.md) | fixed (xtalk_py) | Python window: a stack made by a script cannot be deleted; each drawing script leaves one behind | 19 Dec 2026 |
 | [0067](0067_page_file_line_height_and_txt_refused.md) | fixed (merged 20 Dec) | A page file's own line height was lost; the Maker refused menu files (.txt) as pages | 20 Dec 2026 |
 | [0068](0068_python_no_windowboundingrect.md) | fixed (xtalk_py window-bounding-rect, not merged) | the Python window does not know `the windowBoundingRect` (Canyon, Entity Editor) | 20 Dec 2026 |
@@ -75,3 +75,7 @@
 | [0071](0071_overlay_click_also_fires_polled_mouse.md) | open | A click on an overlay line in the Game Player also fires in a game that reads the mouse button itself (Squad Buggy) | 21 Dec 2026 |
 | [0072](0072_t56_stack_removed.md) | open | t56 throws: the old GUI stack it opens was removed on 22 Nov | 21 Dec 2026 |
 | [0073](0073_lag_file_written_twice.md) | open | The mouse lag test's file holds its lines twice (one of the owner's runs) | 22 Dec 2026 |
+| [0074](0074_shell_empty_after_deleting_hunter_player.md) | open | OXT-Beyond headless: after Hunter's Game Player stack is deleted, shell() gives nothing (t48 last check fails) | 22 Dec 2026 |
+| [0075](0075_python_catch_error_text.md) | open | Python engine: a `catch` gets Python's own words, not LiveCode's numbered error lines (t104) | 22 Dec 2026 |
+| [0076](0076_vibecode3d_core_does_not_compile.md) | open | LIB_ig3d Vibecode3D_core does not compile (`the stacks in use`, 2 lines): t85 fails; the owner's file, his call | 22 Dec 2026 |
+| [0077](0077_contract_words_stale_function_message_row.md) | open | contract words stale; make_names.py reads `function Game.OnSetting` as a word "function" | 22 Dec 2026 |

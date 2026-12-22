@@ -1,6 +1,6 @@
 # 0011: nine headless tests stop at Camera.Reset before they test anything
 
-**Status:** open
+**Status:** fixed 22 Dec 2026: each test now adds LIB_ig3d/livecode/contract_aliases.livecodescript after the stand-ins (as t22/t28 do); t15, t21, t23-t26, t33-t36 pass in both engines
 **Opened:** 18 Nov 2026 (night) · **Area:** OXT-BEYOND/tests
 
 ## What we saw
