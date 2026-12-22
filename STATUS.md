@@ -7,6 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 21 December 2026, fifth (Opus): hl-01 Hiding review, MERGED + PUSHED
+- Why Hiding did nothing: the building games drew buildings as lines only. Now closed solids: the building tool (DeadDays,
+  MeadowMarsh, iGame3D XT), Block City Hustle and Fare Dash boxes, uDead's walls while Hiding is on; XT engine: lines on a
+  face turn with it. Repos: LIB_EDITOR, Vibecode3D, xt3D bridge, LIB_GAMES, LIB_DEV, LIB_SYSTEM.
+  MERGED + PUSHED on the owner's word (City Editor, VectorMap, Hunter, Canyon stay as they are). NEXT: s1-33.
+
 ## Update 21 December 2026, fourth (Opus): s1-34 three more games shoot the words, s1-31 overlays in the Game Player, both BUILT
 - Wait for the owner's look: branches `ship-shoots-2` and, on top of it, `player-overlays`. Not merged, not pushed. NEXT: ask, then hl-01.
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-21_OVERLAY_PLAYER.md.
