@@ -38,13 +38,20 @@ SKIP = {
     'xtalk_py/tools/golden.py': 'the LiveCode-measured golden cases: long (run in the background by hand)',
     'Python engine: LIB_SCREENS tests that open Menu_Screen_Maker.livecode': 'a binary stack: the Python engine opens harvests and script files only',
 }
-KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: still shown, marked with it
-    'OXT-BEYOND/tests/t48_lib_input.txt': '0074 (shell empty after deleting the Hunter player, OXT-Beyond only)',
-    'OXT-BEYOND/tests/t56_cull_settings.txt': "0072 (its old GUI stack was removed 22 Nov: the owner's call)",
-    'Vibecode3D/tests/t56_cull_settings.txt': "0072 (a copy of the OXT-BEYOND one)",
-    'OXT-BEYOND/tests/t85_popup_ink.txt': "0076 (LIB_ig3d Vibecode3D_core does not compile: the owner's call)",
-    'python engine: LIB_SCREENS/tests/t104_my_script.txt': '0075 (Python error text has no LiveCode numbers)',
+KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: (the part, words every failing line must hold, the ticket)
+    'OXT-BEYOND/tests/t48_lib_input.txt': ('throwaway folder removed', '0074 (shell empty after deleting the Hunter player, OXT-Beyond only)'),
+    'OXT-BEYOND/tests/t56_cull_settings.txt': ('THREW: 91,12,5', "0072 (its old GUI stack was removed 22 Nov: the owner's call)"),
+    'Vibecode3D/tests/t56_cull_settings.txt': ('THREW: 91,12,5', '0072 (a copy of the OXT-BEYOND one)'),
+    'OXT-BEYOND/tests/t85_popup_ink.txt': ('Vibecode3D_core: compiles', "0076 (LIB_ig3d Vibecode3D_core does not compile: the owner's call)"),
+    'python engine: LIB_SCREENS/tests/t104_my_script.txt': ('the host not told', '0075 (Python error text has no LiveCode numbers)'),
 }
+
+
+def ticket(r):
+    k = KNOWN.get(r['name'])
+    if k and r['verdict'] == 'FAIL' and r['all_bad'] and all(k[0] in w for w in r['all_bad']):
+        return k[1]
+    return None
 NOT_FOR_PYTHON = {   # LIB_SCREENS tests that pass in OXT-Beyond and 9.6.3 but cannot work in the Python engine (22 Dec 2026)
     't95_fade.txt': 'export snapshot needs drawn pixels; it opens the binary Maker stack too',
     't105_maker_script_tab.txt': 'opens the binary Maker stack', 't118_snow_and_sparkles.txt': 'opens the binary Maker stack',
@@ -81,7 +88,7 @@ def parts():
                   ('LIB_COMFY/tests/remix_play_test.py', 'python3'), ('LIB_VectorMap/tests/check_grid.py', 'python3'), ('LIB_VectorMap/tests/play_hidden.py', VPY),
                   ('LIB_VectorMap/tests/play_grid_hidden.py', VPY), ('LIB_HOWTO/tests/check_calls.py', 'python3'),
                   ('LIB_SCREENS/tests/t89_glow_per_game_xray.py', VPY), ('LIB_SCREENS/tests/t92_maker_keeps_layout.py', 'python3'),
-                  ('LIB_EDITOR/tests/pick_games.sh', 'bash'), ('LIB_EDITOR/tests/shape_games.sh', 'bash')):
+                  ('xt3D_Raylib_Livecode_Bridge/tools/check_examples_xt.py', 'python3'), ('LIB_EDITOR/tests/pick_games.sh', 'bash'), ('LIB_EDITOR/tests/shape_games.sh', 'bash')):
         repo = os.path.join(P, f.split('/')[0])
         out.append(('py', f, repo, [py] + (['-I'] if py != 'bash' else []) + [os.path.join(P, f)], None))
     for f in sorted(glob.glob(os.path.join(P, 'LIB_SCREENS', 'tests', 't*.txt'))):
@@ -95,6 +102,8 @@ def parts():
     return out
 
 
+SERIAL = ('LIB_AUDIO/tests/t7', 'LIB_AUDIO/tests/t8', 'OXT-BEYOND/tests/t78', 'OXT-BEYOND/tests/t79', 'OXT-BEYOND/tests/t80',
+          'OXT-BEYOND/tests/t81', 'OXT-BEYOND/tests/t82', 'OXT-BEYOND/tests/t83')   # share LIB_AUDIO/tests/_root: one at a time
 MCP_REPOS = {'LIB_BIT', 'LIB_DATA', 'LIB_MAP', 'LIB_MCP', 'LIB_TRACE'}
 MCP_PARTS = ['LIB_BIT/tests/run_tests.py', 'LIB_BIT/tests/lean_tests.py', 'LIB_DATA/tests/run_tests.py', 'LIB_MAP/tests/run_tests.py',
              'LIB_MCP/tests/run_tests.py', 'LIB_TRACE/tests/run_tests.py', 'LIB_SFX/tests/run_test.sh', 'LIB_AUDIO/tests/run_t84.sh',
@@ -117,8 +126,9 @@ def judge(group, text, rc):
         if not bad and not text.strip():
             bad = ['no output at all']
         return ('ok' if not bad else 'FAIL'), passes, bad
-    if rc != 0:
-        return 'FAIL', 0, (bad or text.strip().splitlines()[-3:])
+    short = [m for m in re.finditer(r'\b(\d+) of (\d+)\b[^\n]*(pass|match)', text) if m.group(1) != m.group(2)]
+    if rc != 0 or bad or short:
+        return 'FAIL', 0, (bad or [m.group(0) for m in short] or text.strip().splitlines()[-3:])
     return 'ok', 0, []
 
 
@@ -134,7 +144,7 @@ def run(part, timeout, logdir):
         text = (e.stdout or b'').decode('utf-8', 'replace') if isinstance(e.stdout, bytes) else (e.stdout or '')
         verdict, passes, why = 'HANG', 0, ['over %d s' % timeout]
     open(os.path.join(logdir, re.sub(r'[^A-Za-z0-9_.-]+', '_', name) + '.log'), 'w').write(' '.join(argv) + '\n\n' + text)
-    return {'group': group, 'name': name, 'verdict': verdict, 'passes': passes, 'why': why[:4], 's': round(time.time() - t0)}
+    return {'group': group, 'name': name, 'verdict': verdict, 'passes': passes, 'why': why[:4], 'all_bad': why, 's': round(time.time() - t0)}
 
 
 def main(a):
@@ -148,8 +158,9 @@ def main(a):
             print('%-5s %s' % (x[0], x[1]))
         print(len(todo), 'parts')
         return 0
+    chain = [x for x in todo if x[0] != 'mcp' and any(x[1].startswith(c) for c in SERIAL)]
     mcp = [x for x in todo if x[0] == 'mcp']
-    rest = [x for x in todo if x[0] != 'mcp']
+    rest = [x for x in todo if x[0] != 'mcp' and x not in chain]
     mcp_note = ''
     if mcp and ('--no-mcp' in a or subprocess.run([LCMCP, '--standalone', 'ping'], capture_output=True, text=True,
                                                      timeout=20).returncode != 0):
@@ -158,7 +169,7 @@ def main(a):
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%H%M')
     logdir = os.path.join(P, 'logs', 'tests_' + stamp)
     os.makedirs(logdir, exist_ok=True)
-    print('%d parts (%d at a time; %d through the standalone, one at a time); logs: %s' % (len(rest) + len(mcp), jobs, len(mcp), logdir), flush=True)
+    print('%d parts (%d at a time; %d through the standalone and %d sharing a folder, one at a time); logs: %s' % (len(rest) + len(mcp) + len(chain), jobs, len(mcp), len(chain), logdir), flush=True)
     results, lock = [], threading.Lock()
 
     def note(r):
@@ -167,15 +178,18 @@ def main(a):
             if r['verdict'] != 'ok':
                 print('%-4s %-5s %s  (%ss)  %s' % (r['verdict'], r['group'], r['name'], r['s'], ' / '.join(r['why'])[:200]), flush=True)
 
-    def serial():
-        for x in mcp:
+    def serial(items):
+        for x in items:
             note(run(x, timeout, logdir))
-    th = threading.Thread(target=serial)
+    th = threading.Thread(target=serial, args=(mcp,))
     th.start()
+    th2 = threading.Thread(target=serial, args=(chain,))
+    th2.start()
     with ThreadPoolExecutor(jobs) as ex:
         for r in ex.map(lambda x: run(x, timeout, logdir), rest):
             note(r)
     th.join()
+    th2.join()
     write_summary(results, mcp_note, stamp, logdir, os.path.join(P, 'LIB_SYSTEM', 'TESTS_LAST_RUN.md') if not only else os.path.join(logdir, 'SUMMARY.md'))
     return 1 if any(r['verdict'] != 'ok' for r in results) else 0
 
@@ -195,10 +209,10 @@ def write_summary(results, mcp_note, stamp, logdir, out):
     bad = [r for r in results if r['verdict'] != 'ok']
     L += ['', '## Not ok (%d)' % len(bad), '']
     L += ['- **%s** %s `%s`%s: %s' % (r['verdict'], r['group'], r['name'],
-                                       ' (ticket %s)' % KNOWN[r['name']] if r['name'] in KNOWN else ' **NO TICKET**',
+                                       ' (ticket %s)' % ticket(r) if ticket(r) else ' **NO TICKET**',
                                        ' / '.join(w.strip() for w in r['why'])[:300].replace('|', '/'))
           for r in bad] or ['none']
-    L.insert(4, 'Not ok without a ticket: **%d**.' % sum(r['name'] not in KNOWN for r in bad))
+    L.insert(4, 'Not ok without a ticket: **%d**.' % sum(not ticket(r) for r in bad))
     L.insert(5, '')
     L += ['', '## Not run, on purpose', ''] + ['- `%s`: %s' % (k, v) for k, v in sorted(SKIP.items())] + ['']
     open(out, 'w').write('\n'.join(L))
