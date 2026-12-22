@@ -109,6 +109,9 @@ Details and routing rules: `OPERATING_PROMPT.md`.
    `LIB_DEV/PriorityTube/extra_items.txt` (a `next:` line leaves `ProjectMap/board.txt`), then `tools/tube_items.py`, then quote the
    stamp of `tools/tube_stamp.py`. Never edit PRIORITY_ORDER.txt or TUBE_REMOVED.txt by hand: the Tube app writes them. A bubble the
    owner took off is not done because of that: leave it.
+7c. **Before every merge, run every test set** (tg-02, 22 Dec 2026, the TOP GOALS plan): `LIB_SYSTEM/tools/run_all_tests.sh`
+   (about 6 minutes, in parts at once). Its summary `LIB_SYSTEM/TESTS_LAST_RUN.md` must say "Not ok without a ticket: 0": a new
+   failure is fixed, or gets a ticket in ISSUES and a line in the runner's KNOWN list.
 8. Commit messages end with the co-author line the session gives.
 
 ### LiveCode work

@@ -7,6 +7,17 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 22 December 2026, third (Opus): tg-02 every test set, BUILT (branches all-tests: LIB_SYSTEM, LIB_AUDIO, LIB_RTS, LIB_EDITOR, LIB_COMFY, xtalk_py)
+- `LIB_SYSTEM/tools/run_all_tests.sh`: 275 parts at once (~6 min): 273 ok, the 2 others ticketed (0074 t48, 0075 t104 in Python); on his word t56 retired
+  (0072) and Vibecode3D_core fixed (0076, LIB_ig3d + Vibecode3D branches all-tests); summary TESTS_LAST_RUN.md. Closed 0005 0006 0011 0021 0065; new 0074-0077. LIB_ALPHA 7c: run it before
+  every merge. OXT-BEYOND/tests edits are not in git (backups in OXT-BEYOND/tests/_backup_22dec). Not merged. NEXT: his look, then tg-03.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_ALL_TESTS.md.
+
+## Update 22 December 2026, second (Opus): tg-01 the big table, BUILT (branch engine-table, LIB_DEV + LIB_SYSTEM)
+- LIB_DEV/PresentationTube/ENGINE_TABLE.md: games 65/67 ok in XT, xRay rules and Python (Simple_Test2 + demo: old bug); apps 11/11 XT,
+  8/11 Python; raylib examples 227/227 both. Real xRay (DLL) not hidden-runnable: tg-04. Not merged. NEXT: his look, then tg-02.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_ENGINE_TABLE.md.
+
 ## Update 21 December 2026, fifth (Opus): hl-01 Hiding review, MERGED + PUSHED
 - Why Hiding did nothing: the building games drew buildings as lines only. Now closed solids: the building tool (DeadDays,
   MeadowMarsh, iGame3D XT), Block City Hustle and Fare Dash boxes, uDead's walls while Hiding is on; XT engine: lines on a

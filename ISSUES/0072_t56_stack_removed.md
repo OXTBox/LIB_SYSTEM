@@ -1,6 +1,6 @@
 # 0072: t56 (Hiding in the old GUI stack's Settings) throws: its stack was removed
 
-**Status**: open (21 Dec 2026)
+**Status**: closed 22 Dec 2026: retired on the owner's word. Both copies moved to tests/retired/ (Vibecode3D, OXT-BEYOND); the runner does not run that folder.
 
 **What happens**: OXT-BEYOND/tests/t56_cull_settings.txt opens Vibecode3D/VIBECODE3D_GUI_v1_LIB_LLM_11152026.livecode and throws
 (91,12,5) on both engines, on main too. That stack was removed on the owner's word on 22 Nov ("deleted, it's a very old build now",
