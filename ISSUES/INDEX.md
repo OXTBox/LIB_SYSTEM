@@ -79,8 +79,9 @@
 | [0075](0075_python_catch_error_text.md) | open | Python engine: a `catch` gets Python's own words, not LiveCode's numbered error lines (t104) | 22 Dec 2026 |
 | [0076](0076_vibecode3d_core_does_not_compile.md) | fixed 22 Dec | LIB_ig3d Vibecode3D_core does not compile (`the stacks in use`, 2 lines): t85 fails; the owner's file, his call | 22 Dec 2026 |
 | [0077](0077_contract_words_stale_function_message_row.md) | open | contract words stale; make_names.py reads `function Game.OnSetting` as a word "function" | 22 Dec 2026 |
-| [0078](0078_xray_menu_glow_never_painted.md) | fixed (bridge xray-bench-all) | xRay: pause screen and title card black on black: the bench never painted a text line's glow | 22 Dec 2026 |
+| [0078](0078_xray_menu_glow_never_painted.md) | fixed + made soft (bridge xray-bench-all) | xRay: pause screen and title card black on black: the bench never painted a text line's glow | 22 Dec 2026 |
 | [0079](0079_gamebench_started_second_bench.md) | fixed (bridge xray-bench-all) | tools/gamebench started a second games bench while one was busy | 22 Dec 2026 |
-| [0080](0080_greyed_menu_lines_invisible.md) | open | greyed menu lines invisible in the keepsake look (black grey on black) | 22 Dec 2026 |
-| [0081](0081_xray_bench_stalls_once.md) | open | xRay games bench gave no answer for 25-80 s twice in tg-03 (not reproduced) | 22 Dec 2026 |
-| [0082](0082_robot_plays_write_real_documents.md) | open | test plays in the games bench write play_record.txt + last.state in his real Documents | 22 Dec 2026 |
+| [0080](0080_greyed_menu_lines_invisible.md) | fixed (LIB_SCREENS xray-bench-all) | greyed menu lines invisible in the keepsake look (black grey on black) | 22 Dec 2026 |
+| [0081](0081_xray_bench_stalls_once.md) | closed (the owner used the window) | xRay games bench gave no answer for 25-80 s twice in tg-03 (not reproduced) | 22 Dec 2026 |
+| [0082](0082_robot_plays_write_real_documents.md) | lines removed; cause open | test plays in the games bench write play_record.txt + last.state in his real Documents | 22 Dec 2026 |
+| [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |

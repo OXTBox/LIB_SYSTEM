@@ -1,18 +1,19 @@
-# Tests, last run 2026-12-22 0426
+# Tests, last run 2026-12-22 0517
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_0426`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_0517`.
 
-Not ok without a ticket: **0**.
+Not ok without a ticket: **1**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 210 | 209 | 1 | 0 |
+| lc | 210 | 208 | 2 | 0 |
 | py | 34 | 34 | 0 | 0 |
 | xtpy | 21 | 20 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
-## Not ok (2)
+## Not ok (3)
 
+- **FAIL** lc `LIB_SCREENS/tests/t96_actions_grey.txt` **NO TICKET**: FAIL vector: on white it is a light grey got [140,140,140 56,56,56 none] want [233,233,233 93,93,93 none] / FAIL font: on white it is a light grey got [140,140,140 56,56,56 none] want [233,233,233 93,93,93 none] / FAIL vector: on white it is a light grey got [140,140,140 56,56,56 none] want [233,233
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
