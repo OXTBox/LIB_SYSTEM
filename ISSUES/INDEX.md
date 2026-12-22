@@ -74,3 +74,4 @@
 | [0070](0070_new_window_ends_game_under_menu.md) | workaround | A window made while a game plays under the Menu Screen Maker ends that game (seen in a test) | 21 Dec 2026 |
 | [0071](0071_overlay_click_also_fires_polled_mouse.md) | open | A click on an overlay line in the Game Player also fires in a game that reads the mouse button itself (Squad Buggy) | 21 Dec 2026 |
 | [0072](0072_t56_stack_removed.md) | open | t56 throws: the old GUI stack it opens was removed on 22 Nov | 21 Dec 2026 |
+| [0073](0073_lag_file_written_twice.md) | open | The mouse lag test's file holds its lines twice (one of the owner's runs) | 22 Dec 2026 |
