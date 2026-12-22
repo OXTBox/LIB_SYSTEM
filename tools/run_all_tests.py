@@ -12,7 +12,7 @@ Groups (each part is its own process with a timeout; a hang loses only that part
           others. Skipped (and said so) when the standalone does not answer: this script never starts it.
 Not run, with the reason: SKIP below.
 --only WORD: just the parts whose name holds WORD. --list: the parts, nothing run.
-Out: the summary on screen and in LIB_SYSTEM/TESTS_LAST_RUN.md; every part's whole output in ~/projects/logs/tests_<stamp>/.
+Out: the summary on screen and in LIB_SYSTEM/TESTS_LAST_RUN.md (with --only: in the log folder); every part's whole output in ~/projects/logs/tests_<stamp>/.
 Exit status 1 when a part failed.
 """
 import datetime, glob, os, re, subprocess, sys, threading, time
@@ -37,6 +37,13 @@ SKIP = {
     'LIB_FONT/tests/bitfontmaker2_test.py': 'needs Pillow, which no Python here has (Windows Python: run by hand)',
     'xtalk_py/tools/golden.py': 'the LiveCode-measured golden cases: long (run in the background by hand)',
     'Python engine: LIB_SCREENS tests that open Menu_Screen_Maker.livecode': 'a binary stack: the Python engine opens harvests and script files only',
+}
+KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: still shown, marked with it
+    'OXT-BEYOND/tests/t48_lib_input.txt': '0074 (shell empty after deleting the Hunter player, OXT-Beyond only)',
+    'OXT-BEYOND/tests/t56_cull_settings.txt': "0072 (its old GUI stack was removed 22 Nov: the owner's call)",
+    'Vibecode3D/tests/t56_cull_settings.txt': "0072 (a copy of the OXT-BEYOND one)",
+    'OXT-BEYOND/tests/t85_popup_ink.txt': "0076 (LIB_ig3d Vibecode3D_core does not compile: the owner's call)",
+    'python engine: LIB_SCREENS/tests/t104_my_script.txt': '0075 (Python error text has no LiveCode numbers)',
 }
 NOT_FOR_PYTHON = {   # LIB_SCREENS tests that pass in OXT-Beyond and 9.6.3 but cannot work in the Python engine (22 Dec 2026)
     't95_fade.txt': 'export snapshot needs drawn pixels; it opens the binary Maker stack too',
@@ -169,11 +176,11 @@ def main(a):
         for r in ex.map(lambda x: run(x, timeout, logdir), rest):
             note(r)
     th.join()
-    write_summary(results, mcp_note, stamp, logdir)
+    write_summary(results, mcp_note, stamp, logdir, os.path.join(P, 'LIB_SYSTEM', 'TESTS_LAST_RUN.md') if not only else os.path.join(logdir, 'SUMMARY.md'))
     return 1 if any(r['verdict'] != 'ok' for r in results) else 0
 
 
-def write_summary(results, mcp_note, stamp, logdir):
+def write_summary(results, mcp_note, stamp, logdir, out):
     order = {'lc': 0, 'py': 1, 'xtpy': 2, 'mcp': 3}
     results.sort(key=lambda r: (order[r['group']], r['name']))
     L = ['# Tests, last run %s' % stamp.replace('_', ' '), '',
@@ -187,12 +194,16 @@ def write_summary(results, mcp_note, stamp, logdir):
         L += ['', 'mcp: ' + mcp_note]
     bad = [r for r in results if r['verdict'] != 'ok']
     L += ['', '## Not ok (%d)' % len(bad), '']
-    L += ['- **%s** %s `%s`: %s' % (r['verdict'], r['group'], r['name'], ' / '.join(w.strip() for w in r['why'])[:300].replace('|', '/'))
+    L += ['- **%s** %s `%s`%s: %s' % (r['verdict'], r['group'], r['name'],
+                                       ' (ticket %s)' % KNOWN[r['name']] if r['name'] in KNOWN else ' **NO TICKET**',
+                                       ' / '.join(w.strip() for w in r['why'])[:300].replace('|', '/'))
           for r in bad] or ['none']
+    L.insert(4, 'Not ok without a ticket: **%d**.' % sum(r['name'] not in KNOWN for r in bad))
+    L.insert(5, '')
     L += ['', '## Not run, on purpose', ''] + ['- `%s`: %s' % (k, v) for k, v in sorted(SKIP.items())] + ['']
-    open(os.path.join(P, 'LIB_SYSTEM', 'TESTS_LAST_RUN.md'), 'w').write('\n'.join(L))
-    print('\n'.join(L[4:4 + 6]))
-    print('ok %d of %d; summary: LIB_SYSTEM/TESTS_LAST_RUN.md' % (sum(r['verdict'] == 'ok' for r in results), len(results)))
+    open(out, 'w').write('\n'.join(L))
+    print('\n'.join(L[4:4 + 8]))
+    print('ok %d of %d; summary: %s' % (sum(r['verdict'] == 'ok' for r in results), len(results), rel(out)))
 
 
 if __name__ == '__main__':
