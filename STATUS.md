@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 22 December 2026, second (Opus): tg-01 the big table, BUILT (branch engine-table, LIB_DEV + LIB_SYSTEM)
+- LIB_DEV/PresentationTube/ENGINE_TABLE.md: games 65/67 ok in XT, xRay rules and Python (Simple_Test2 + demo: old bug); apps 11/11 XT,
+  8/11 Python; raylib examples 227/227 both. Real xRay (DLL) not hidden-runnable: tg-04. Not merged. NEXT: his look, then tg-02.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_ENGINE_TABLE.md.
+
 ## Update 21 December 2026, fifth (Opus): hl-01 Hiding review, MERGED + PUSHED
 - Why Hiding did nothing: the building games drew buildings as lines only. Now closed solids: the building tool (DeadDays,
   MeadowMarsh, iGame3D XT), Block City Hustle and Fare Dash boxes, uDead's walls while Hiding is on; XT engine: lines on a
