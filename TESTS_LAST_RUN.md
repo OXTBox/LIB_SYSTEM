@@ -1,22 +1,19 @@
-# Tests, last run 2026-12-22 0302
+# Tests, last run 2026-12-22 0318
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_0302`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_0318`.
 
 Not ok without a ticket: **0**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 212 | 208 | 4 | 0 |
+| lc | 210 | 209 | 1 | 0 |
 | py | 34 | 34 | 0 | 0 |
 | xtpy | 21 | 20 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
-## Not ok (5)
+## Not ok (2)
 
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
-- **FAIL** lc `OXT-BEYOND/tests/t56_cull_settings.txt` (ticket 0072 (its old GUI stack was removed 22 Nov: the owner's call)): THREW: 91,12,5
-- **FAIL** lc `OXT-BEYOND/tests/t85_popup_ink.txt` (ticket 0076 (LIB_ig3d Vibecode3D_core does not compile: the owner's call)): FAIL LIB_ig3d/Data/Core/Vibecode3D_core: compiles, 1 popup command(s) got [189,7926,40,in
-- **FAIL** lc `Vibecode3D/tests/t56_cull_settings.txt` (ticket 0072 (a copy of the OXT-BEYOND one)): THREW: 91,12,5
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose

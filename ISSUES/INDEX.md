@@ -73,9 +73,9 @@
 | [0069](0069_graphic_too_many_points.md) | fixed (merged 21 Dec) | a game stops when one colour has more than 65535 points (DotMaze, a detailed shape on every dot) | 21 Dec 2026 |
 | [0070](0070_new_window_ends_game_under_menu.md) | workaround | A window made while a game plays under the Menu Screen Maker ends that game (seen in a test) | 21 Dec 2026 |
 | [0071](0071_overlay_click_also_fires_polled_mouse.md) | open | A click on an overlay line in the Game Player also fires in a game that reads the mouse button itself (Squad Buggy) | 21 Dec 2026 |
-| [0072](0072_t56_stack_removed.md) | open | t56 throws: the old GUI stack it opens was removed on 22 Nov | 21 Dec 2026 |
+| [0072](0072_t56_stack_removed.md) | closed 22 Dec (retired) | t56 throws: the old GUI stack it opens was removed on 22 Nov | 21 Dec 2026 |
 | [0073](0073_lag_file_written_twice.md) | open | The mouse lag test's file holds its lines twice (one of the owner's runs) | 22 Dec 2026 |
 | [0074](0074_shell_empty_after_deleting_hunter_player.md) | open | OXT-Beyond headless: after Hunter's Game Player stack is deleted, shell() gives nothing (t48 last check fails) | 22 Dec 2026 |
 | [0075](0075_python_catch_error_text.md) | open | Python engine: a `catch` gets Python's own words, not LiveCode's numbered error lines (t104) | 22 Dec 2026 |
-| [0076](0076_vibecode3d_core_does_not_compile.md) | open | LIB_ig3d Vibecode3D_core does not compile (`the stacks in use`, 2 lines): t85 fails; the owner's file, his call | 22 Dec 2026 |
+| [0076](0076_vibecode3d_core_does_not_compile.md) | fixed 22 Dec | LIB_ig3d Vibecode3D_core does not compile (`the stacks in use`, 2 lines): t85 fails; the owner's file, his call | 22 Dec 2026 |
 | [0077](0077_contract_words_stale_function_message_row.md) | open | contract words stale; make_names.py reads `function Game.OnSetting` as a word "function" | 22 Dec 2026 |

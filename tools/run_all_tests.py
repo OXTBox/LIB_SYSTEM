@@ -40,9 +40,6 @@ SKIP = {
 }
 KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: (the part, words every failing line must hold, the ticket)
     'OXT-BEYOND/tests/t48_lib_input.txt': ('throwaway folder removed', '0074 (shell empty after deleting the Hunter player, OXT-Beyond only)'),
-    'OXT-BEYOND/tests/t56_cull_settings.txt': ('THREW: 91,12,5', "0072 (its old GUI stack was removed 22 Nov: the owner's call)"),
-    'Vibecode3D/tests/t56_cull_settings.txt': ('THREW: 91,12,5', '0072 (a copy of the OXT-BEYOND one)'),
-    'OXT-BEYOND/tests/t85_popup_ink.txt': ('Vibecode3D_core: compiles', "0076 (LIB_ig3d Vibecode3D_core does not compile: the owner's call)"),
     'python engine: LIB_SCREENS/tests/t104_my_script.txt': ('the host not told', '0075 (Python error text has no LiveCode numbers)'),
 }
 

@@ -1,6 +1,6 @@
 # 0076: LIB_ig3d's Vibecode3D_core does not compile (t85 shows one failure)
 
-**Status**: open (22 Dec 2026). The owner's call.
+**Status**: fixed 22 Dec 2026 on the owner's word: lines 7926 and 7958 now say `the stacksInUse` (LIB_ig3d branch all-tests); t85 passes, 78 checks, both engines.
 
 **What happens**: OXT-BEYOND/tests/t85_popup_ink.txt compiles every script that pops its own menu.
 One fails on both engines (OXT-Beyond and LiveCode 9.6.3): `LIB_ig3d/Data/Core/Vibecode3D_core.livecodescript`,
