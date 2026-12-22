@@ -9,3 +9,4 @@ fires too. Read in the script, not seen in a window. Under the Menu Screen Maker
 
 **Log**
 - 21 Dec 2026: noted while building s1-31.
+- 21 Dec 2026 evening, the owner in a real window: "Squad Buggy is shooting at everything even the overlay objects". A little lag between click and game update while snow falls, "not enough to ruin the experience at all though, at least not to me, some people are hypersensitive to FPS. so there's no bug there I think." Left open: the shooting is confirmed; whether to change it is the owner's call.
