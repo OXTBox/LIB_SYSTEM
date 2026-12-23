@@ -1,20 +1,19 @@
-# Tests, last run 2026-12-22 1556
+# Tests, last run 2026-12-22 1646
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_1556`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_1646`.
 
-Not ok without a ticket: **1**.
+Not ok without a ticket: **0**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 210 | 208 | 2 | 0 |
+| lc | 210 | 209 | 1 | 0 |
 | py | 34 | 34 | 0 | 0 |
 | xtpy | 21 | 20 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
-## Not ok (3)
+## Not ok (2)
 
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
-- **FAIL** lc `OXT-BEYOND/tests/t76_eagle_dive.txt` **NO TICKET**: FAIL under 25 ms a frame got [false] want [true]
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose

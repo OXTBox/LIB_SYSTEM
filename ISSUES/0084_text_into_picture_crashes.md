@@ -1,6 +1,6 @@
 # 0084: text drawn into a picture crashes the IDE (font missing, empty text, size 0)
 
-**Status:** fixed in the source, 22 Dec 2026 (bridge + xtalk_py branch xray-tickets); in his DLL after his rebuild
+**Status:** fixed 22 Dec 2026 (bridge + xtalk_py); in the owner's DLL of 22 Dec 16:39; not in the 0.1.0 download
 
 **What we saw:** textures_image_text, run in the Python engine without raylib's pictures and fonts, ended in a segmentation
 fault. The DLL of 2 Dec does the same in a test without the IDE: in LiveCode / OXT-Beyond the whole program would close.
@@ -15,3 +15,4 @@ default font, as raylib's own DrawTextEx does; text that comes out empty draws n
 **Log:**
 - 22 Dec 2026: found in tg-04 while checking 0042; fixed; `tests/lcrun/run.sh` fails with the 2 Dec DLL and passes with the test build.
 - Not reported to raylib (the owner's word first).
+- 22 Dec 2026, 16:39: he rebuilt; `tests/lcrun/run.sh` passes with his DLL.

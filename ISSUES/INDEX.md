@@ -39,10 +39,10 @@
 | [0035](0035_xtalk_py_unknown_constants.md) | open | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
 | [0036](0036_xtpy_key_tap_shorter_than_game_step.md) | workaround | xtpy: a `key` tap (one 16 ms frame) can fall between two 33 ms game steps: games that poll the keysDown miss it | 29 Nov 2026 |
 | [0037](0037_xtalk_py_script_local_declared_below.md) | open (examples fixed) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
-| [0038](0038_getfontdefault_new_handle_each_call.md) | fixed in source 22 Dec, his rebuild | xt3d_GetFontDefault() makes a new handle every call (two examples call it each frame) | 30 Nov 2026 |
+| [0038](0038_getfontdefault_new_handle_each_call.md) | fixed 22 Dec | xt3d_GetFontDefault() makes a new handle every call (two examples call it each frame) | 30 Nov 2026 |
 | [0039](0039_xtalk_py_numtobyte_missing.md) | fixed (xtalk_py branch bridge-calls-5) | xtalk_py: numToByte / byteToNum were missing (round 5 builds pixels as bytes) | 30 Nov 2026 |
 | [0040](0040_xtalk_py_char_range_builds_every_span.md) | fixed (xtalk_py branch bridge-calls-11) | xtalk_py: `char a to b` of an 8 MB text built a list of every character (spectrum example hung) | 2 Dec 2026 |
-| [0041](0041_waittime_never_returns_without_window.md) | fixed in source 22 Dec, his rebuild | raylib's WaitTime never returns with no window open (lc-run test; a script would freeze LiveCode too) | 2 Dec 2026 |
+| [0041](0041_waittime_never_returns_without_window.md) | fixed 22 Dec | raylib's WaitTime never returns with no window open (lc-run test; a script would freeze LiveCode too) | 2 Dec 2026 |
 | [0042](0042_textured_curve_divide_by_zero_once.md) | fixed 22 Dec (picture missing) | textures_textured_curve: divide by zero seen once in a hidden --all run (zero-length segment) | 2 Dec 2026 |
 | [0043](0043_raylib_minimized_waits_in_enddrawing.md) | worked around | a minimized raylib window waits inside EndDrawing (would hold LiveCode); also: Windows raylib counts no touch points | 2 Dec 2026 |
 | [0044](0044_script_local_not_shared_above_its_line.md) | fixed (bridge branch hardware-examples) | a handler above a `local` line does not share it: own xtExFrame in raylib examples (core_delta_time lost its frame rate); xtalk_py shares it either way | 2 Dec 2026 |
@@ -85,5 +85,5 @@
 | [0081](0081_xray_bench_stalls_once.md) | closed (the owner used the window) | xRay games bench gave no answer for 25-80 s twice in tg-03 (not reproduced) | 22 Dec 2026 |
 | [0082](0082_robot_plays_write_real_documents.md) | lines removed; cause open | test plays in the games bench write play_record.txt + last.state in his real Documents | 22 Dec 2026 |
 | [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |
-| [0084](0084_text_into_picture_crashes.md) | fixed in source 22 Dec, his rebuild | xt3d: text drawn into a picture crashes the IDE when the font is missing, the text empty or the size 0 | 22 Dec 2026 |
+| [0084](0084_text_into_picture_crashes.md) | fixed 22 Dec | xt3d: text drawn into a picture crashes the IDE when the font is missing, the text empty or the size 0 | 22 Dec 2026 |
 | [0085](0085_t76_eagle_speed_check_under_load.md) | open | t76 Eagle Dive speed check fails (25.1 ms) with 10 test parts at once; alone 14.5 ms | 22 Dec 2026 |
