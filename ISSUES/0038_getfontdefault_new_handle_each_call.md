@@ -1,6 +1,6 @@
 # 0038: xt3d_GetFontDefault() makes a new handle at every call
 
-**Status:** open
+**Status:** fixed 22 Dec 2026 (bridge + xtalk_py); in the owner's DLL of 22 Dec 16:39; not in the 0.1.0 download
 
 **What we saw:** two raylib examples (text_words_alignment, core_text_file_loading) call `xt3d_GetFontDefault()` inside
 their frame loop. Each call goes through the generated wrapper, which stores the returned Font in a new handle
@@ -14,3 +14,5 @@ same handle for the default font every time, and an `UnloadFont` that ignores it
 
 **Log:**
 - 30 Nov 2026: noticed while writing text_animations (x1-16 round 1); not fixed.
+- 22 Dec 2026 (tg-04): one handle for the default font (shim `xt_live_Font`): read again at every use, so it survives CloseWindow and a new window; UnloadFont leaves it alone. `xt3d.lcb` unchanged. `tests/lcrun/run.sh`: 501 handles with the 2 Dec DLL, 1 with the test build. The two examples need no change.
+- 22 Dec 2026, 16:39: he rebuilt; `tests/lcrun/run.sh` passes with his DLL.

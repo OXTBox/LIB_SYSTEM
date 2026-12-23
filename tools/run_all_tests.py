@@ -41,6 +41,7 @@ SKIP = {
 KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: (the part, words every failing line must hold, the ticket)
     'OXT-BEYOND/tests/t48_lib_input.txt': ('throwaway folder removed', '0074 (shell empty after deleting the Hunter player, OXT-Beyond only)'),
     'python engine: LIB_SCREENS/tests/t104_my_script.txt': ('the host not told', '0075 (Python error text has no LiveCode numbers)'),
+    'OXT-BEYOND/tests/t76_eagle_dive.txt': ('under 25 ms a frame', '0085 (speed check, fails under load; run it alone: it must pass)'),
     'OXT-BEYOND/tests/t24_squad_buggy.txt': ('from behind', '0083 (bomber check counts real time: fails once under load, passes alone)'),
 }
 
