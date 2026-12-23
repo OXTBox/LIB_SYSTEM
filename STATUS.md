@@ -7,9 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, BUILT (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
+## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, MERGED, not pushed (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
 - 65 of 67 games clean (Simple_Test2, demo left on his word). Fixed: the Games bench's tests in Python (now part of run_all_tests), Nine Ball
-  and Bank Shot Bounce slow with the mouse off the table. Not merged. NEXT: his look, then tg-07.
+  and Bank Shot Bounce slow with the mouse off the table. NEXT: tg-07.
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_GAMES.md.
 
 ## Update 22 December 2026, third (Opus): tg-02 every test set, BUILT (branches all-tests: LIB_SYSTEM, LIB_AUDIO, LIB_RTS, LIB_EDITOR, LIB_COMFY, xtalk_py)
