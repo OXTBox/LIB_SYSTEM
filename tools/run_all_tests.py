@@ -7,7 +7,7 @@ Groups (each part is its own process with a timeout; a hang loses only that part
   lc      every xTalk test body (*/tests/*.txt that ends `return tLog`) on OXT-Beyond's Linux engine, no screen
           (OXT-BEYOND/tests/oxt_headless.py); the files whose Run line says `--engine both` on LiveCode 9.6.3 too
   py      every tests/run_tests.py and the other Python checks, xtalk_py's pytest
-  xtpy    LIB_SCREENS' xTalk tests in the Python engine (xtalk_py/tools/run_xtalk_tests.py)
+  xtpy    LIB_SCREENS' and the Games bench's xTalk tests in the Python engine (xtalk_py/tools/run_xtalk_tests.py)
   mcp     the tests that need LIB_MCP's LiveCode 9.6.3 standalone on Windows (port 8767): ONE AT A TIME, beside the
           others. Skipped (and said so) when the standalone does not answer: this script never starts it.
 Not run, with the reason: SKIP below.
@@ -90,7 +90,8 @@ def parts():
                   ('xt3D_Raylib_Livecode_Bridge/tools/check_examples_xt.py', 'python3'), ('LIB_EDITOR/tests/pick_games.sh', 'bash'), ('LIB_EDITOR/tests/shape_games.sh', 'bash')):
         repo = os.path.join(P, f.split('/')[0])
         out.append(('py', f, repo, [py] + (['-I'] if py != 'bash' else []) + [os.path.join(P, f)], None))
-    for f in sorted(glob.glob(os.path.join(P, 'LIB_SCREENS', 'tests', 't*.txt'))):
+    for f in sorted(glob.glob(os.path.join(P, 'LIB_SCREENS', 'tests', 't*.txt'))
+                    + glob.glob(os.path.join(P, 'xt3D_Raylib_Livecode_Bridge', 'tests', '*_headless.txt'))):   # the Games bench (tg-06)
         if 'Menu_Screen_Maker.livecode' in open(f, encoding='utf-8', errors='replace').read() or os.path.basename(f) in NOT_FOR_PYTHON:
             continue
         out.append(('xtpy', 'python engine: ' + rel(f), X, [VPY, '-I', 'tools/run_xtalk_tests.py', '--jobs', '1', f], None))
