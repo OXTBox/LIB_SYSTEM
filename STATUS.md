@@ -7,6 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 23 December 2026, 07:00 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-23_MORNING.md
+- All merged and pushed; next tg-10, on the owner's "go". New at the tube's bottom: doc-01 (API docs, AI first), li-01 (LIB_LISTS).
+
 ## Update 23 December 2026, later (Opus): tg-09 our own apps in Python MERGED + PUSHED (looked over once), tg-11 first pages DRAFTED (a branch)
 - **Owner, 23 Dec: the Python apps are looked over ONCE and NOT READY TO SHIP**; not every game was tried. His finds: tube x1-22, x1-23, s1-35, cg-01; ISSUES 0095, 0096.
 - The six apps open from today's stacks and match the real engine control by control (xtalk_py tests/test_own_apps.py). The owner opens them with
