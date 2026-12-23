@@ -10,3 +10,6 @@ change in the engine that touches every place an array is written; worth it only
 
 **Log**
 - 23 Dec 2026: opened (Opus).
+- 23 Dec 2026, the owner: BitEditor "totally unusable, several second lag between mousedown and action". Measured alone: a click on the map takes 3.1 s of
+  script, on a quiet PC. Ed.StrokeEnd > Ed.Build3D > CellMap.LevelSegments; 14490 copies of the map (2.2 million arrays) a click, 5.3 of 9.3 s under
+  the profiler. Tube x1-22, at the bottom by his word: copy on change.

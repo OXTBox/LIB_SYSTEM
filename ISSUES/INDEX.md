@@ -96,3 +96,5 @@
 | [0092](0092_python_windows_writes_go_to_elsewhere.md) | fixed 22 Dec (xtalk_py examples-review) | Python on Windows: a file saved inside the play folder went to a folder deeper down (the recorded GIF) | 22 Dec 2026 |
 | [0093](0093_python_groups_do_not_refit.md) | open | Python window: a group does not fit itself again round its controls when one moves | 23 Dec 2026 |
 | [0094](0094_python_copies_arrays_when_passed.md) | eased 23 Dec, open | Python engine: an array is copied whole every time it is handed to a function (BitEditor opens in 5 s) | 23 Dec 2026 |
+| [0095](0095_python_apps_glow_fullscreen_sound.md) | open | Python window: the glow panel changes nothing, Full screen does not fill the screen, no sound | 23 Dec 2026 |
+| [0096](0096_python_entity_editor_takes_the_window.md) | open | Python window: the Entity Editor takes over the whole game window | 23 Dec 2026 |
