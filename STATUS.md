@@ -10,7 +10,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 ## Update 22 December 2026, night (Opus): tg-08 the 227 raylib examples in Python, READY TO PLAY (branches examples-review: xtalk_py, LIB_DEV, LIB_BAT, LIB_SYSTEM)
 - All 227 clean in a harder hidden check (xtalk_py tools/review_examples.py). Waits for the owner's 12 play sessions (LIB_BAT/play_python_examples.bat);
   his words arrive in LIB_LLMIN/xtalk_py/EXAMPLES_PLAYED.tsv. New 0087 fixed, 0088 open (three slow ones).
-  His first session found the held mouse jumping (0089): fixed, he confirmed. Session 1 done, 19 of 20 ok; 0090 (pointer not hidden) waits for his look. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_EXAMPLES.md.
+  His first session found the held mouse jumping (0089): fixed, he confirmed. Session 1 done, 19 of 20 ok; 0090 (pointer not hidden) open, Windows copy on V: waits for his look. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_EXAMPLES.md.
 
 ## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, MERGED + PUSHED (xtalk_py, LIB_SYSTEM, LIB_DEV; tg-06 with it)
 - Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before.
