@@ -1,6 +1,6 @@
 # 0058: the Python window lets a see-through graphic take the click; the real engines don't
 
-**Status**: open in xtalk_py (for x1-20); the Energy Editor itself is fixed and merged 12 Dec (LIB_EMITTERS)
+**Status**: fixed 22 Dec (xtalk_py python-tickets)
 
 **What the owner saw** (12 Dec 2026): Power, Element, Form, View, Help at the top of the Energy Editor open no menus.
 
@@ -16,3 +16,4 @@ survey, because a game may lean on the wrong one.
 
 **Log**
 - 12 Dec 2026: opened (Opus).
+- 22 Dec 2026 (tg-07): Measured for every style and lineSize in both engines (xtalk_py/tests/hit_rule.txt + hit_rule_want.txt), and the Python window, within() and the new controlAtLoc follow it. A disabled control is passed through too. Only one unfilled graphic with a mouse script in 7,960 harvested scripts (Galactica, not ours).

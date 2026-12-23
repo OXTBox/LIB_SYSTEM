@@ -1,6 +1,6 @@
 # 0037: xtalk_py shares a script local with handlers ABOVE its `local` line; LiveCode does not
 
-**Status:** open
+**Status**: fixed 22 Dec (xtalk_py python-tickets)
 
 **What we saw:** x1-16 round 1 (30 Nov 2026): four raylib examples read `sLights` / `sGuiOpen`, script locals
 declared in shared parts that `tools/make_example_xt.py` appended below the example's own handlers. In the hidden
@@ -22,3 +22,4 @@ names compile). Recorded in xtalk_py/docs/LIVECODE_FACTS.md.
 
 **Log:**
 - 30 Nov 2026: found by review, measured on 9.6.3, examples fixed; engine difference left open.
+- 22 Dec 2026 (tg-07): Python now gives a handler above the `local` or `constant` line its own variable, in all three run modes. Nothing of ours leans on the old way: 1,287 script files and 7,960 harvested scripts scanned, no hit (three examples looked like one: the word was the command `send`, not sEnd).
