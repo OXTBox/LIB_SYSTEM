@@ -1,13 +1,13 @@
-# Tests, last run 2026-12-22 2113
+# Tests, last run 2026-12-22 2154
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_2113`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_2154`.
 
 Not ok without a ticket: **0**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
 | lc | 211 | 210 | 1 | 0 |
-| py | 35 | 35 | 0 | 0 |
+| py | 36 | 36 | 0 | 0 |
 | xtpy | 28 | 27 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
