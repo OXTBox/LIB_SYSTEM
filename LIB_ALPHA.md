@@ -41,7 +41,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_BIT` / `LIB_MAP` / `LIB_TRACE` | 1-bit grids / levels from grids / bitmap to shapes |
 | `LIB_FONT` | `CATALOG.md`: our ways of making fonts and letters (lines, squares, pictures, font files), where each lives and whether it works; holds the one table of line letters (`Data/Scripts/GUI/Text`) and the BitFontMaker2 Python scripts, points at the rest |
 | `LIB_FACE` | faces: the library of every face we have (`INDEX.md`, `faces/`), the ways to make them (FaceKit maker, pareidolia: everything can be a face) and the looks to draw them in; flat faces are 0/1 grids (16 x 16 portraits, 48 x 26 close-ups) |
-| `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (local only: rights unsettled) |
+| `LIB_MOCAP` / `LIB_BVH` | video -> motion capture -> characters / the BVH motion library (the Animazoo recordings stay local: licence unknown) |
 | `LIB_DATA` | the one Data folder every app loads and saves through (`Documents/Data`) |
 | `LIB_CONFIG` | the user's settings kept between runs (`Documents/My Games/Vibecode3D/Config/<section>.txt`, key<tab>value): `Config.Get` / `Config.Set`; first user the Game Player's ... > Options (29 Nov) |
 | `LIB_INPUT` | the controls we build into our apps as named actions (`Input.Down("jump")`, presets, profiles, the Controls window); **user keybinds** (3 Dec): the person's own key overrides in `Documents/Data/Keybinds/<App>_keybinds.txt` (`lib_user_keybinds`, `Keys.Action(rawKey)`) |
