@@ -92,3 +92,4 @@
 | [0088](0088_python_number_heavy_loops_slow.md) | open | Python engine: loops that pass many numbers to the bridge are slow (waving cubes 17 fps, screen buffer 22, 3D text 30) | 22 Dec 2026 |
 | [0089](0089_python_held_mouse_jumps_wslg.md) | fixed 22 Dec (xtalk_py examples-review), he played it: ok | raylib examples in the Python window: the held mouse makes the camera jump and spin (18 examples) | 22 Dec 2026 |
 | [0090](0090_python_hidden_pointer_still_shown.md) | worked around 22 Dec: the examples play by Windows' own Python (V:), where it hides | raylib examples in the Python window: the hidden pointer is still shown | 22 Dec 2026 |
+| [0091](0091_xray_camera_swings_at_start.md) | fix built (raylib-xtalk 0.2.1, branch mouse-start-jump), waits for his play in LiveCode | raylib-xtalk: the camera swings away, towards the mouse, when an example starts (in the published 0.1.0 and 0.2.0) | 22 Dec 2026 |
