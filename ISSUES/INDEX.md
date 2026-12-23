@@ -29,16 +29,16 @@
 | [0025](0025_xtalk_py_udead_hidden_rules.md) | fixed (branch phase3-xt3d) | xtalk_py: uDead via the xt3d host was black, then hung in hiding mode 1: array keys must ignore case, itemDel is per handler, delete item 1 of "3," is empty | 25 Nov 2026 |
 | [0026](0026_xtalk_py_play_window_first_play.md) | fixed, MERGED 25 Nov (his play passed) | xtalk_py: first play in the Python window: slow close box, Escape lost, mouse look wrong, 4 fps (blood splats, not a leak) | 25 Nov 2026 |
 | [0027](0027_xtalk_py_randomseed_ignored.md) | fixed (branch native-bench) | xtalk_py: `set the randomSeed` did nothing, so no two runs were alike (found by the bench) | 25 Nov 2026 |
-| [0028](0028_xtalk_py_list_click_no_selectionchanged.md) | open (worked around) | xtalk_py: a click on a list field line sends no selectionChanged (LiveCode does, unmeasured) | 28 Nov 2026 |
+| [0028](0028_xtalk_py_list_click_no_selectionchanged.md) | fixed 22 Dec (xtalk_py python-tickets) | xtalk_py: a click on a list field line sends no selectionChanged (LiveCode does, unmeasured) | 28 Nov 2026 |
 | [0029](0029_xtalk_py_object_abbrev_as_variable.md) | fixed (branch reserved-words) | xtalk_py: `local sb` / `btn` / `fld` compile in Python, LiveCode refuses them (object words) | 28 Nov 2026 |
 | [0030](0030_examples_checker_zero_texture.md) | fixed (bridge branch raylib-examples) | check_examples_xt: texture stand-ins answered 0x0, a divide threw | 28 Nov 2026 |
 | [0031](0031_xtalk_py_parser_lets_through.md) | fixed (branch const-names) | xtalk_py: a parameter named `pI` runs in Python (silently = pi), LiveCode refuses it | 28 Nov 2026 |
 | [0032](0032_xtalk_py_export_check_fails.md) | fixed (branch const-names) | xtalk_py: tools/export_check.py says DIFFERENT, on main too | 28 Nov 2026 |
 | [0033](0033_golden_slot1_no_start.md) | open | xtalk_py: tools/golden.py could not start LiveCode copy slot 1 (slot 0 fine) | 28 Nov 2026 |
 | [0034](0034_python_window_blendlevel_linesize0.md) | half fixed (xtalk_py branch effect-pixels) | xtalk_py: Python window ignored blendLevel and drew a border at lineSize 0 (graphics, images fixed; buttons, fields, groups open) | 28 Nov 2026 |
-| [0035](0035_xtalk_py_unknown_constants.md) | open | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
+| [0035](0035_xtalk_py_unknown_constants.md) | fixed 22 Dec (xtalk_py python-tickets) | xtalk_py: 19 LiveCode constants (arrow, infinity, endoffile, scrollbarfactor...) may read differently in Python | 28 Nov 2026 |
 | [0036](0036_xtpy_key_tap_shorter_than_game_step.md) | workaround | xtpy: a `key` tap (one 16 ms frame) can fall between two 33 ms game steps: games that poll the keysDown miss it | 29 Nov 2026 |
-| [0037](0037_xtalk_py_script_local_declared_below.md) | open (examples fixed) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
+| [0037](0037_xtalk_py_script_local_declared_below.md) | fixed 22 Dec (xtalk_py python-tickets) | xtalk_py shares a script local with handlers above its `local` line; LiveCode 9.6.3 does not (round-1 examples would have lost lights/dropdown state in LiveCode) | 30 Nov 2026 |
 | [0038](0038_getfontdefault_new_handle_each_call.md) | fixed 22 Dec | xt3d_GetFontDefault() makes a new handle every call (two examples call it each frame) | 30 Nov 2026 |
 | [0039](0039_xtalk_py_numtobyte_missing.md) | fixed (xtalk_py branch bridge-calls-5) | xtalk_py: numToByte / byteToNum were missing (round 5 builds pixels as bytes) | 30 Nov 2026 |
 | [0040](0040_xtalk_py_char_range_builds_every_span.md) | fixed (xtalk_py branch bridge-calls-11) | xtalk_py: `char a to b` of an 8 MB text built a list of every character (spectrum example hung) | 2 Dec 2026 |
@@ -46,20 +46,20 @@
 | [0042](0042_textured_curve_divide_by_zero_once.md) | fixed 22 Dec (picture missing) | textures_textured_curve: divide by zero seen once in a hidden --all run (zero-length segment) | 2 Dec 2026 |
 | [0043](0043_raylib_minimized_waits_in_enddrawing.md) | worked around | a minimized raylib window waits inside EndDrawing (would hold LiveCode); also: Windows raylib counts no touch points | 2 Dec 2026 |
 | [0044](0044_script_local_not_shared_above_its_line.md) | fixed (bridge branch hardware-examples) | a handler above a `local` line does not share it: own xtExFrame in raylib examples (core_delta_time lost its frame rate); xtalk_py shares it either way | 2 Dec 2026 |
-| [0045](0045_python_window_gif_first_frame_and_drawfps.md) | open | Python window shows only frame 1 of an animated GIF (frameCount etc. do nothing); hidden runs DrawFPS the real speed while GetFPS says 60 | 2 Dec 2026 |
-| [0046](0046_python_slow_redraw_project_map.md) | open | Project Map draws at ~160 ms a frame in the Python engine (342 controls; hidden recording) | 3 Dec 2026 |
+| [0045](0045_python_window_gif_first_frame_and_drawfps.md) | fixed 22 Dec (xtalk_py) | Python window shows only frame 1 of an animated GIF (frameCount etc. do nothing); hidden runs DrawFPS the real speed while GetFPS says 60 | 2 Dec 2026 |
+| [0046](0046_python_slow_redraw_project_map.md) | faster 22 Dec (xtalk_py python-tickets) | Project Map draws at ~160 ms a frame in the Python engine (342 controls; hidden recording) | 3 Dec 2026 |
 | [0047](0047_hidden_window_resize_draws_nothing.md) | worked around (LIB_GIF) | a hidden Python window that changes size draws nothing afterwards (Face Studio, energy editor black) | 3 Dec 2026 |
 | [0048](0048_emitters_opencard_before_stage_group.md) | fixed | energy editor: openCard looks for group "Stage" before it is made (Python engine) | 3 Dec 2026 |
 | [0049](0049_field_chunk_imagesource_not_drawn.md) | fixed | the imageSource of a char in a field is kept but not drawn (BitEditor's glyph pictures) | 3 Dec 2026 |
-| [0050](0050_sound_editor_needs_lib_sfx_in_python.md) | open | the sound editor needs LIB_SFX (Windows only): not in the Python engine, not recorded (the AUDIO shell is) | 3 Dec 2026 |
-| [0051](0051_oxt_beyond_default_colours_in_python.md) | open | Library, Comfy Games, BitEditor: OXT-Beyond default text colours without its dark mode in the Python window | 3 Dec 2026 |
+| [0050](0050_sound_editor_needs_lib_sfx_in_python.md) | noted 22 Dec: stays Windows only | the sound editor needs LIB_SFX (Windows only): not in the Python engine, not recorded (the AUDIO shell is) | 3 Dec 2026 |
+| [0051](0051_oxt_beyond_default_colours_in_python.md) | fixed 22 Dec (xtalk_py python-tickets), waits for his look | Library, Comfy Games, BitEditor: OXT-Beyond default text colours without its dark mode in the Python window | 3 Dec 2026 |
 | [0052](0052_t48_profiles_order_and_hunter_timing.md) | fixed | t48 LIB_INPUT: profiles in disk order (library), Hunter walk by luck (test stepped faster than time) | 3 Dec 2026 |
 | [0053](0053_tools_open_hidden_in_runner.md) | closed 8 Dec (merged) | Sequential Runner: BitEditor and AUDIO open but never show: saved hidden, `open stack` does not show them | 7 Dec 2026 |
 | [0054](0054_neon_traps_empty_is_zero_and_wsl_shader_path.md) | fixed | neon glow: `empty = 0` in the XT stand-in; shader files on \\wsl$ not read by the raylib DLL | 9 Dec 2026 |
 | [0055](0055_xt_glow_off_stayed_for_next_game.md) | fixed (merged 10 Dec) | XT engine: one game's glow Off stayed Off in the next game of the session | 10 Dec 2026 |
 | [0056](0056_python_delete_file_missing.md) | fixed (merged 10 Dec) | Python runtime: `delete file` was an error; hidden recordings read the person's own settings | 10 Dec 2026 |
 | [0057](0057_games_survey_darker_for_a_while.md) | open | a games survey drew 16 games darker for a few minutes (xtalk_py; not a code change) | 12 Dec 2026 |
-| [0058](0058_python_see_through_graphic_takes_clicks.md) | open | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
+| [0058](0058_python_see_through_graphic_takes_clicks.md) | fixed 22 Dec (xtalk_py python-tickets) | the Python window lets a see-through graphic take the click, the real engines don't (hid the Energy Editor's dead menus) | 12 Dec 2026 |
 | [0059](0059_unlock_messages_undoes_callers_lock.md) | fixed (merged 13 Dec) | `unlock messages` in a helper undoes the caller's lock: 70 times slower in the IDE | 13 Dec 2026 |
 | [0060](0060_gif_filename_from_wsl_slow.md) | worked round (menu-maker-6) | `set the filename` of a GIF from \\wsl$ takes 1.7 to 14 s in OXT-Beyond on Windows; read the bytes instead | 14 Dec 2026 |
 | [0061](0061_raylib_gif_reader_crashes_on_optimized_gifs.md) | worked round (game-list-xray) | `xt3d_LoadImageAnim` closes the program on some optimized GIFs (Antack frames 1-10); xRay plays only whole-picture copies (small_gifs.py --xray) | 15 Dec 2026 |
@@ -87,3 +87,4 @@
 | [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |
 | [0084](0084_text_into_picture_crashes.md) | fixed 22 Dec | xt3d: text drawn into a picture crashes the IDE when the font is missing or the size 0 or tiny | 22 Dec 2026 |
 | [0085](0085_t76_eagle_speed_check_under_load.md) | open | t76 Eagle Dive speed check fails (25.1 ms) with 10 test parts at once; alone 14.5 ms | 22 Dec 2026 |
+| [0086](0086_python_small_gaps_dec22.md) | open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?"; xbDrawGame runs its slower version | 22 Dec 2026 |

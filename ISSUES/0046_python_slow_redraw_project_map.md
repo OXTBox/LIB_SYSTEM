@@ -1,6 +1,6 @@
 # 0046: Project Map draws at about 160 ms a frame in the Python engine (hidden recording)
 
-**Status**: open (for x1-20, the Python review)
+**Status**: faster 22 Dec (xtalk_py python-tickets)
 
 **What we saw** (3 Dec 2026, LIB_GIF f1-08, recording Project Map hidden from a fresh harvest)
 - `ms a frame` median 155-166 ms over 1200 frames (Priority Tube, recorded beside it: 16.6 ms). The board has 342
@@ -15,3 +15,4 @@
 
 **Log**
 - 3 Dec 2026: opened (Opus).
+- 22 Dec 2026 (tg-07): Quiet machine: a still board 53 -> 34 ms a frame, a pan (script + drawing) 122 -> 75 ms, the pictures the same to the pixel (but for the scrollbar's dark strip, which is 0051). Property answers and names are remembered until something changes. The rest is raylib drawing 255 fields one by one, each with its own clipping. (The 160 ms of 3 Dec: an older engine, a busy machine.)
