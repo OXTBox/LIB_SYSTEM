@@ -7,6 +7,16 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 23 December 2026, night (Opus): tg-08 ALL 227 raylib examples PLAYED by the owner in Python, MERGED + PUSHED
+- Twelve sessions; found and fixed on the way: 0089, 0090 (worked around), 0091 (raylib-xtalk 0.2.1), 0092, and Z in shaders_depth_rendering. Open: 0088 (slow loops).
+  Untried for want of hardware: gamepad, multitouch, second monitor. Tests 283 of 285, 0 without a ticket.
+  NEXT: tg-09, our own apps in the Python window. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-23_OWN_APPS_IN_PYTHON.md.
+
+## Update 22 December 2026, night (Opus): tg-08 the 227 raylib examples in Python, ready to play (done since: see above)
+- All 227 clean in a harder hidden check (xtalk_py tools/review_examples.py). Waits for the owner's 12 play sessions (LIB_BAT/play_python_examples.bat);
+  his words arrive in LIB_LLMIN/xtalk_py/EXAMPLES_PLAYED.tsv. New 0087 fixed, 0088 open (three slow ones).
+  His first session found the held mouse jumping (0089): fixed, he confirmed. Session 1 done, 19 of 20 ok; 0090 (pointer not hidden) was the Linux window's: the sessions now play from V: by Windows' own Python. raylib-xtalk 0.2.1 (0091, camera swing) PUBLISHED. Next: session 2. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_EXAMPLES.md.
+
 ## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, MERGED + PUSHED (xtalk_py, LIB_SYSTEM, LIB_DEV; tg-06 with it)
 - Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before.
   NEXT: tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
