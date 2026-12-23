@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 22 December 2026, night (Opus): tg-08 the 227 raylib examples in Python, READY TO PLAY (branches examples-review: xtalk_py, LIB_DEV, LIB_BAT, LIB_SYSTEM)
+- All 227 clean in a harder hidden check (xtalk_py tools/review_examples.py). Waits for the owner's 12 play sessions (LIB_BAT/play_python_examples.bat);
+  his words arrive in LIB_LLMIN/xtalk_py/EXAMPLES_PLAYED.tsv. New 0087, fixed. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_EXAMPLES.md.
+
 ## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, MERGED + PUSHED (xtalk_py, LIB_SYSTEM, LIB_DEV; tg-06 with it)
 - Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before.
   NEXT: tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
