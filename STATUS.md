@@ -9,7 +9,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 
 ## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, MERGED, not pushed (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
 - 65 of 67 games clean (Simple_Test2, demo left on his word). Fixed: the Games bench's tests in Python (now part of run_all_tests), Nine Ball
-  and Bank Shot Bounce slow with the mouse off the table. NEXT: tg-07.
+  and Bank Shot Bounce slow with the mouse off the table. Owner played both: worked fine. NEXT: tg-07.
   START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_GAMES.md.
 
 ## Update 22 December 2026, third (Opus): tg-02 every test set, BUILT (branches all-tests: LIB_SYSTEM, LIB_AUDIO, LIB_RTS, LIB_EDITOR, LIB_COMFY, xtalk_py)
