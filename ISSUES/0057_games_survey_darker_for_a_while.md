@@ -15,3 +15,5 @@ the survey alone.
 
 **Log**
 - 12 Dec 2026: opened (Opus).
+- 22 Dec 2026 (tg-06): seen again: the 01:41 survey had BlockCityHustle (38.14%), DeadDays, FareDash darker than now (45.76%, the same in 6 runs:
+  6 at a time, alone, two HOME folders, the morning's bench, the morning's xtalk_py). So not the code and not HOME; the cause stays unknown.

@@ -7,6 +7,11 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, BUILT (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
+- 65 of 67 games clean (Simple_Test2, demo left on his word). Fixed: the Games bench's tests in Python (now part of run_all_tests), Nine Ball
+  and Bank Shot Bounce slow with the mouse off the table. Not merged. NEXT: his look, then tg-07.
+  START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_GAMES.md.
+
 ## Update 22 December 2026, third (Opus): tg-02 every test set, BUILT (branches all-tests: LIB_SYSTEM, LIB_AUDIO, LIB_RTS, LIB_EDITOR, LIB_COMFY, xtalk_py)
 - `LIB_SYSTEM/tools/run_all_tests.sh`: 275 parts at once (~6 min): 273 ok, the 2 others ticketed (0074 t48, 0075 t104 in Python); on his word t56 retired
   (0072) and Vibecode3D_core fixed (0076, LIB_ig3d + Vibecode3D branches all-tests); summary TESTS_LAST_RUN.md. Closed 0005 0006 0011 0021 0065; new 0074-0077. LIB_ALPHA 7c: run it before
