@@ -6,7 +6,7 @@
 
 **Cause 1, measured:** raylib's DisableCursor puts the mouse in the middle of the window, and the first frame reads that as a movement of 400,225
 pixels. UpdateCamera turned the view 50 to 74 degrees before the mouse was used (first person: facing a wall, which looked orthographic).
-This is raylib's own code (6.2), so the real xRay window may do it too: not checked.
+This is raylib's own code (6.2), seen on real Windows too (Windows Python, 50 degrees), so the xRay window in LiveCode very likely does it: not checked.
 
 **Cause 2, likely, not measured:** after that raylib relies on putting the real pointer back in the middle, or on raw movements. A Linux window under Windows
 (WSLg) does not play along (as seen in 0026).
