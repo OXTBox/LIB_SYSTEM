@@ -90,3 +90,4 @@
 | [0086](0086_python_small_gaps_dec22.md) | open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?"; xbDrawGame runs its slower version | 22 Dec 2026 |
 | [0087](0087_hidden_play_check_showed_windows.md) | fixed 22 Dec (xtalk_py examples-review) | the hidden play check of a raylib example showed its window (every example un-hides itself) | 22 Dec 2026 |
 | [0088](0088_python_number_heavy_loops_slow.md) | open | Python engine: loops that pass many numbers to the bridge are slow (waving cubes 17 fps, screen buffer 22, 3D text 30) | 22 Dec 2026 |
+| [0089](0089_python_held_mouse_jumps_wslg.md) | fixed 22 Dec (xtalk_py examples-review), waits for his play | raylib examples in the Python window: the held mouse makes the camera jump and spin (18 examples) | 22 Dec 2026 |
