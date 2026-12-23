@@ -7,9 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, BUILT (branches python-tickets: xtalk_py, LIB_SYSTEM, LIB_DEV)
-- Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before. Not merged.
-  NEXT: his look at the pictures, his merge word, then tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
+## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, MERGED, not pushed (xtalk_py, LIB_SYSTEM, LIB_DEV)
+- Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before.
+  NEXT: his push word (tg-06 + tg-07), then tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
 
 ## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, MERGED, not pushed (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
 - 65 of 67 games clean (Simple_Test2, demo left on his word). Fixed: the Games bench's tests in Python (now part of run_all_tests), Nine Ball
