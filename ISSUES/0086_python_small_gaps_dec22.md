@@ -1,6 +1,6 @@
 # 0086: four small gaps in the Python window, found while measuring for tg-07
 
-**Status**: open
+**Status**: 1, 2, 3 fixed 23 Dec (xtalk_py own-apps-python); 4 open
 
 **What we saw** (22 Dec 2026)
 1. A polygon's, curve's or line's rect grows with its line in the real engines (points 200..600: lineSize 1 gives 199,199,601,601;
@@ -18,3 +18,5 @@
 
 **Log**
 - 22 Dec 2026: opened (Opus).
+- 23 Dec 2026 (tg-09): 1 fixed (half the lineSize and one more, measured for 0 to 16; arrows not done), 2 built (`group`, `ungroup`), 3 fixed (signs the usual
+  letters lack come from Segoe UI Symbol). 4 stays open.

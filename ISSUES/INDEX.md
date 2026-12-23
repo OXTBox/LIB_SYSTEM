@@ -87,10 +87,14 @@
 | [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |
 | [0084](0084_text_into_picture_crashes.md) | fixed 22 Dec | xt3d: text drawn into a picture crashes the IDE when the font is missing or the size 0 or tiny | 22 Dec 2026 |
 | [0085](0085_t76_eagle_speed_check_under_load.md) | open | t76 Eagle Dive speed check fails (25.1 ms) with 10 test parts at once; alone 14.5 ms | 22 Dec 2026 |
-| [0086](0086_python_small_gaps_dec22.md) | open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?"; xbDrawGame runs its slower version | 22 Dec 2026 |
+| [0086](0086_python_small_gaps_dec22.md) | 1, 2, 3 fixed 23 Dec (tg-09); 4 open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?"; xbDrawGame runs its slower version | 22 Dec 2026 |
 | [0087](0087_hidden_play_check_showed_windows.md) | fixed 22 Dec (xtalk_py examples-review) | the hidden play check of a raylib example showed its window (every example un-hides itself) | 22 Dec 2026 |
 | [0088](0088_python_number_heavy_loops_slow.md) | open | Python engine: loops that pass many numbers to the bridge are slow (waving cubes 17 fps, screen buffer 22, 3D text 30) | 22 Dec 2026 |
 | [0089](0089_python_held_mouse_jumps_wslg.md) | fixed 22 Dec (xtalk_py examples-review), he played it: ok | raylib examples in the Python window: the held mouse makes the camera jump and spin (18 examples) | 22 Dec 2026 |
 | [0090](0090_python_hidden_pointer_still_shown.md) | worked around 22 Dec: the examples play by Windows' own Python (V:), where it hides | raylib examples in the Python window: the hidden pointer is still shown | 22 Dec 2026 |
 | [0091](0091_xray_camera_swings_at_start.md) | fixed 22 Dec, PUBLISHED in raylib-xtalk 0.2.1; he played it: right | raylib-xtalk: the camera swings away, towards the mouse, when an example starts (in the published 0.1.0 and 0.2.0) | 22 Dec 2026 |
 | [0092](0092_python_windows_writes_go_to_elsewhere.md) | fixed 22 Dec (xtalk_py examples-review) | Python on Windows: a file saved inside the play folder went to a folder deeper down (the recorded GIF) | 22 Dec 2026 |
+| [0093](0093_python_groups_do_not_refit.md) | open | Python window: a group does not fit itself again round its controls when one moves | 23 Dec 2026 |
+| [0094](0094_python_copies_arrays_when_passed.md) | eased 23 Dec, open | Python engine: an array is copied whole every time it is handed to a function (BitEditor opens in 5 s) | 23 Dec 2026 |
+| [0095](0095_python_apps_glow_fullscreen_sound.md) | open | Python window: the glow panel changes nothing, Full screen does not fill the screen, no sound | 23 Dec 2026 |
+| [0096](0096_python_entity_editor_takes_the_window.md) | open | Python window: the Entity Editor takes over the whole game window | 23 Dec 2026 |
