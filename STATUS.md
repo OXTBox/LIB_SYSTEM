@@ -7,12 +7,12 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 23 December 2026, later (Opus): tg-09 our own apps in Python BUILT, tg-11 first pages DRAFTED (not merged, not pushed)
+## Update 23 December 2026, later (Opus): tg-09 our own apps in Python MERGED + PUSHED (looked over once), tg-11 first pages DRAFTED (a branch)
 - **Owner, 23 Dec: the Python apps are looked over ONCE and NOT READY TO SHIP**; not every game was tried. His finds: tube x1-22, x1-23, s1-35, cg-01; ISSUES 0095, 0096.
 - The six apps open from today's stacks and match the real engine control by control (xtalk_py tests/test_own_apps.py). The owner opens them with
   LIB_BAT/open_python_app.bat. Tests 284 of 286, 0 without a ticket. New 0093, 0094; 0086 one of four left. Branches own-apps-python, first-pages.
 - 59 first pages in LIB_DEV/PresentationTube/first_pages, steps not yet followed on a fresh PC (tg-10).
-  NEXT: his look, his decisions, the merge word. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-23_OWN_APPS_BUILT.md.
+  NEXT: tg-10. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-23_OWN_APPS_BUILT.md.
 
 ## Update 23 December 2026, night (Opus): tg-08 ALL 227 raylib examples PLAYED by the owner in Python, MERGED + PUSHED
 - Twelve sessions; found and fixed on the way: 0089, 0090 (worked around), 0091 (raylib-xtalk 0.2.1), 0092, and Z in shaders_depth_rendering. Open: 0088 (slow loops).
