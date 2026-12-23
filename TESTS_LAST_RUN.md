@@ -1,6 +1,6 @@
-# Tests, last run 2026-12-22 0528
+# Tests, last run 2026-12-22 1556
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_0528`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-22_1556`.
 
 Not ok without a ticket: **1**.
 
@@ -13,8 +13,8 @@ Not ok without a ticket: **1**.
 
 ## Not ok (3)
 
-- **FAIL** lc `OXT-BEYOND/tests/t24_squad_buggy.txt` **NO TICKET**: FAIL snipers ahead bring a bomber soon got [false] want [true] / FAIL it comes from behind, faster than you got [false] want [true] / FAIL counted as from behind got [behind 0] want [behind 1]
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
+- **FAIL** lc `OXT-BEYOND/tests/t76_eagle_dive.txt` **NO TICKET**: FAIL under 25 ms a frame got [false] want [true]
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose

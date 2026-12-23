@@ -86,3 +86,4 @@
 | [0082](0082_robot_plays_write_real_documents.md) | lines removed; cause open | test plays in the games bench write play_record.txt + last.state in his real Documents | 22 Dec 2026 |
 | [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |
 | [0084](0084_text_into_picture_crashes.md) | fixed in source 22 Dec, his rebuild | xt3d: text drawn into a picture crashes the IDE when the font is missing, the text empty or the size 0 | 22 Dec 2026 |
+| [0085](0085_t76_eagle_speed_check_under_load.md) | open | t76 Eagle Dive speed check fails (25.1 ms) with 10 test parts at once; alone 14.5 ms | 22 Dec 2026 |
