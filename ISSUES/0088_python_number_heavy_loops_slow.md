@@ -13,3 +13,8 @@
 (values.fmt_num, numstr, to_num: 830,000 times in 41 frames of waving cubes).
 
 **Idea:** keep a computed number as a number until something asks for its text; needs care, xTalk rounds to 6 decimals when it does.
+
+**23 Dec, the owner's play (session 5), textures_bunnymark on V: by Windows' Python:** 14 frames a second over the whole run (364 frames, 27 s; median
+31 ms, slowest tenth from 158 ms), up to roughly 6000 bunnies by his eye; he stopped because the laptop fans sped up. That is roughly 26
+microseconds a bunny a frame (move + draw), so about 600 bunnies at 60 a second (reckoned from his run, not measured by count).
+A good test case for this ticket: every bunny is a few array reads and one xt3d_DrawTexture call.
