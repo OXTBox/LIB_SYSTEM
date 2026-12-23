@@ -87,4 +87,4 @@
 | [0083](0083_t24_squad_buggy_flaky_under_load.md) | open | t24 Squad Buggy bomber check failed once under load; passes alone | 22 Dec 2026 |
 | [0084](0084_text_into_picture_crashes.md) | fixed 22 Dec | xt3d: text drawn into a picture crashes the IDE when the font is missing or the size 0 or tiny | 22 Dec 2026 |
 | [0085](0085_t76_eagle_speed_check_under_load.md) | open | t76 Eagle Dive speed check fails (25.1 ms) with 10 test parts at once; alone 14.5 ms | 22 Dec 2026 |
-| [0086](0086_python_small_gaps_dec22.md) | open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?" | 22 Dec 2026 |
+| [0086](0086_python_small_gaps_dec22.md) | open | Python window: a polygon's rect does not grow by its line; no `group` command; the star sign draws as "?"; xbDrawGame runs its slower version | 22 Dec 2026 |

@@ -9,7 +9,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 
 ## Update 22 December 2026, late (Opus): tg-07 the open Python tickets, BUILT (branches python-tickets: xtalk_py, LIB_SYSTEM, LIB_DEV)
 - Closed 0028 0035 0037 0045 0051 0058, 0050 noted, 0046 faster, new 0086. 67 games and 227 examples as before. Not merged.
-  NEXT: his look at three pictures, his merge word, then tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
+  NEXT: his look at the pictures, his merge word, then tg-08. START: LIB_DEV/PriorityTube/HANDOFF_2026-12-22_PYTHON_TICKETS.md.
 
 ## Update 22 December 2026, evening (Opus): tg-06 Python, every game plays, MERGED, not pushed (branches python-games: xtalk_py, LIB_GAMES, LIB_SYSTEM, LIB_DEV)
 - 65 of 67 games clean (Simple_Test2, demo left on his word). Fixed: the Games bench's tests in Python (now part of run_all_tests), Nine Ball

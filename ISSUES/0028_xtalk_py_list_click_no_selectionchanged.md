@@ -17,4 +17,4 @@ the hilitedLine, and add a test.
 
 **Log**
 - 28 Nov 2026: found by clicking through the browser in the Python engine (Opus).
-- 22 Dec 2026 (tg-07): Measured with `click at` in the 9.6.3 standalone (a small stack opened off the screen, `go stack` first: then it can click). List field: mouseDown, selectionChanged, mouseUp, on the release, also for the same line. The Python window does the same, and an unlocked field no longer gets mouseDown / mouseUp. All kinds of field: LIVECODE_FACTS 22 Dec. Not measured: the arrow keys. The Examples browser keeps its mouseUp line; it only updates twice.
+- 22 Dec 2026 (tg-07): Measured with `click at` in the 9.6.3 standalone (a small stack opened off the screen, `go stack` first: then it can click). List field: mouseDown, selectionChanged, mouseUp, on the release, also for the same line. The Python window does the same, and an unlocked field no longer gets mouseDown / mouseUp. All kinds of field: LIVECODE_FACTS 22 Dec. A right click on an unlocked field does send mouseDown and mouseUp (measured, tested). Not measured: the arrow keys. The Examples browser keeps its mouseUp line; it only updates twice.

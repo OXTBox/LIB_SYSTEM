@@ -15,4 +15,4 @@
 
 **Log**
 - 3 Dec 2026: opened (Opus).
-- 22 Dec 2026 (tg-07): Quiet machine: a still board 53 -> 33 ms a frame, a pan (script + drawing) 124 -> 74 ms, the pictures the same to the pixel. Property answers and names are remembered until something changes. The rest is raylib drawing 255 fields one by one, each with its own clipping. (The 160 ms of 3 Dec: an older engine, a busy machine.)
+- 22 Dec 2026 (tg-07): Quiet machine: a still board 53 -> 34 ms a frame, a pan (script + drawing) 122 -> 75 ms, the pictures the same to the pixel (but for the scrollbar's dark strip, which is 0051). Property answers and names are remembered until something changes. The rest is raylib drawing 255 fields one by one, each with its own clipping. (The 160 ms of 3 Dec: an older engine, a busy machine.)
