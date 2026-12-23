@@ -1,6 +1,6 @@
 # 0089: raylib examples in the Python window: the held mouse makes the camera jump and spin
 
-- **Status:** fixed 22 Dec 2026 (xtalk_py branch examples-review), waits for the owner's play
+- **Status:** fixed 22 Dec 2026 (xtalk_py branch examples-review), the owner played all three: ok (22 Dec 22:04)
 - **Found:** 22 Dec 2026, the owner, session 1: core_3d_camera_first_person, _fps, _free: "the offsets are CRAZY and the camera cant be controlled";
   "start position was far offset from cube at center"
 
