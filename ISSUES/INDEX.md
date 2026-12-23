@@ -93,3 +93,4 @@
 | [0089](0089_python_held_mouse_jumps_wslg.md) | fixed 22 Dec (xtalk_py examples-review), he played it: ok | raylib examples in the Python window: the held mouse makes the camera jump and spin (18 examples) | 22 Dec 2026 |
 | [0090](0090_python_hidden_pointer_still_shown.md) | worked around 22 Dec: the examples play by Windows' own Python (V:), where it hides | raylib examples in the Python window: the hidden pointer is still shown | 22 Dec 2026 |
 | [0091](0091_xray_camera_swings_at_start.md) | fixed 22 Dec, PUBLISHED in raylib-xtalk 0.2.1; he played it: right | raylib-xtalk: the camera swings away, towards the mouse, when an example starts (in the published 0.1.0 and 0.2.0) | 22 Dec 2026 |
+| [0092](0092_python_windows_writes_go_to_elsewhere.md) | fixed 22 Dec (xtalk_py examples-review) | Python on Windows: a file saved inside the play folder went to a folder deeper down (the recorded GIF) | 22 Dec 2026 |
