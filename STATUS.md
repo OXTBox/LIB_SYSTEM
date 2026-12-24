@@ -7,7 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 24 December 2026 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_ENERGY_EDITOR.md
+## Update 24 December 2026, 03:00 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_ENERGY_EDITOR_PYTHON.md
+- em-01 the Energy Editor in Python tried by the owner, MERGED + PUSHED with a post (open_python_app.bat, 8). Tickets 0093 fixed, 0100 and 0101 new. NEXT: fa-01.
+
+## Update 24 December 2026 (Opus): see LIB_DEV/PriorityTube/HANDOFF_2026-12-24_ENERGY_EDITOR.md
 - Energy Editor: ed-01 arrow keys, ed-02 Help > AI port (8773), ed-03 View > Console MERGED, three zips rebuilt from main; PUSHED with a post; not uploaded.
 
 ## Update 23 December 2026, night (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-23_RESTART.md
