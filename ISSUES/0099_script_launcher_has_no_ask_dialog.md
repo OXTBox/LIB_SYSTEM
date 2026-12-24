@@ -1,6 +1,6 @@
 # 0099: "ask" shows no box in Script_Launcher.exe and answers with its own request
 
-**Status:** fixed in the downloads' launchers (LIB_PUBLIC branch energy-editor-download); open in LIB_DEV's own Script_Launcher.exe
+**Status:** fixed in the downloads' launchers (LIB_PUBLIC, merged 23 Dec); open in LIB_DEV's own Script_Launcher.exe
 **Opened:** 23 Dec 2026 · **Area:** Script_Launcher.exe, the itch.io downloads
 
 ## What we saw
