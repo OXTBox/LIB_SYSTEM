@@ -1,6 +1,6 @@
 # 0098: ScriptBlocks stops while it builds its window
 
-**Status**: open
+**Status**: set aside 23 Dec
 
 **What happens**: opening LIB_SCRIPTBLOCKS/livecode/ScriptBlocks.livecodescript throws error 594 and leaves 5 controls.
 
@@ -10,3 +10,4 @@
 
 **Log**
 - 23 Dec 2026: opened (Opus), found by tg-10.
+- 23 Dec 2026: the owner: ScriptBlocks is obsolete and does not ship (tube sb-01). Not fixed.

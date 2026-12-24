@@ -98,5 +98,5 @@
 | [0094](0094_python_copies_arrays_when_passed.md) | eased 23 Dec, open | Python engine: an array is copied whole every time it is handed to a function (BitEditor opens in 5 s) | 23 Dec 2026 |
 | [0095](0095_python_apps_glow_fullscreen_sound.md) | open | Python window: the glow panel changes nothing, Full screen does not fill the screen, no sound | 23 Dec 2026 |
 | [0096](0096_python_entity_editor_takes_the_window.md) | open | Python window: the Entity Editor takes over the whole game window | 23 Dec 2026 |
-| [0097](0097_city_editor_exe_reads_the_owners_folder.md) | open | The published CityEditor.exe runs the owner's own projects folder; fails on any other PC | 23 Dec 2026 |
-| [0098](0098_scriptblocks_window_half_built.md) | open | ScriptBlocks stops while building its window (true/false times 40) | 23 Dec 2026 |
+| [0097](0097_city_editor_exe_reads_the_owners_folder.md) | set aside | The published CityEditor.exe runs the owner's own projects folder; fails on any other PC | 23 Dec 2026 |
+| [0098](0098_scriptblocks_window_half_built.md) | set aside | ScriptBlocks stops while building its window (true/false times 40) | 23 Dec 2026 |
