@@ -102,3 +102,4 @@
 | [0098](0098_scriptblocks_window_half_built.md) | set aside | ScriptBlocks stops while building its window (true/false times 40) | 23 Dec 2026 |
 | [0099](0099_script_launcher_has_no_ask_dialog.md) | fixed in the downloads; open in LIB_DEV's own .exe | `ask` shows no box in Script_Launcher.exe and answers with its own raw request | 23 Dec 2026 |
 | [0100](0100_python_energy_editor_speed_and_port.md) | open | Python window: the Energy Editor runs at 20 to 45 frames a second; its AI port can not start | 24 Dec 2026 |
+| [0101](0101_t101_speed_check_under_load.md) | known | t101 in the Python engine: "a step under 33 ms" fails when six test sets run at once, passes alone | 24 Dec 2026 |
