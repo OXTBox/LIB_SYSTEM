@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 24 December 2026, morning (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_BITEDITOR.md
+- BitEditor, the owner's notes: list and Filter in Python, speed, Help menu (new LIB_HELP), Pack window, AI port 8774: BUILT on branches bit-editor-feedback, not merged,
+  not pushed. fa-01 waits too: ISSUES 0104 (millions of lines) is open.
+
 ## Update 24 December 2026, 06:30 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_FACE_STUDIO_PYTHON.md
 - fa-01 the Face Studio in Python BUILT (open_python_app.bat, 7), on branches face-studio-python; waits for the owner's look. BitEditor in Python is much quicker (0094).
 

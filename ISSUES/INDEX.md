@@ -103,3 +103,6 @@
 | [0099](0099_script_launcher_has_no_ask_dialog.md) | fixed in the downloads; open in LIB_DEV's own .exe | `ask` shows no box in Script_Launcher.exe and answers with its own raw request | 23 Dec 2026 |
 | [0100](0100_python_energy_editor_speed_and_port.md) | open | Python window: the Energy Editor runs at 20 to 45 frames a second; its AI port can not start | 24 Dec 2026 |
 | [0101](0101_t101_speed_check_under_load.md) | known | t101 in the Python engine: "a step under 33 ms" fails when six test sets run at once, passes alone | 24 Dec 2026 |
+| [0102](0102_bit_editor_list_and_filter_in_python.md) | fixed on a branch | Python window: BitEditor's list ignores clicks, the Filter seems to empty it (click words and field scroll) | 24 Dec 2026 |
+| [0103](0103_floating_windows_in_python_and_invisible_pack_window.md) | fixed on a branch | BitEditor's Pack window was invisible in every engine; Python had no floating windows | 24 Dec 2026 |
+| [0104](0104_face_studio_millions_of_lines.md) | open | the Face Studio seems to draw millions of lines after a while; not reproduced | 24 Dec 2026 |
