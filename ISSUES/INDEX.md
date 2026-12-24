@@ -100,3 +100,4 @@
 | [0096](0096_python_entity_editor_takes_the_window.md) | open | Python window: the Entity Editor takes over the whole game window | 23 Dec 2026 |
 | [0097](0097_city_editor_exe_reads_the_owners_folder.md) | set aside | The published CityEditor.exe runs the owner's own projects folder; fails on any other PC | 23 Dec 2026 |
 | [0098](0098_scriptblocks_window_half_built.md) | set aside | ScriptBlocks stops while building its window (true/false times 40) | 23 Dec 2026 |
+| [0099](0099_script_launcher_has_no_ask_dialog.md) | fixed in the downloads (branch); open in LIB_DEV's own .exe | `ask` shows no box in Script_Launcher.exe and answers with its own raw request | 23 Dec 2026 |
