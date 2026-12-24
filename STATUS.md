@@ -7,7 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 23 December 2026, 07:00 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-23_EVENING.md
+## Update 23 December 2026, night (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-23_ITCH.md
+- it-01 the two itch.io downloads BUILT (branches itch-downloads), wait for the owner's try on V:\itch_test. Not merged, not pushed.
+
+## Update 23 December 2026, 07:00 (Opus): see LIB_DEV/PriorityTube/HANDOFF_2026-12-23_EVENING.md
 - All merged and pushed; next tg-10, on the owner's "go". New at the tube's bottom: doc-01 (API docs, AI first), li-01 (LIB_LISTS).
 
 ## Update 23 December 2026, later (Opus): tg-09 our own apps in Python MERGED + PUSHED (looked over once), tg-11 first pages DRAFTED (a branch)
