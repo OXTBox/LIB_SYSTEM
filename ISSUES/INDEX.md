@@ -95,7 +95,7 @@
 | [0091](0091_xray_camera_swings_at_start.md) | fixed 22 Dec, PUBLISHED in raylib-xtalk 0.2.1; he played it: right | raylib-xtalk: the camera swings away, towards the mouse, when an example starts (in the published 0.1.0 and 0.2.0) | 22 Dec 2026 |
 | [0092](0092_python_windows_writes_go_to_elsewhere.md) | fixed 22 Dec (xtalk_py examples-review) | Python on Windows: a file saved inside the play folder went to a folder deeper down (the recorded GIF) | 22 Dec 2026 |
 | [0093](0093_python_groups_do_not_refit.md) | fixed 24 Dec | Python window: a group does not fit itself again round its controls when one moves | 23 Dec 2026 |
-| [0094](0094_python_copies_arrays_when_passed.md) | eased 23 Dec, open | Python engine: an array is copied whole every time it is handed to a function (BitEditor opens in 5 s) | 23 Dec 2026 |
+| [0094](0094_python_copies_arrays_when_passed.md) | mostly fixed 24 Dec, open | Python engine: an array is copied whole when handed to a function (BitEditor opens in 1.6 s now, a click 0.6 s) | 23 Dec 2026 |
 | [0095](0095_python_apps_glow_fullscreen_sound.md) | open | Python window: the glow panel changes nothing, Full screen does not fill the screen, no sound | 23 Dec 2026 |
 | [0096](0096_python_entity_editor_takes_the_window.md) | open | Python window: the Entity Editor takes over the whole game window | 23 Dec 2026 |
 | [0097](0097_city_editor_exe_reads_the_owners_folder.md) | set aside | The published CityEditor.exe runs the owner's own projects folder; fails on any other PC | 23 Dec 2026 |

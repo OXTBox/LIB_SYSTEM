@@ -92,7 +92,8 @@ def parts():
         repo = os.path.join(P, f.split('/')[0])
         out.append(('py', f, repo, [py] + (['-I'] if py != 'bash' else []) + [os.path.join(P, f)], None))
     for f in sorted(glob.glob(os.path.join(P, 'LIB_SCREENS', 'tests', 't*.txt'))
-                    + glob.glob(os.path.join(P, 'xt3D_Raylib_Livecode_Bridge', 'tests', '*_headless.txt'))):   # the Games bench (tg-06)
+                    + glob.glob(os.path.join(P, 'xt3D_Raylib_Livecode_Bridge', 'tests', '*_headless.txt'))      # the Games bench (tg-06)
+                    + glob.glob(os.path.join(P, 'LIB_FACE', 'tests', 't*.txt'))):   # the face library and its Studio (fa-01)
         if 'Menu_Screen_Maker.livecode' in open(f, encoding='utf-8', errors='replace').read() or os.path.basename(f) in NOT_FOR_PYTHON:
             continue
         out.append(('xtpy', 'python engine: ' + rel(f), X, [VPY, '-I', 'tools/run_xtalk_tests.py', '--jobs', '1', f], None))
