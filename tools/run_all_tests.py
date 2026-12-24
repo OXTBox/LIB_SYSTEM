@@ -67,7 +67,8 @@ def rel(p):
 
 def parts():
     out = []                                  # (group, name, cwd, argv, env)
-    for f in sorted(glob.glob(os.path.join(P, '*', 'tests', '*.txt'))):
+    for f in sorted(glob.glob(os.path.join(P, '*', 'tests', '*.txt'))
+                    + [os.path.join(P, 'LIB_BIT', 'editor', 'tests', n) for n in ('lc_help_test.txt', 'lc_pieces_test.txt')]):   # BitEditor (24 Dec; the others there rebuild its stack)
         r = rel(f)
         if r in TXT_BY_WRAPPER or r.startswith('xtalk_py/'):
             continue

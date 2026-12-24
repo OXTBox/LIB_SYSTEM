@@ -14,5 +14,7 @@ Tests: LIB_BIT/editor/tests/lc_help_test.txt, xtalk_py/tests/test_fields.py (sen
 
 **Not done**: in Python a floating window stays inside the main window; it can not be dragged out onto the desktop.
 
+Also open in Python: the effective hiliteColor, borderColor and textFont of an object that has none answer empty (the engines: white, black, Helvetica).
+
 **Log**
 - 24 Dec 2026: opened and fixed (Opus).
