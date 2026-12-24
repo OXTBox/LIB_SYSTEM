@@ -34,3 +34,5 @@ suspect for the slow starts; not needed to explain it in the end.
 ## Log
 - 18 Nov 2026 ~09:30: found and measured (Opus).
 - 18 Nov 2026: owner confirmed WSL as the cause; ticket opened.
+- 23 Dec 2026: the symptom came back on WSL 3.0.5 (program starts 10 / 20 s). New main suspect: McAfee's framework hung at 21:21 and wrote `hang` dumps of
+  itself (10 times since 16 Dec). Not proven. After a restart: 0.04 s. Details: LIB_DEV/PriorityTube/HANDOFF_2026-12-23_RESTART.md (Opus).
