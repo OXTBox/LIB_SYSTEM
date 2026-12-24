@@ -9,7 +9,11 @@ its ends: 4,800 lines at most. No script errors. Not tried: OXT-Beyond over a lo
 
 **A guess, not checked**: the settings are shared by all twelve small faces, so a dense look (ridges, halftone) with Glow is drawn twelve times.
 
-**Needed from the owner**: which window (Python or OXT-Beyond), and which look and source were on.
+**The owner's answer** (24 Dec, night): the Python window, with the Glow effect on: very slow, and the PC's fans ran. To be run again together in the morning.
+
+**Start there**: Glow on, in a real window on the owner's screen. My checks ran in a hidden window and counted lines and script time, so what the glow costs
+the graphics side (and whether it is redrawn while nothing changes) was not measured.
 
 **Log**
 - 24 Dec 2026: opened (Opus).
+- 24 Dec 2026, night: the owner's answer added; Glow is the suspect.
