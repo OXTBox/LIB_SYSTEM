@@ -8,7 +8,7 @@ Where to start a session: the newest Update below (it says what comes next), the
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
 ## Update 24 December 2026 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_ENERGY_EDITOR.md
-- Energy Editor: ed-01 arrow keys, ed-02 Help > AI port (8773), ed-03 View > Console MERGED, three zips rebuilt from main; not pushed, not uploaded.
+- Energy Editor: ed-01 arrow keys, ed-02 Help > AI port (8773), ed-03 View > Console MERGED, three zips rebuilt from main; PUSHED with a post; not uploaded.
 
 ## Update 23 December 2026, night (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-23_RESTART.md
 - First: the speed test (tube sp-01) after the owner's restart.
