@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 24 December 2026, evening (Opus): Face Studio in Python and the BitEditor round MERGED and PUSHED
+- ISSUES 0104 fixed (lines in one batch). LIB_HELP is public. BitEditor is parked with 0105 to 0107 until the 3DBitEditor Ground-Up Rework Plan (tube be-05) is reviewed with the owner.
+- Tests: 297 of 299, both others with old tickets (0074, 0075). Next: the tube from the top.
+
 ## Update 24 December 2026, morning (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_BITEDITOR.md
 - BitEditor, the owner's notes: list and Filter in Python, speed, Help menu (new LIB_HELP), Pack window, AI port 8774: BUILT on branches bit-editor-feedback, not merged,
   not pushed. fa-01 waits too: ISSUES 0104 (millions of lines) is open.

@@ -1,6 +1,6 @@
 # 0103: BitEditor's Pack window never shows; the Python window has no floating windows
 
-**Status**: fixed on branches bit-editor-feedback (LIB_BIT, xtalk_py), 24 Dec 2026; waits for the owner's look
+**Status**: fixed, merged 24 Dec 2026.
 
 **What we saw**: File > Open Pack... shows no window with the pack's maps (seen while writing the help page that explains it).
 
@@ -18,3 +18,4 @@ Also open in Python: the effective hiliteColor, borderColor and textFont of an o
 
 **Log**
 - 24 Dec 2026: opened and fixed (Opus).
+- 24 Dec 2026, evening: merged to main.

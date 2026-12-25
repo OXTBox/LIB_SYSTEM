@@ -1,6 +1,6 @@
 # 0102: BitEditor in the Python window: the list ignores clicks, the Filter seems to empty it
 
-**Status**: fixed on branch bit-editor-feedback (xtalk_py), 24 Dec 2026; waits for the owner's look
+**Status**: fixed, merged 24 Dec 2026.
 
 **What we saw** (owner, 24 Dec): a click in the glyph list does not change the glyph; the Filter for a number clears the list, and emptying it does not bring the list back.
 
@@ -13,3 +13,4 @@ Tests: xtalk_py/tests/test_fields.py, tests/test_own_apps.py bit.
 
 **Log**
 - 24 Dec 2026: opened and fixed (Opus).
+- 24 Dec 2026, evening: merged to main.

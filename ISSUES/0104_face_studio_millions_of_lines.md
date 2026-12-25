@@ -1,6 +1,6 @@
 # 0104: the Face Studio seems to draw millions of lines after a while
 
-**Status**: cause found, fixed on branch face-studio-python (xtalk_py); waits for the owner's look in a real window.
+**Status**: fixed, merged 24 Dec 2026.
 
 **What we saw** (owner, 24 Dec): "i think face is drawing millions of lines after some time running and changing face things".
 
@@ -26,3 +26,4 @@ while the mouse moves over it, about 87% of a core. Every such frame sent all li
 - 24 Dec 2026: opened (Opus).
 - 24 Dec 2026, night: the owner's answer added; Glow is the suspect.
 - 24 Dec 2026, evening: cause found and fixed on the branch; the full test list passes. The owner has not tried it yet.
+- 24 Dec 2026, evening: merged to main.
