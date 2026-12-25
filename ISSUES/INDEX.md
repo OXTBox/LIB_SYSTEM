@@ -105,7 +105,7 @@
 | [0101](0101_t101_speed_check_under_load.md) | known | t101 in the Python engine: "a step under 33 ms" fails when six test sets run at once, passes alone | 24 Dec 2026 |
 | [0102](0102_bit_editor_list_and_filter_in_python.md) | fixed on a branch | Python window: BitEditor's list ignores clicks, the Filter seems to empty it (click words and field scroll) | 24 Dec 2026 |
 | [0103](0103_floating_windows_in_python_and_invisible_pack_window.md) | fixed on a branch | BitEditor's Pack window was invisible in every engine; Python had no floating windows | 24 Dec 2026 |
-| [0104](0104_face_studio_millions_of_lines.md) | open | the Face Studio seems to draw millions of lines after a while; not reproduced | 24 Dec 2026 |
+| [0104](0104_face_studio_millions_of_lines.md) | fixed on a branch | the Face Studio kept a processor core busy while the mouse moved: every line sent one by one (not the Glow) | 24 Dec 2026 |
 | [0105](0105_bit_editor_painting_misses_in_python.md) | open | Python window: BitEditor paints now and then, only left to right, in all tabs | 24 Dec 2026 |
 | [0106](0106_bit_editor_ghost_shows_no_glyph.md) | open | BitEditor: the ghost shows no glyph | 24 Dec 2026 |
 | [0107](0107_bit_editor_extrusions_have_no_bottom.md) | open | BitEditor: extrusions have no bottom, so hidden lines hide too much | 24 Dec 2026 |
