@@ -7,6 +7,13 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 25 December 2026, 03:30 (Opus): rn-01 and sc-01 BUILT, wait for the owner's look
+- Branches simpler-first-steps (six first pages) and itch-launcher (LIB_PUBLIC, LIB_COMFY, LIB_DEV). Details and what is left: top of LIB_DEV/PriorityTube/HANDOFF_2026-12-25_SECURITY.md.
+
+## Update 25 December 2026, 02:30 (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-25_SECURITY.md
+- New at the top of the tube: rn-01 (the renaming steps off the GitHub pages), sc-01 (security step for the itch.io programs). No upload before sc-01, tg-19 included.
+- tg-18: the launcher built in OXT-Beyond and tried on Windows; tickets 0109, 0110; branch game-player-kit, not merged. The hand-off stands on that branch too.
+
 ## Update 24 December 2026, 23:10 (Opus): Windows fast again; tg-18 the Game Player kit, first half BUILT
 - LIB_DEV branch game-player-kit, not merged: guide, starter game, test. Waits for the owner: try it on Windows, and does the renameable .exe go into the zips?
   See the end of LIB_DEV/PriorityTube/HANDOFF_2026-12-24_NIGHT_RESTART.md.
