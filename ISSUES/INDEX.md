@@ -111,3 +111,4 @@
 | [0107](0107_bit_editor_extrusions_have_no_bottom.md) | open | BitEditor: extrusions have no bottom, so hidden lines hide too much | 24 Dec 2026 |
 | [0108](0108_bigball_rain_test_sometimes_stops.md) | open | the Big Ball rain test fails now and then (random places?), passes alone | 24 Dec 2026 |
 | [0109](0109_answer_unseen_in_oxt_built_programs.md) | fixed on a branch | a program built in OXT-Beyond quits instead of showing its message (Answer Dialog marked open) | 25 Dec 2026 |
+| [0110](0110_oxt_built_player_crashes_on_close.md) | fixed on a branch | a game player built in OXT-Beyond crashes as it closes (quit inside closeStack) | 25 Dec 2026 |
