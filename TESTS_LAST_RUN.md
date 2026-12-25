@@ -1,19 +1,23 @@
-# Tests, last run 2026-12-25 0607
+# Tests, last run 2026-12-25 0938
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-25_0607`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-25_0938`.
 
-Not ok without a ticket: **0**.
+Not ok without a ticket: **2**.
+
+Both looked at the same morning and run again alone, ok: `t87_energy_port_console` (its list of word groups did not know the new group Act yet; the test is updated) and `test_own_apps` (145 s alone; over its 300 s with everything running at once).
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 217 | 216 | 1 | 0 |
-| py | 40 | 40 | 0 | 0 |
+| lc | 217 | 215 | 2 | 0 |
+| py | 40 | 39 | 0 | 1 |
 | xtpy | 33 | 32 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
-## Not ok (2)
+## Not ok (4)
 
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
+- **FAIL** lc `OXT-BEYOND/tests/t87_energy_port_console.txt` **NO TICKET**: FAIL the words are ours got [Ed
+- **HANG** py `xtalk_py/tests/test_own_apps.py` **NO TICKET**: over 300 s
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose
