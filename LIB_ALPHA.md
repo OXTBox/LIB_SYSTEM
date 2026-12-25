@@ -113,6 +113,8 @@ Details and routing rules: `OPERATING_PROMPT.md`.
 7c. **Before every merge, run every test set** (tg-02, 22 Dec 2026, the TOP GOALS plan): `LIB_SYSTEM/tools/run_all_tests.sh`
    (about 6 minutes, in parts at once). Its summary `LIB_SYSTEM/TESTS_LAST_RUN.md` must say "Not ok without a ticket: 0": a new
    failure is fixed, or gets a ticket in ISSUES and a line in the runner's KNOWN list.
+7d. **Everything that goes out has a number of its own and a change log** (the owner, 25 Dec 2026): `LIB_PUBLIC/Changes/<Product>_changes.txt` (a copy goes into the zip's
+   projects folder), and a line in the registry `LIB_PUBLIC/Changes/OUTBOUND.tsv`. A number that was posted is never used again. How: `LIB_PUBLIC/Changes/README.md`.
 8. Commit messages end with the co-author line the session gives.
 
 ### LiveCode work
