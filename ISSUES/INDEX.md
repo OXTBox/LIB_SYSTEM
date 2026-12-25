@@ -109,3 +109,4 @@
 | [0105](0105_bit_editor_painting_misses_in_python.md) | open | Python window: BitEditor paints now and then, only left to right, in all tabs | 24 Dec 2026 |
 | [0106](0106_bit_editor_ghost_shows_no_glyph.md) | open | BitEditor: the ghost shows no glyph | 24 Dec 2026 |
 | [0107](0107_bit_editor_extrusions_have_no_bottom.md) | open | BitEditor: extrusions have no bottom, so hidden lines hide too much | 24 Dec 2026 |
+| [0108](0108_bigball_rain_test_sometimes_stops.md) | open | the Big Ball rain test fails now and then (random places?), passes alone | 24 Dec 2026 |

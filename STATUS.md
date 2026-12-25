@@ -7,6 +7,10 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
+## Update 24 December 2026, 23:10 (Opus): Windows fast again; tg-18 the Game Player kit, first half BUILT
+- LIB_DEV branch game-player-kit, not merged: guide, starter game, test. Waits for the owner: try it on Windows, and does the renameable .exe go into the zips?
+  See the end of LIB_DEV/PriorityTube/HANDOFF_2026-12-24_NIGHT_RESTART.md.
+
 ## Update 24 December 2026, night (Opus): START with LIB_DEV/PriorityTube/HANDOFF_2026-12-24_NIGHT_RESTART.md
 - Windows restarted: 20 s program starts, McAfee suspected. All work of the day is merged and pushed. Next: tg-19 waits for the owner's upload, then tg-18.
 
