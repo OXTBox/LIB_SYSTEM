@@ -7,8 +7,9 @@ is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_W
 Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
 (`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
 
-## Update 25 December 2026, 06:45 (Opus): rn-01 and sc-01 MERGED, not pushed; four final zips wait for the owner's upload
+## Update 25 December 2026, 06:45 (Opus): rn-01 and sc-01 MERGED and PUSHED; four final zips wait for the owner's upload
 - V:\itch_test: Vibecode3D 0.9.1, raylib-xtalk-games 0.2.2, Energy_Editor 0.9.1, raylib-xtalk-examples 0.2.2 (new product: the owner's raylib-xtalk upload, runs on any PC now). Tests and what is next: end of LIB_DEV/PriorityTube/HANDOFF_2026-12-25_SECURITY.md.
+- NEXT SESSION: ask whether the zips are up (then `make_itch.py posted`); else the tube from the top. New in it: xf-01 xVectorFilm (plan first). LIB_WEB looked at: LIB_PUBLIC/posts/2026-12-25_a_look_at_lib_web.md.
 
 ## Update 25 December 2026, 03:30 (Opus): rn-01 and sc-01 BUILT, wait for the owner's look
 - Branches simpler-first-steps (six first pages) and itch-launcher (LIB_PUBLIC, LIB_COMFY, LIB_DEV). Details and what is left: top of LIB_DEV/PriorityTube/HANDOFF_2026-12-25_SECURITY.md.
