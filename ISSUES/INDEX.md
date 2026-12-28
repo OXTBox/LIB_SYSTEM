@@ -115,3 +115,5 @@
 | [0111](0111_first_test_after_cold_start_is_blank.md) | fixed | the first `lcmcp run -` after a cold start ran nothing and said it was fine (stdin swallowed by Windows programs) | 27 Dec 2026 |
 | [0112](0112_harvest_lost_names_in_nested_arrays.md) | fixed | XTJSON harvests lost the names inside nested arrays (older harvests may have empty names) | 27 Dec 2026 |
 | [0113](0113_shell_quotes_differ_in_oxt.md) | fixed | Comfy Games: "Make a new one" fails in a program built with OXT-Beyond (its shell adds the outer quotes itself); still in the public zip 0.9.1 | 28 Dec 2026 |
+| [0114](0114_make_a_new_one_leaves_python_cache.md) | open | "Make a new one" leaves Python cache files in the program folder; the uninstaller leaves them there | 28 Dec 2026 |
+| [0115](0115_ai_port_eval_line_end.md) | open | AI port: /eval refuses an expression with a line end after it | 28 Dec 2026 |
