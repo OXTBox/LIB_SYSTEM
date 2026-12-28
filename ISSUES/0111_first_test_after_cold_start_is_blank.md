@@ -1,6 +1,6 @@
 # 0111: the first test after a cold start of the LIB_MCP standalone comes back blank, and says it is fine
 
-**Status**: fixed (branch cold-start-stdin, LIB_MCP; not merged)
+**Status**: fixed (merged 27 Dec 2026)
 
 **What we saw** (27 Dec 2026): `LIB_CITY/tests/editor_headless.sh`, the first test after the restart, printed nothing and ended with exit code 0. The second run was right.
 Repeated with a one-line script: blank on a cold start, right on the next two calls.
