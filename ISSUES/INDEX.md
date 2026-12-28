@@ -113,3 +113,4 @@
 | [0109](0109_answer_unseen_in_oxt_built_programs.md) | fixed on a branch | a program built in OXT-Beyond quits instead of showing its message (Answer Dialog marked open) | 25 Dec 2026 |
 | [0110](0110_oxt_built_player_crashes_on_close.md) | fixed on a branch | a game player built in OXT-Beyond crashes as it closes (quit inside closeStack) | 25 Dec 2026 |
 | [0111](0111_first_test_after_cold_start_is_blank.md) | fixed | the first `lcmcp run -` after a cold start ran nothing and said it was fine (stdin swallowed by Windows programs) | 27 Dec 2026 |
+| [0112](0112_harvest_lost_names_in_nested_arrays.md) | fixed on a branch | XTJSON harvests lost the names inside nested arrays (older harvests may have empty names) | 27 Dec 2026 |
