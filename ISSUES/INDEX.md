@@ -114,4 +114,4 @@
 | [0110](0110_oxt_built_player_crashes_on_close.md) | fixed | a game player built in OXT-Beyond crashes as it closes (quit inside closeStack) | 25 Dec 2026 |
 | [0111](0111_first_test_after_cold_start_is_blank.md) | fixed | the first `lcmcp run -` after a cold start ran nothing and said it was fine (stdin swallowed by Windows programs) | 27 Dec 2026 |
 | [0112](0112_harvest_lost_names_in_nested_arrays.md) | fixed | XTJSON harvests lost the names inside nested arrays (older harvests may have empty names) | 27 Dec 2026 |
-| [0113](0113_shell_quotes_differ_in_oxt.md) | fixed | Comfy Games: "Make a new one" fails in a program built with OXT-Beyond (its shell adds the outer quotes itself); the public zip 0.9.1 probably too, not checked | 28 Dec 2026 |
+| [0113](0113_shell_quotes_differ_in_oxt.md) | fixed | Comfy Games: "Make a new one" fails in a program built with OXT-Beyond (its shell adds the outer quotes itself); still in the public zip 0.9.1 | 28 Dec 2026 |
