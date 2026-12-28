@@ -53,6 +53,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | `LIB_SCRIPTBLOCKS` | harvest, manage and export script blocks: GAD's code palette as its own stack and library; edits examples and other stacks, never its own source |
 | `LIB_SFX` | game sound effects from numbers: xTalk drives rfxgen (the sfxr family) through its own small C bridge; stands alone, no raylib; `Sfx.Make`, `Sfx.Play` |
 | `LIB_ig3d` | where the worlds converge: glossary, procedures, engine categories |
+| `LIB_INSTALLER` | the Windows installer of Vibecode3D: `make_setup.py`, `windows/`, `vibeinstall.py`, `catalog.tsv`; PLAN.md = what the next one must hold (28 Dec 2026, was LIB_PUBLIC/install) |
 | `LIB_PUBLIC` | the public page |
 | `LIB_GLOBALS` | every global name, its use, and its Python equivalent (GLOBALS.md, generated) |
 | `LIB_USERS` | who is at the controls: owner, Claude, Spark, other agents (`Users.Title`) |
