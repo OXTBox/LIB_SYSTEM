@@ -1,20 +1,20 @@
-# Tests, last run 2026-12-27 1800
+# Tests, last run 2026-12-27 2357
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-27_1800`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-27_2357`.
 
-Not ok without a ticket: **0**.
+Not ok without a ticket: **1**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 221 | 220 | 1 | 0 |
+| lc | 221 | 219 | 2 | 0 |
 | py | 40 | 40 | 0 | 0 |
-| xtpy | 33 | 31 | 2 | 0 |
+| xtpy | 33 | 32 | 1 | 0 |
 | mcp | 10 | 10 | 0 | 0 |
 
 ## Not ok (3)
 
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
-- **FAIL** xtpy `python engine: LIB_SCREENS/tests/t101_games_list.txt` (ticket 0101 (speed check in the Python engine, fails under load; run it alone: it must pass)): FAIL a step under 33 ms (worst 38 ms) got [false] want [true]
+- **FAIL** lc `OXT-BEYOND/tests/t62_open_in.txt` **NO TICKET**: FAIL default: three layers (shipped, this PC; no user folder) got [1] want [2] / FAIL default, a model: this PC's Blender (installed) got [Default app,Explorer,] want [Blender,Default app,Explorer,] / FAIL alex: his folder is the third layer got [] want [/mnt/v/Users/Public/Documents/Data/Users/alex
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose
