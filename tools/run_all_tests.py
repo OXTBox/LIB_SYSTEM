@@ -130,6 +130,8 @@ def judge(group, text, rc):
         if not bad and not text.strip():
             bad = ['no output at all']
         return ('ok' if not bad else 'FAIL'), passes, bad
+    if not text.strip():
+        bad = ['no output at all']                    # a blank run is not a pass (ISSUES 0111)
     short = [m for m in re.finditer(r'\b(\d+) of (\d+)\b[^\n]*(pass|match)', text) if m.group(1) != m.group(2)]
     if rc != 0 or bad or short:
         return 'FAIL', 0, (bad or [m.group(0) for m in short] or text.strip().splitlines()[-3:])

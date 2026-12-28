@@ -11,7 +11,8 @@ swallowed the waiting text by then, so LiveCode ran an empty script. Code given 
 **Fix**: the code is read first; the Windows programs get no stdin; empty code is refused ("no code was given, nothing ran", exit code 2).
 Checked: cold start 3 of 3 right, the LIB_CITY test right from cold, LIB_MCP's own tests 10 of 10.
 
-**Discoveries**: `run_all_tests` already counted "no output at all" as a failure, so its results were safe; a test run by hand was not.
+**Discoveries**: `run_all_tests` counted "no output at all" as a failure only for its `lc` group. A blank LIB_MCP or Python test would have passed there too;
+the runner now fails those as well.
 
 **Log**
 - 27 Dec 2026: opened and fixed (Opus).
