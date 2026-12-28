@@ -1,6 +1,6 @@
 # 0113: "Make a new one" fails in a program built with OXT-Beyond
 
-**Status**: fixed on branch (LIB_COMFY `installer-tools`), not merged
+**Status**: fixed (LIB_COMFY, merged 28 Dec 2026)
 
 **What we saw** (28 Dec 2026): Comfy Games, "Make a new one": "The filename, directory name, or volume label syntax is incorrect."
 
