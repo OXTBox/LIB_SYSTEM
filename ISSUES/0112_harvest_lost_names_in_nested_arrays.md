@@ -1,6 +1,6 @@
 # 0112: taking a stack apart lost the names inside nested arrays
 
-**Status**: fixed (branch xtjson-window, LIB_XTJSON; not merged)
+**Status**: fixed (LIB_XTJSON, merged 27 Dec 2026)
 
 **What we saw** (27 Dec 2026): a custom property holding an array in an array came out with an empty name: `{"": {"deep": "x"}}` where it should say `{"one": {"deep": "x"}}`.
 

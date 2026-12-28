@@ -1,6 +1,6 @@
 # 0109: a program built in OXT-Beyond quits instead of showing its message
 
-**Status**: fixed in the Game Player launcher (branch game-player-kit, LIB_DEV)
+**Status**: fixed (LIB_DEV, merged 27 Dec 2026)
 
 **What we saw** (25 Dec 2026): Renameable_Game_Player_Launcher built in OXT-Beyond 0.2.7: with no such game, or no projects folder above it, it ended after a second
 with no message. The one built in LiveCode shows it.
