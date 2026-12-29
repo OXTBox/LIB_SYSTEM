@@ -119,3 +119,5 @@
 | [0115](0115_ai_port_eval_line_end.md) | fixed | AI port: /eval refuses an expression with a line end after it | 28 Dec 2026 |
 | [0116](0116_make_a_new_one_fails_on_the_laptop.md) | open, cause found | Installed Comfy Games: "Make a new one" fails for Squad, Toss and Photon (the original games are not where it looks) | 28 Dec 2026 |
 | [0117](0117_own_apps_test_is_slow.md) | workaround | "Our apps in Python" (test_own_apps) goes over its 5 minutes in a full test run; it has 10 now | 29 Dec 2026 |
+| [0118](0118_library_return_key.md) | fixed (branch) | The Library: Return starts nothing; arrows move the line but not the choice; Control-C copies nothing | 29 Dec 2026 |
+| [0119](0119_socket_test_hangs_in_a_full_run.md) | open, seen once | t06b_socket hangs in a full test run, passes alone | 29 Dec 2026 |
