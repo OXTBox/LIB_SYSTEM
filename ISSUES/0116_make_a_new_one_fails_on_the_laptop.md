@@ -10,7 +10,7 @@ status line, a quarter of it cut off. Running as Administrator changed nothing.
 An install has no LIB_GAMES folder: its games are in `vibeapps/common/<Title>/`. The message:
 `FileNotFoundError: [Errno 2] No such file or directory: '...\\Vibecode3D Common\\LIB_GAMES\\Vibecode3D_Games\\Vibecode3D_Play_SquadBuggy.livecodescript'`.
 The other seven genres (Pong, Bricks, Waves, Worm, Dodge, Lander, Rocks) make their game from the same install. Under All games the genre is random: 3 in 10 fail.
-Not confirmed: which genre the owner pressed. If one of the seven failed too, there is a second fault.
+The owner had picked Photon (their word, 29 Dec): one of the three, so this explains what they saw.
 
 **To fix, before ComfyGames-Setup** (tube cg-02): ship or find the three originals; try every genre from an installed copy, not one; the status line must show
 a long message whole (short words there, the full text in the log).
