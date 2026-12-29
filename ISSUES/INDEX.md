@@ -117,3 +117,4 @@
 | [0113](0113_shell_quotes_differ_in_oxt.md) | fixed | Comfy Games: "Make a new one" fails in a program built with OXT-Beyond (its shell adds the outer quotes itself); still in the public zip 0.9.1 | 28 Dec 2026 |
 | [0114](0114_make_a_new_one_leaves_python_cache.md) | fixed | "Make a new one" leaves Python cache files in the program folder; the uninstaller leaves them there | 28 Dec 2026 |
 | [0115](0115_ai_port_eval_line_end.md) | fixed | AI port: /eval refuses an expression with a line end after it | 28 Dec 2026 |
+| [0116](0116_make_a_new_one_fails_on_the_laptop.md) | open | "Make a new one" (Comfy Games) cannot make a game on a Windows 11 laptop, installed in Program Files | 28 Dec 2026 |
