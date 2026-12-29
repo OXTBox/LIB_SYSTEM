@@ -3,7 +3,7 @@
 
     python3 -I run_all_tests.py [--jobs 6] [--timeout 300] [--only WORD] [--no-mcp] [--no-python-engine] [--list]
 
-Groups (each part is its own process with a timeout; a hang loses only that part):
+Groups (each part is its own process with a timeout; a hang loses only that part; LONGER: the slow ones):
   lc      every xTalk test body (*/tests/*.txt that ends `return tLog`) on OXT-Beyond's Linux engine, no screen
           (OXT-BEYOND/tests/oxt_headless.py); the files whose Run line says `--engine both` on LiveCode 9.6.3 too
   py      every tests/run_tests.py and the other Python checks, xtalk_py's pytest
@@ -47,6 +47,9 @@ KNOWN = {   # failures that have a ticket in LIB_SYSTEM/ISSUES: (the part, words
     'python engine: LIB_SCREENS/tests/t101_games_list.txt': ('a step under 33 ms', '0101 (speed check in the Python engine, fails under load; run it alone: it must pass)'),
 }
 
+LONGER = {   # slow, not stuck: seconds instead of --timeout, with the ticket
+    'xtalk_py/tests/test_own_apps.py': 600,       # 0117: 150 s alone, over 300 s beside five others
+}
 
 def ticket(r):
     k = KNOWN.get(r['name'])
@@ -140,6 +143,7 @@ def judge(group, text, rc):
 
 def run(part, timeout, logdir):
     group, name, cwd, argv, env = part
+    timeout = max(timeout, LONGER.get(name, 0))
     t0 = time.time()
     try:
         p = subprocess.run(argv, cwd=cwd, capture_output=True, text=True, timeout=timeout, errors='replace',

@@ -118,3 +118,4 @@
 | [0114](0114_make_a_new_one_leaves_python_cache.md) | fixed | "Make a new one" leaves Python cache files in the program folder; the uninstaller leaves them there | 28 Dec 2026 |
 | [0115](0115_ai_port_eval_line_end.md) | fixed | AI port: /eval refuses an expression with a line end after it | 28 Dec 2026 |
 | [0116](0116_make_a_new_one_fails_on_the_laptop.md) | open, cause found | Installed Comfy Games: "Make a new one" fails for Squad, Toss and Photon (the original games are not where it looks) | 28 Dec 2026 |
+| [0117](0117_own_apps_test_is_slow.md) | workaround | "Our apps in Python" (test_own_apps) goes over its 5 minutes in a full test run; it has 10 now | 29 Dec 2026 |
