@@ -1,20 +1,22 @@
-# Tests, last run 2026-12-29 1102
+# Tests, last run 2026-12-29 1813
 
-Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-29_1102`.
+Written by `LIB_SYSTEM/tools/run_all_tests.sh` (every test set, in parts at once). Whole outputs: `logs/tests_2026-12-29_1813`.
 
-Not ok without a ticket: **1**.
+Not ok without a ticket: **0**.
 
 | Group | parts | ok | FAIL | HANG |
 |---|---|---|---|---|
-| lc | 223 | 221 | 1 | 1 |
+| lc | 223 | 222 | 1 | 0 |
 | py | 40 | 40 | 0 | 0 |
-| xtpy | 33 | 32 | 1 | 0 |
-| mcp | 10 | 10 | 0 | 0 |
+| xtpy | 33 | 31 | 2 | 0 |
+| mcp | 0 | 0 | 0 | 0 |
+
+mcp: skipped: --no-mcp. Added by hand: all 10 mcp parts run one by one afterwards the same evening, 10 ok (ticket 0120 says why). t101_games_list passes alone.
 
 ## Not ok (3)
 
-- **HANG** lc `OXT-BEYOND/tests/t06b_socket.txt` **NO TICKET**: over 300 s
 - **FAIL** lc `OXT-BEYOND/tests/t48_lib_input.txt` (ticket 0074 (shell empty after deleting the Hunter player, OXT-Beyond only)): FAIL throwaway folder removed got [true] want [false]
+- **FAIL** xtpy `python engine: LIB_SCREENS/tests/t101_games_list.txt` (ticket 0101 (speed check in the Python engine, fails under load; run it alone: it must pass)): FAIL a step under 33 ms (worst 35 ms) got [false] want [true]
 - **FAIL** xtpy `python engine: LIB_SCREENS/tests/t104_my_script.txt` (ticket 0075 (Python error text has no LiveCode numbers)): FAIL a run-time mistake: caught, said, the host not told got [false/] want [true/]
 
 ## Not run, on purpose
