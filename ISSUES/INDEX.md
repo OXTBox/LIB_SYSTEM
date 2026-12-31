@@ -123,3 +123,4 @@
 | [0119](0119_socket_test_hangs_in_a_full_run.md) | open, seen once | t06b_socket hangs in a full test run, passes alone | 29 Dec 2026 |
 | [0120](0120_full_run_stops_when_standalone_is_slow.md) | open, workaround `--no-mcp` | The full test run stops at its start when LIB_MCP's standalone is slow to answer | 29 Dec 2026 |
 | [0121](0121_web_sound_check_relative_path.md) | open (the check only) | LIB_WEB's sound check says 0 games have sound when given a relative path; the games are fine | 29 Dec 2026 |
+| [0122](0122_tube_locked_by_its_comment_question.md) | fixed in the Tube; open in the other boards (tb-02) | The Priority Tube freezes on "Leave comment...": the question window locks it | 31 Dec 2026 |
