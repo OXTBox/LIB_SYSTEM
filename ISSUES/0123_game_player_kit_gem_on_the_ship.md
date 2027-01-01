@@ -1,6 +1,6 @@
 # 0123: the Game Player kit's sample game sometimes starts with a gem already taken
 
-**Status**: fixed on LIB_DEV branch `kit-gem-start`, waits for the owner's look and the merge
+**Status**: fixed and merged, 1 Jan 2027
 
 **What we saw** (1 Jan 2027): `LIB_DEV/tests/t_game_player_kit.txt` failed in the full run ("starts at level 1": 4 gems left, score 10), then twice in four runs alone.
 
@@ -11,3 +11,4 @@
 **Log**
 - 1 Jan 2027: opened (Opus).
 - 1 Jan 2027: cause proven, fixed on a branch (Opus).
+- 1 Jan 2027: full test set 304 of 306, the two others have tickets; merged (Opus).
