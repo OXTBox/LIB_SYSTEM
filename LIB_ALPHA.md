@@ -36,7 +36,7 @@ mention LiveCode 9.6.3 or the Community edition in public material (internally i
 | **Libraries** | |
 | `LIB_MCP` | lets Claude, a local model or any tool drive a running LiveCode (dev server, `tools/lcmcp`) |
 | `LIB_XTJSON` | LiveCode stacks <-> JSON (harvest, rebuild, batch app) |
-| `LIB_CITY` | a city as a height map (grey x multiplier, PGM + seed file) and the City Editor: a very large sparse block city from a bird's eye, fill-in and auto-fill to 20 fps (started 20 Nov; stage of the LIB_TRANSVERSAL bench) |
+| `LIB_CITY` | a city as a height map (grey x multiplier, PGM + seed file) and the City Editor: a very large sparse block city from a bird's eye, fill-in and auto-fill to 20 fps (started 20 Nov; stage of the LIB_TRAVERSAL bench) |
 | `LIB_VectorMap` | the whole LIB_ARRAY as a 3D vector city (one city per session; height = work time, nearness to 0,0,0 = priority): PLAN.md only (28 Nov, tube v1-01), builds on LIB_CITY |
 | `LIB_BIT` / `LIB_MAP` / `LIB_TRACE` | 1-bit grids / levels from grids / bitmap to shapes |
 | `LIB_FONT` | `CATALOG.md`: our ways of making fonts and letters (lines, squares, pictures, font files), where each lives and whether it works; holds the one table of line letters (`Data/Scripts/GUI/Text`) and the BitFontMaker2 Python scripts, points at the rest |
