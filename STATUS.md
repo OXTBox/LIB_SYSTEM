@@ -668,7 +668,7 @@ From the top of `LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt` (the owner's order), toda
 ## Where things live
 | Need | Look in |
 |---|---|
-| What comes first | `LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt` (the Priority Tube) |
+| What comes first | OpenBoard, project `TUBE` (replaced the Priority Tube on 1 Jan 2027) |
 | The whole project at a glance, blockers | `LIB_DEV/ProjectMap/board.txt` |
 | The owner's notes | `python3 -I LIB_DEV/tools/for_review.py feedback`, `LIB_LLMIN/LIB_GAMES/GAME_NOTES.txt` |
 | Bugs | `ISSUES/INDEX.md` |

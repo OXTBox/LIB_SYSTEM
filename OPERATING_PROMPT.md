@@ -22,7 +22,7 @@ GENERATED script: change its sources, never it. Put this paragraph in every help
 
 ## 1. Start of every session (ten minutes, every time)
 
-1. Read `LIB_SYSTEM/LIB_ALPHA.md` (the rules), `STATUS.md` (today; its newest Update is the start point) and the top of `LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`. Old handoffs: `LIB_DEV/PriorityTube/Previous_Handoffs/`.
+1. Read `LIB_SYSTEM/LIB_ALPHA.md` (the rules), `STATUS.md` (today; its newest Update is the start point) and the OpenBoard project `TUBE` (`/mnt/d/APPs/OpenBoard-windows-x64/bin/openboard.exe tasks TUBE`). Old handoffs: `LIB_DEV/PriorityTube/Previous_Handoffs/`.
 2. Read the owner's words since last time, in this order:
    - `python3 -I LIB_DEV/tools/for_review.py feedback`: review states and feedback, Project Map notes,
      board comments (the last line of an id wins; act on `open` ones), and his priority order;
@@ -41,11 +41,11 @@ In this order:
 1. **What he just said** in the session.
 2. **Anything blocking him**: a broken game he is playing, a red blocker on the Project Map, a review
    he asked for.
-3. **The top of `LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`** (the Priority Tube). Never reorder a bubble he
-   placed (`owner`). Size every new bubble in `PriorityTube/claude_sizes.txt` (minutes, kind
-   utility|fun|fix|plan|big|note, why), run `PriorityTube/tools/tube_items.py`, tell him to press R.
-   Never work on a bubble in `TUBE_REMOVED.txt`.
-4. **`TODO.md`**, the long list, for what the tube does not hold.
+3. **OpenBoard, project `TUBE`** (it replaced the Priority Tube on 1 Jan 2027): In Progress first, then To Do by
+   the owner's priority (high, medium, low, none last), then place. Never change the owner's order or priorities.
+   A new item gets a kind label (utility|fun|fix|plan|big), its LIB as module, and Claude's minutes in the notes.
+   Never work on an item that was archived, or removed from the old tube (`TUBE_REMOVED.txt`).
+4. **`TODO.md`**, the long list, for what the board does not hold.
 5. **Tidying**: Abouts, READMEs, tests, LIB_OMEGA lessons, tickets in `ISSUES/`.
 
 His taste outranks the plan: "form follows function", the engine's names and calls before battles,
