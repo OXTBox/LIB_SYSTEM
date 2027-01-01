@@ -106,11 +106,10 @@ Details and routing rules: `OPERATING_PROMPT.md`.
    commits"): each piece of work on a branch named after it; the owner reviews and merges.
    Never push; never merge to main yourself. If the owner has another branch checked out,
    commit with a temporary index (no checkout).
-7b. **Before every push, clean the Priority Tube** (the owner, 2026-12-21: "I think I'm often falling behind in deleting bubbles when
-   you are done with them"): every bubble whose work is finished is set `done` in
-   `LIB_DEV/PriorityTube/extra_items.txt` (a `next:` line leaves `ProjectMap/board.txt`), then `tools/tube_items.py`, then quote the
-   stamp of `tools/tube_stamp.py`. Never edit PRIORITY_ORDER.txt or TUBE_REMOVED.txt by hand: the Tube app writes them. A bubble the
-   owner took off is not done because of that: leave it.
+7b. **Before every push, clean the board** (the owner, 2026-12-21: "I think I'm often falling behind in deleting bubbles when
+   you are done with them"): every item whose work is finished moves to Done in OpenBoard, project `TUBE`. OpenBoard replaced the
+   Priority Tube on 1 Jan 2027 (the owner's word); the old tube files are a keepsake, not edited. An item the owner archived or
+   removed is not done because of that: leave it.
 7c. **Before every merge, run every test set** (tg-02, 22 Dec 2026, the TOP GOALS plan): `LIB_SYSTEM/tools/run_all_tests.sh`
    (about 6 minutes, in parts at once). Its summary `LIB_SYSTEM/TESTS_LAST_RUN.md` must say "Not ok without a ticket: 0": a new
    failure is fixed, or gets a ticket in ISSUES and a line in the runner's KNOWN list.

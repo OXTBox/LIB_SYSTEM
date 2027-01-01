@@ -4,8 +4,8 @@ Rewritten 18 Nov 2026 (Opus) when the owner said "Lets turn this todo list to a 
 everything finished went to `DONE.md`; the list as it stood, with the owner's notes in it, is
 `archive/TODO_2026-11-13_to_2026-11-18.md`. IDs never change (O = owner, S = Spark, A = AI, Q = question).
 
-**This is the long list, not the order.** What comes first is the Priority Tube
-(`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`). An item here that the owner wants soon becomes a bubble there.
+**This is the long list, not the order.** What comes first is OpenBoard, project `TUBE`
+(it replaced the Priority Tube on 1 Jan 2027). An item here that the owner wants soon becomes an item there.
 When an item is finished, its row moves to `DONE.md` with the date and where the work is.
 
 ## Owner

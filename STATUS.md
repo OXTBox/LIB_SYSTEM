@@ -4,8 +4,8 @@ Wednesday, November 18, 2026, midday. Rewritten by Claude (Opus 5.5) on the owne
 note ("Archive with date range in name, then update this document!"). Everything from 13 to 17 Nov
 is in `archive/STATUS_2026-11-13_to_2026-11-17.md`; older plans in `Next_Steps_With_Claude/`.
 
-Where to start a session: the newest Update below (it says what comes next), the Priority Tube (`LIB_LLMIN/LIB_DEV/PRIORITY_ORDER.txt`) and the Project Map
-(`LIB_DEV/ProjectMap`). This file says what is true today; the tube says what comes first.
+Where to start a session: the newest Update below (it says what comes next), OpenBoard project `TUBE` (it replaced the Priority Tube on 1 Jan 2027) and the Project Map
+(`LIB_DEV/ProjectMap`). This file says what is true today; the board says what comes first.
 
 ## Update 25 December 2026, 06:45 (Opus): rn-01 and sc-01 MERGED and PUSHED; four zips uploaded by the owner
 - V:\itch_test: Vibecode3D 0.9.1, raylib-xtalk-games 0.2.2, Energy_Editor 0.9.1, raylib-xtalk-examples 0.2.2 (new product: the owner's raylib-xtalk upload, runs on any PC now). Tests and what is next: end of LIB_DEV/PriorityTube/HANDOFF_2026-12-25_SECURITY.md.
